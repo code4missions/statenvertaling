@@ -1,0 +1,87 @@
+# Statenvertaling
+
+Deze repository bevat de **Statenvertaling** met haar kanttekeningen als JSON: het Oude en
+Nieuwe Testament en de apocriefe boeken, in de gangbare tekst (de Statenvertaling zoals de
+meeste lezers haar kennen, vaak ‘de uitgave van 1888’ genoemd, in de spelling van na 1947).
+
+Het is de tekst die de [OpenVertaling](https://openvertaling.nl) als basis gebruikt. Lezen kan
+op [openvertaling.nl](https://openvertaling.nl), waar de Statenvertaling naast de OpenVertaling
+staat. De OpenVertaling zelf staat in
+[open-vertaling](https://github.com/code4missions/open-vertaling), de parafrase OpenWoord in
+[open-vertaling-parafrase](https://github.com/code4missions/open-vertaling-parafrase).
+
+## Getoetst en hersteld
+
+De gangbare tekst is in de loop van de tijd vele malen opnieuw gezet en overgenomen, en bij
+elke stap kon een woord wegvallen of veranderen. Daarom hebben wij haar niet zomaar
+overgenomen:
+
+- **De verzen.** Elk vers van het Oude en het Nieuwe Testament is woord voor woord naast de
+  eerste druk van 1637 gelegd. Waar de twee uiteenlopen in betekenis, heeft de grondtekst
+  beslist. Zo zijn 443 verzen hersteld naar wat de Statenvertalers schreven, de apocriefe
+  boeken en de Godsnaam inbegrepen. De herstelde plaatsen zijn daarna ook naast de verbeterde
+  druk van 1657 gelegd.
+- **De kanttekeningen.** De kanttekeningen zijn vergeleken met de druk van 1657. Ruim 1.800
+  kanttekeningen zijn hersteld waar een woord, een getal, een verwijzing of een grondwoord
+  afweek van de druk.
+
+Het herstel staat in de bewoording en de spelling van de gangbare tekst zelf. Niet alles is
+nagelopen: hoofdletters en leestekens zijn alleen hersteld waar zij de betekenis raken, en een
+aantal kanttekeningen heeft in deze uitgave geen tekst. Hoe de toetsing is gedaan, en wat wij
+niet hebben gedaan, staat op
+[De Statenvertaling en haar uitgaven](https://openvertaling.nl/views/statenvertaling/statenvertaling.view.html).
+
+Ziet u een plaats die niet klopt met de drukken? Meld het via
+[openvertaling.nl](https://openvertaling.nl).
+
+## Licentie
+
+De Statenvertaling is in 1637 verschenen en is publiek domein. Onze eigen herstellingen
+geven wij vrij onder **CC0 1.0**: wij maken er geen aanspraak op. Een bronvermelding
+("Statenvertaling, getoetst door OpenVertaling, openvertaling.nl") stellen wij op prijs, maar
+is niet verplicht.
+
+## Wat staat waar
+
+```
+versie.json           het versienummer van deze export, met aantallen
+boeken.json           de 82 boeken in volgorde, met aantal hoofdstukken en verzen
+boeken/<slug>.json    één bestand per boek: de verzen met hun kanttekeningen
+```
+
+De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `1samuel`,
+`johannes`, `openbaring`. `boeken.json` geeft ze allemaal. `testament` is `OT`, `NT` of `AP`
+(de apocriefe boeken).
+
+In `versie.json` staan `version` (het versienummer) en de aantallen boeken, hoofdstukken,
+verzen en kanttekeningen. Het versienummer gaat omhoog als de tekst wijzigt.
+
+### Een boek: `boeken/<slug>.json`
+
+```json
+{
+    "book": { "slug": "johannes", "name": "Johannes", "testament": "NT", "order": 59 },
+    "chapters": [
+        {
+            "chapter": 3,
+            "verses": [
+                {
+                    "verse": 16,
+                    "text": "Want alzo lief heeft God de wereld gehad, …",
+                    "notes": [
+                        { "marker": "o", "kind": "crossref", "text": "Rom. 5:8; Rom. 8:31; 1 Joh. 4:9. Romeinen 5:8: …" },
+                        { "marker": "29", "kind": "explanatory", "text": "29 de wereld gehad: Dat is, …" }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+```
+
+- `text` is het vers in de gangbare tekst.
+- `notes` zijn de kanttekeningen bij het vers, in de volgorde van de tekst. `marker` is het
+  teken in de kantlijn: een cijfer bij een uitleg (`kind`: `explanatory`), een letter bij een
+  verwijzing (`kind`: `crossref`).
+- Een uitleg begint meestal met het trefwoord uit het vers, gevolgd door een dubbele punt. Achter de
+  kanttekening staan de aangehaalde verzen voluit, elk voorafgegaan door de plaats.

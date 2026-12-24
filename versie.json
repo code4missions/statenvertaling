@@ -1,0 +1,11 @@
+{
+    "edition": "sv",
+    "name": "Statenvertaling",
+    "version": "1.0.0",
+    "license": "publiek domein; de eigen herstellingen CC0 1.0",
+    "source": "https://openvertaling.nl",
+    "books": 82,
+    "chapters": 1370,
+    "verses": 37233,
+    "notes": 69105
+}

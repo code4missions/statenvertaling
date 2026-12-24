@@ -1,0 +1,515 @@
+{
+    "book": {
+        "slug": "filemon",
+        "name": "Filemon",
+        "testament": "NT",
+        "order": 57
+    },
+    "chapters": [
+        {
+            "chapter": 1,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Paulus, een gevangene van Christus Jezus, en Timotheüs, de broeder, aan Filemon, den geliefde, en onzen medearbeider,",
+                    "notes": [
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "1 een gevangene: Namelijk te Rome om Christus' zaak, Hand. 28:16, 28:20. Hij verhaalt hier terstond zijn banden, om Filemon te beter te bewegen dit verzoek niet te weigeren. Handelingen 28:16: En toen wij te Rome gekomen waren, gaf de hoofdman de gevangenen over aan den overste des legers; maar aan Paulus werd toegelaten op zichzelven te wonen met den krijgsknecht, die hem bewaarde. Handelingen 28:20: Om deze oorzaak dan heb ik u bij mij geroepen, om u te zien en aan te spreken; want vanwege de hope Israëls ben ik met deze keten omvangen."
+                        },
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "Dezen voegt hij dikwijls bij zich in de opschriften van zijn zendbrieven. Zie 2 Kor. 1:1; Filipp. 1:1; Kol. 1:1; 1 Thess. 1:1; 2 Thess. 1:1; hier doet hij het ook, opdat het voorbidden van twee te meer kracht zou hebben. 2 Korinthiërs 1:1: Paulus, een apostel van Jezus Christus, door den wil van God, en Timotheüs, de broeder, aan de Gemeente Gods, die te Korinthe is, met al de heiligen, die in geheel Achaje zijn: Filippensen 1:1: Paulus en Timotheüs, dienstknechten van Jezus Christus, al den heiligen in Christus Jezus, die te Filippi zijn, met de opzieners en diakenen: Kolossensen 1:1: Paulus, een apostel van Jezus Christus, door de wil van God, en Timotheüs, de broeder, 1 Thessalonicensen 1:1: Paulus, en Silvanus, en Timotheüs, aan de Gemeente der Thessalonicensen, welke is in God den Vader, en den Heere Jezus Christus: genade zij u en vrede van God, onzen Vader, en den Heere Jezus Christus. 2 Thessalonicensen 1:1: Paulus, en Silvanus, en Timotheüs, aan de Gemeente der Thessalonicensen, welke is in God, onzen Vader, en den Heere Jezus Christus:"
+                        },
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "3 onzen medearbeider: Namelijk òf in het prediken des Evangelies, of dat hij het door alle goede diensten hielp bevorderen, gelijk in dezen zin ook vrouwen zo genoemd worden; Rom. 16:3. Romeinen 16:3: Groet Priscilla en Aquila, mijn medewerkers in Christus Jezus;"
+                        },
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "Efez. 3:1; Efez. 4:1. Efeziërs 3:1: Om deze oorzaak ben ik Paulus de gevangene van Christus Jezus, voor u, die heidenen zijt. Efeziërs 4:1: Zo bid ik u dan, ik, de gevangene in den Heere, dat gij wandelt waardiglijk der roeping, met welke gij geroepen zijt;"
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "En aan Appia, de geliefde, en aan Archippus, onzen medestrijder, en aan de Gemeente, die te uwen huize is:",
+                    "notes": [
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "Het is zeer waarschijnlijk, dat deze geweest is de huisvrouw van Filemon, die daarbij gevoegd wordt, omdat haar de zaak mede aanging."
+                        },
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "Deze was een dienaar van de gemeente te Colosse, Kol. 4:17, en wordt hier bijgevoegd, opdat hij de verzoening van Onesimus zou helpen bevorderen met zijn tegenwoordigheid en aanzien. Kolossensen 4:17: En zegt aan Archippus: Zie op de bediening, die gij aangenomen hebt in den Heere, dat gij die vervult."
+                        },
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "Namelijk in dien krijg, waarvan de apostel spreekt 1 Tim. 1:18; 2 Tim. 2:3. 1 Timotheüs 1:18: Dit gebod beveel ik u, mijn zoon Timotheüs, dat gij naar de profetieën, die van u voorgegaan zijn, in dezelve den goeden strijd strijdt; 2 Timotheüs 2:3: Gij dan, lijd verdrukkingen, als een goed krijgsknecht van Jezus Christus."
+                        },
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "7 uwen huize is: Dit wordt verstaan van het huis van Filemon, aan wien deze brief vooral geschreven is."
+                        },
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Kolos. 4:17. Kolossensen 4:17: En zegt aan Archippus: Zie op de bediening, die gij aangenomen hebt in den Heere, dat gij die vervult."
+                        },
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "Rom. 16:5; 1 Kor. 16:19; Kolos. 4:15. Romeinen 16:5: Groet ook de Gemeente in hun huis. Groet Epenetus, mijn beminde, die de eersteling is van Achaje in Christus. 1 Korinthiërs 16:19: U groeten de Gemeenten van Azië. U groeten zeer in den Heere Aquila en Priscilla, met de Gemeente, die te hunnen huize is. Kolossensen 4:15: Groet de broeders, die in Laodicea zijn, en Nymfas, en de Gemeente, die in zijn huis is."
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "Genade zij ulieden en vrede van God, onzen Vader, en den Heere Jezus Christus.",
+                    "notes": [
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "8 Genade zij: Dit is, de gewone groetenis van Paulus meest in al zijne zendbrieven."
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "Ik dank mijn God, uwer altijd gedachtig zijnde in mijn gebeden;",
+                    "notes": [
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "1 Thes. 1:2; 2 Thes. 1:3. 1 Thessalonicensen 1:2: Wij danken God altijd over u allen, uwer gedachtig zijnde in onze gebeden; 2 Thessalonicensen 1:3: Wij moeten God te allen tijd danken over u, broeders, gelijk billijk is, omdat uw geloof zeer wast, en dat de liefde eens iegelijken van u allen jegens elkander overvloedig wordt;"
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "Alzo ik hoor uw liefde en geloof, hetwelk gij hebt aan den Heere Jezus, en jegens al de heiligen;",
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "Dat is, gelovigen, hier op de aarde nog zijnde, die door het bloed en den Geest van Christus geheiligd zijn."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "9 den Heere Jezus: Dit moet gevoegd worden bij het woord geloof, gelijk de volgende woorden bij het woord liefde."
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "Opdat de gemeenschap uws geloofs krachtig worde in de bekendmaking van alle goed, hetwelk in ulieden is door Christus Jezus.",
+                    "notes": [
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "11 de gemeenschap: Dat is, uw geloof, hetwelk gij met ons gemeen hebt. Of de mededeling van de vruchten uws geloofs, vooral uw goeddadigheid, die uit het geloof spruit. Zie Hebr. 13:16. Hebreeën 13:16: En vergeet de weldadigheid en de mededeelzaamheid niet; want aan zodanige offeranden heeft God een welbehagen."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "12 krachtig worde: Dat is, krachtig zich betone door de krachtige werking daarvan. Zie gelijke plaats 1 Kor. 16:9. 1 Korinthiërs 16:9: Want mij is een grote en krachtige deur geopend, en er zijn vele tegenstanders."
+                        },
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "13 in de bekendmaking: Grieks, erkentenis; dat is, opdat allen daardoor bekend gemaakt worde al dat goed."
+                        },
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "14 van alle goed: Dat is, alle Christelijke deugden."
+                        },
+                        {
+                            "marker": "15",
+                            "kind": "explanatory",
+                            "text": "15 door Christus Jezus: Grieks eis; dat is, in Christus Jezus. Eis voor dia; dat is, door, gelijk 1 Kor. 10:2. Want wij hebben niets goeds dan door de weldaad van Christus en Zijns Geestes, Joh. 15:5. Of, tegen Christus betoond. Want al het goed, dat wij aan de heiligen betonen, rekent Christus alsof het aan Hem gedaan ware; Matth. 25:35, enz. 1 Korinthiërs 10:2: En allen in Mozes gedoopt zijn in de wolk en in de zee; Johannes 15:5: Ik ben de Wijnstok, en gij de ranken; die in Mij blijft, en Ik in hem, die draagt veel vrucht; want zonder Mij kunt gij niets doen. Mattheüs 25:35: Want Ik ben hongerig geweest, en gij hebt Mij te eten gegeven; Ik ben dorstig geweest, en gij hebt Mij te drinken gegeven; Ik was een vreemdeling, en gij hebt Mij geherbergd."
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "Want wij hebben grote vreugde en vertroosting over uw liefde, dat de ingewanden der heiligen verkwikt zijn geworden door u, broeder!",
+                    "notes": [
+                        {
+                            "marker": "16",
+                            "kind": "explanatory",
+                            "text": "Grieks, charan (χαρὰν); dat is vreugde. Waarvoor anderen lezen charin; dat is aangenaamheid."
+                        },
+                        {
+                            "marker": "17",
+                            "kind": "explanatory",
+                            "text": "17 de ingewanden: Dat is, de harten. Hebr. Zie 2 Kor. 6:12, en 2 Kor. 7:15, en hier vers 12, 1:20; 1 Joh. 3:17. 2 Korinthiërs 6:12: Gij zijt niet nauw in ons, maar gij zijt nauw in uw ingewanden. 2 Korinthiërs 7:15: En zijn innerlijke bewegingen zijn te overvloediger jegens u, als hij u aller gehoorzaamheid overdenkt, hoe gij hem met vreze en beven hebt ontvangen. Filemon 1:12: Doch gij, neem hem, dat is mijn ingewanden, weder aan; Filemon 1:20: Ja, broeder, laat mij uwer hierin genieten in den Heere; verkwik mijn ingewanden in den Heere. 1 Johannes 3:17: Zo wie nu het goed der wereld heeft, en ziet zijn broeder gebrek hebben, en sluit zijn hart toe voor hem, hoe blijft de liefde Gods in hem?"
+                        },
+                        {
+                            "marker": "18",
+                            "kind": "explanatory",
+                            "text": "Grieks, tot rust zijn gebracht; namelijk door uw weldadigheid aan hen betoond."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "Dit vriendelijk woord doet hij daarbij, om daarmede uit te drukken de grootheid van zijn genegenheid tot hem."
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "Daarom, hoewel ik grote vrijmoedigheid heb in Christus, om u te bevelen, hetgeen betamelijk is;",
+                    "notes": [
+                        {
+                            "marker": "20",
+                            "kind": "explanatory",
+                            "text": "20 in Christus: Dat is, vanwege mijn apostel-ambt, waarin mij de Heere Christus gesteld heeft, en hetwelk Christus met zulk een gezag voorzien heeft."
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "Zo bid ik nochtans liever door de liefde, daar ik zodanig een ben, te weten Paulus, een oud man, en nu ook een gevangene van Jezus Christus.",
+                    "notes": [
+                        {
+                            "marker": "21",
+                            "kind": "explanatory",
+                            "text": "21 door de liefde: Of, om der liefde wil. Dit kan verstaan worden, òf van de liefde van Filemon tot Paulus, òf van Paulus tot hem, hetwelk het waarschijnlijkst is. Want deze liefde wordt gesteld tegenover de autoriteit."
+                        },
+                        {
+                            "marker": "22",
+                            "kind": "explanatory",
+                            "text": "22 een gevangene: Zie vers 1. Filemon 1:1: Paulus, een gevangene van Christus Jezus, en Timotheüs, de broeder, aan Filemon, den geliefde, en onzen medearbeider,"
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "Ik bid u dan voor mijn zoon, denwelken ik in mijn banden heb geteeld, namelijk Onesimus;",
+                    "notes": [
+                        {
+                            "marker": "23",
+                            "kind": "explanatory",
+                            "text": "23 mijn zoon: Grieks, mijn kind; zie 1 Tim. 1:2, 1:18; 2 Tim. 1:2, en 2 Tim. 2:1. 1 Timotheüs 1:2: Aan Timotheüs, mijn oprechten zoon in het geloof; genade, barmhartigheid, vrede zij u van God, onzen Vader, en Christus Jezus, onzen Heere. 1 Timotheüs 1:18: Dit gebod beveel ik u, mijn zoon Timotheüs, dat gij naar de profetieën, die van u voorgegaan zijn, in dezelve den goeden strijd strijdt; 2 Timotheüs 1:2: Aan Timotheüs, mijn geliefden zoon: genade, barmhartigheid, vrede zij u van God den Vader, en Christus Jezus, onzen Heere. 2 Timotheüs 2:1: Gij dan, mijn zoon, word gesterkt in de genade, die in Christus Jezus is;"
+                        },
+                        {
+                            "marker": "24",
+                            "kind": "explanatory",
+                            "text": "24 heb geteeld: Of, gewonnen, gegenereerd; dat is, door het Evangelie heeft bekeerd."
+                        },
+                        {
+                            "marker": "e",
+                            "kind": "crossref",
+                            "text": "Kolos. 4:9. Kolossensen 4:9: Met Onesimus, den getrouwen en geliefden broeder, dewelke uit de uwen is; zij zullen u alles bekend maken, wat hier is."
+                        },
+                        {
+                            "marker": "f",
+                            "kind": "crossref",
+                            "text": "1 Kor. 4:15; Galat. 4:19. 1 Korinthiërs 4:15: Want al hadt gij tien duizend leermeesters in Christus, zo hebt gij toch niet vele vaders; want in Christus Jezus heb ik u door het Evangelie geteeld. Galaten 4:19: Mijn kinderkens, die ik wederom arbeide te baren, totdat Christus een gestalte in u krijge."
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "Die eertijds u onnut was, maar nu u en mij zeer nuttig; denwelken ik wedergezonden heb.",
+                    "notes": [
+                        {
+                            "marker": "25",
+                            "kind": "explanatory",
+                            "text": "25 u onnut was: Namelijk door zijne ontrouw, als hij van u wegliep, en iets ontstal."
+                        },
+                        {
+                            "marker": "26",
+                            "kind": "explanatory",
+                            "text": "26 zeer nuttig: Het schijnt dat de apostel ziet op zijn naam Onesimus, waarvan zie vers 20; welken hij tevoren niet had betracht, maar dat nu doet. Filemon 1:20: Ja, broeder, laat mij uwer hierin genieten in den Heere; verkwik mijn ingewanden in den Heere."
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "Doch gij, neem hem, dat is mijn ingewanden, weder aan;",
+                    "notes": [
+                        {
+                            "marker": "27",
+                            "kind": "explanatory",
+                            "text": "27 mijn ingewanden: Dat is, dien ik van harte liefheb; of die mij zo lief is als mijn eigen hart."
+                        },
+                        {
+                            "marker": "28",
+                            "kind": "explanatory",
+                            "text": "28 weder aan: Namelijk in genade en in uzelf gedaan ware."
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "Denwelken ik wel had willen bij mij behouden, opdat hij mij voor u dienen zou in de banden des Evangelies.",
+                    "notes": [
+                        {
+                            "marker": "29",
+                            "kind": "explanatory",
+                            "text": "29 voor u dienen: Dat is, in uwe plaats; als die zijn dienst houden zou of zij door uzelf gedaan ware."
+                        },
+                        {
+                            "marker": "30",
+                            "kind": "explanatory",
+                            "text": "30 des Evangelies: Dat is, die ik om des Evangelies wil lijd."
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "Maar ik heb zonder uw goedvinden niets willen doen, opdat uw goeddadigheid niet zou zijn als naar bedwang, maar naar vrijwilligheid.",
+                    "notes": [
+                        {
+                            "marker": "31",
+                            "kind": "explanatory",
+                            "text": "31 uw goeddadigheid: Grieks, uw goed (ἀγαθός). Hebr."
+                        },
+                        {
+                            "marker": "32",
+                            "kind": "explanatory",
+                            "text": "Grieks, noodzakelijkheid."
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "Want wellicht is hij daarom voor een kleinen tijd van u gescheiden geweest, opdat gij hem eeuwig zoudt weder hebben.",
+                    "notes": [
+                        {
+                            "marker": "33",
+                            "kind": "explanatory",
+                            "text": "Dit woord stelt hier niet enige twijfelachtigheid, maar verzacht hetgeen gezegd wordt."
+                        },
+                        {
+                            "marker": "34",
+                            "kind": "explanatory",
+                            "text": "34 voor een kleinen: Grieks, voor een uur, of, korte wijle."
+                        },
+                        {
+                            "marker": "35",
+                            "kind": "explanatory",
+                            "text": "35 van u gescheiden: Alzo verzacht Paulus Onesimus' misdaad van weglopen, om hem te beter met zijn heer te verzoenen."
+                        },
+                        {
+                            "marker": "36",
+                            "kind": "explanatory",
+                            "text": "36 eeuwig zoudt weder: Dat is, al zijn leven lang, Hebr. Want dewijl hij nu een vromen Christen geworden was, zo zou hij niet eens denken om wederom weg te lopen, of zijn heer ontrouw te zijn. Het schijnt dat hij enigszins ziet op de wetten van eeuwige slavernij; Exod. 21:6; Deut. 15:17. Exodus 21:6: Zo zal hem zijn heer tot de goden brengen, daarna zal hij hem aan de deur, of aan den post brengen; en zijn heer zal hem met een priem zijn oor doorboren, en hij zal hem eeuwiglijk dienen. Deuteronomium 15:17: Zo zult gij een priem nemen, en steken in zijn oor en in de deur, en hij zal eeuwiglijk uw dienstknecht zijn; en aan uw dienstmaagd zult gij ook alzo doen."
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "Nu voortaan niet als een dienstknecht, maar meer dan een dienstknecht, namelijk een geliefden broeder, inzonderheid mij, hoeveel te meer dan u, beide in het vlees en in den Heere.",
+                    "notes": [
+                        {
+                            "marker": "37",
+                            "kind": "explanatory",
+                            "text": "37 niet als een: Dat is, niet alleen als een dienstknecht. Want hij verzoekt hier geen vrijlating, maar alleen verzoening."
+                        },
+                        {
+                            "marker": "38",
+                            "kind": "explanatory",
+                            "text": "38 een geliefden broeder: Dat is, als een Christen, die de Christenen behoren lief te hebben, en die mij lief is."
+                        },
+                        {
+                            "marker": "39",
+                            "kind": "explanatory",
+                            "text": "39 in het vlees: Dat is, die aangaande zijn uiterlijken en vleselijken staat onder u staat, en u veel dienst zal doen in de dingen, die de uiterlijke zaken dezes levens in het vlees aangaan."
+                        },
+                        {
+                            "marker": "40",
+                            "kind": "explanatory",
+                            "text": "Namelijk die nu ook in den Heere Christus gelooft."
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "Indien gij mij dan houdt voor een metgezel, zo neem hem aan, gelijk als mij.",
+                    "notes": [
+                        {
+                            "marker": "41",
+                            "kind": "explanatory",
+                            "text": "41 een metgezel: Of, medegenoot; namelijk in het geloof en ook in den dienst des Woords."
+                        },
+                        {
+                            "marker": "42",
+                            "kind": "explanatory",
+                            "text": "42 gelijk als mij: Dat is, zoals gij zoudt doen omtrent mijzelf."
+                        }
+                    ]
+                },
+                {
+                    "verse": 18,
+                    "text": "En indien hij u iets verongelijkt heeft, of schuldig is, reken dat mij toe.",
+                    "notes": [
+                        {
+                            "marker": "43",
+                            "kind": "explanatory",
+                            "text": "43 iets verongelijkt: Zo verzacht hij de misdaad van ontvreemding of dieverij, met een algemeen en zachter woord, gelijk ook vers 11 en vers 15. Desgelijks vertroostte ook Jozef zijn broeders; Gen. 45:5. Filemon 1:11: Die eertijds u onnut was, maar nu u en mij zeer nuttig; denwelken ik wedergezonden heb. Filemon 1:15: Want wellicht is hij daarom voor een kleinen tijd van u gescheiden geweest, opdat gij hem eeuwig zoudt weder hebben. Genesis 45:5: Maar nu, weest niet bekommerd, en de toorn ontsteke niet in uw ogen, omdat gij mij hierheen verkocht hebt; want God heeft mij voor uw aangezicht gezonden, tot behoudenis des levens."
+                        },
+                        {
+                            "marker": "44",
+                            "kind": "explanatory",
+                            "text": "44 reken dat mij toe: Namelijk alsof ik het u schuldig ware. Hier ziet men wat eigenlijk het woord toerekenen betekent, dat bij gelijkenis van borgtocht gebruikt wordt in de leer van de rechtvaardigmaking des mensen voor God; Gen. 15:6; Rom. 4:3, enz. Genesis 15:6: En hij geloofde in den HEERE; en Hij rekende het hem tot gerechtigheid. Romeinen 4:3: Want wat zegt de Schrift? En Abraham geloofde God, en het is hem gerekend tot rechtvaardigheid."
+                        }
+                    ]
+                },
+                {
+                    "verse": 19,
+                    "text": "Ik, Paulus, heb het geschreven met deze mijn hand, ik zal het betalen; opdat ik u niet zegge, dat gij ook uzelven mij daartoe schuldig zijt.",
+                    "notes": [
+                        {
+                            "marker": "45",
+                            "kind": "explanatory",
+                            "text": "45 Ik, Paulus: Dit is als een handschrift of obligatie, waarin hij belooft voor Onesimus de schade te betalen, die hij zijn heer gedaan had, opdat de verzoening daarom niet achterblijve."
+                        },
+                        {
+                            "marker": "46",
+                            "kind": "explanatory",
+                            "text": "46 uzelven mij: Namelijk daar ik door mijn prediking en onderwijzing u tot Christus bekeerd en behouden heb; om welke grote weldaad gij niet alleen uw goederen, maar uzelf mij schuldig zijt. En daarom behoort gij deze betaling van mij niet te begeren."
+                        }
+                    ]
+                },
+                {
+                    "verse": 20,
+                    "text": "Ja, broeder, laat mij uwer hierin genieten in den Heere; verkwik mijn ingewanden in den Heere.",
+                    "notes": [
+                        {
+                            "marker": "47",
+                            "kind": "explanatory",
+                            "text": "Grieks, Nai (Ναί); welk woord gebruikt wordt niet alleen om de waarheid te bevestigen, maar ook om te smeken; gelijk het Hebr. woord ana, of, na, en het woord ei doch, ei lieve, in onze taal. Zie Matth. 15:27; Openb. 22:20. Mattheüs 15:27: En zij zeide: Ja, Heere! doch de hondekens eten ook van de brokjes die er vallen van de tafel van hun heren. Openbaring 22:20: Die deze dingen getuigt, zegt: Ja, Ik kom haastiglijk. Amen. Ja, kom, Heere Jezus!"
+                        },
+                        {
+                            "marker": "48",
+                            "kind": "explanatory",
+                            "text": "Dat is, deze vrucht of weldaad van u."
+                        },
+                        {
+                            "marker": "49",
+                            "kind": "explanatory",
+                            "text": "Hij gebruikt hier een Grieks woord, waarnaar Onesimus genaamd was, dat zoveel is te zeggen als profijtig, of een waarvan men vrucht, hulp, of vreugde geniet."
+                        },
+                        {
+                            "marker": "50",
+                            "kind": "explanatory",
+                            "text": "50 in den Heere: Dat is, volgens het bevel en den wil des Heeren; of, in des Heeren naam, om des Heeren wil, tot wien hij nu bekeerd is."
+                        },
+                        {
+                            "marker": "51",
+                            "kind": "explanatory",
+                            "text": "Zie van deze wijze van spreken vers 7. Filemon 1:7: Want wij hebben grote vreugde en vertroosting over uw liefde, dat de ingewanden der heiligen verkwikt zijn geworden door u, broeder!"
+                        },
+                        {
+                            "marker": "52",
+                            "kind": "explanatory",
+                            "text": "52 mijn ingewanden: Dit kan verstaan worden, òf van Onesimus, gelijk vers 12. Filemon 1:12: Doch gij, neem hem, dat is mijn ingewanden, weder aan;"
+                        }
+                    ]
+                },
+                {
+                    "verse": 21,
+                    "text": "Ik heb aan u geschreven, vertrouwende op uw gehoorzaamheid; en ik weet, dat gij doen zult ook boven hetgeen ik zeg.",
+                    "notes": [
+                        {
+                            "marker": "53",
+                            "kind": "explanatory",
+                            "text": "53 op uw gehoorzaamheid: Dat is, dat gij naar mij zult luisteren en mijn verzoek plaats geven."
+                        }
+                    ]
+                },
+                {
+                    "verse": 22,
+                    "text": "En bereid mij ook tegelijk een herberg; want ik hoop, dat ik door uw gebeden ulieden zal geschonken worden.",
+                    "notes": [
+                        {
+                            "marker": "54",
+                            "kind": "explanatory",
+                            "text": "54 En bereid mij: Dit doet hij er bij, opdat Filemon, verstaande dat Paulus zelf daar zou komen, te minder dit hem zou weigeren."
+                        },
+                        {
+                            "marker": "55",
+                            "kind": "explanatory",
+                            "text": "55 door uw gebeden: Die gij voor mijn verlossing doet."
+                        },
+                        {
+                            "marker": "56",
+                            "kind": "explanatory",
+                            "text": "56 zal geschonken worden: Dat is, zal van God uit genade verlost worden, en ulieden gelijk als uit den dood wedergegeven worden. Zie dergelijke wijze van spreken Hand. 27:24; Filipp. 1:25. Handelingen 27:24: Zeggende: Vrees niet, Paulus, gij moet voor den keizer gesteld worden; en zie, God heeft u geschonken allen, die met u varen. Filippensen 1:25: En dit vertrouw en weet ik, dat ik zal blijven, en met u allen zal verblijven tot uw bevordering en blijdschap des geloofs;"
+                        },
+                        {
+                            "marker": "g",
+                            "kind": "crossref",
+                            "text": "Hebr. 13:2. Hebreeën 13:2: Vergeet de herbergzaamheid niet; want hierdoor hebben sommigen onwetend engelen geherbergd."
+                        },
+                        {
+                            "marker": "h",
+                            "kind": "crossref",
+                            "text": "Filip. 1:25. Filippensen 1:25: En dit vertrouw en weet ik, dat ik zal blijven, en met u allen zal verblijven tot uw bevordering en blijdschap des geloofs;"
+                        }
+                    ]
+                },
+                {
+                    "verse": 23,
+                    "text": "U groeten Epafras, mijn medegevangene in Christus Jezus,",
+                    "notes": [
+                        {
+                            "marker": "i",
+                            "kind": "crossref",
+                            "text": "Kolos. 1:7; Kolos. 4:12. Kolossensen 1:7: Gelijk gij ook geleerd hebt van Epafras, onzen geliefden mededienstknecht, dewelke een getrouw dienaar van Christus is voor u; Kolossensen 4:12: U groet Epafras, die uit de uwen is, een dienstknecht van Christus, te allen tijde strijdende voor u in de gebeden, opdat gij staan moogt volmaakt en volkomen in al den wil van God."
+                        }
+                    ]
+                },
+                {
+                    "verse": 24,
+                    "text": "Markus, Aristarchus, Demas, Lukas, mijn medearbeiders.",
+                    "notes": [
+                        {
+                            "marker": "k",
+                            "kind": "crossref",
+                            "text": "Hand. 12:12; idem 12:25; Hand. 15:37; Kolos. 4:10; 2 Tim. 4:11; 1 Petr. 5:13. Handelingen 12:12: En als hij alles overlegd had, ging hij naar het huis van Maria, de moeder van Johannes, die toegenaamd was Markus, alwaar velen samenvergaderd en biddende waren. Handelingen 12:25: Barnabas nu en Saulus keerden wederom van Jeruzalem, als zij den dienst volbracht hadden, medegenomen hebbende ook Johannes, die toegenaamd werd Markus. Handelingen 15:37: En Barnabas ried, dat zij Johannes, die genaamd is Markus, zouden medenemen. Kolossensen 4:10: U groet Aristarchus, mijn medegevangene; en Markus, de neef van Barnabas, aangaande welken gij bevelen ontvangen hebt; zo hij tot u komt, ontvangt hem; 2 Timotheüs 4:11: Lukas is alleen met mij. Neem Markus mede, en breng hem met u; want hij is mij zeer nut tot den dienst. 1 Petrus 5:13: U groet de medeuitverkorene Gemeente, die in Babylon is, en Markus, mijn zoon."
+                        },
+                        {
+                            "marker": "l",
+                            "kind": "crossref",
+                            "text": "Hand. 19:29; Hand. 20:4; Hand. 27:2; Kolos. 4:10. Handelingen 19:29: En de gehele stad werd vol verwarring; en zij liepen met een gedruis eendrachtelijk naar de schouwplaats, met zich trekkende Gajus en Aristarchus, Macedoniërs, metgezellen van Paulus op de reis. Handelingen 20:4: En hem vergezelschapte tot in Azië Sopater van Berea; en van de Thessalonicensen Aristarchus en Sekundus; en Gajus van Derbe, en Timotheüs en van die van Azië Tychikus en Trofimus. Handelingen 27:2: En in een Adramyttenisch schip gegaan zijnde, alzo wij de plaatsen langs Azië bevaren zouden, voeren wij af; en Aristarchus, de Macedoniër van Thessalonica, was met ons. Kolossensen 4:10: U groet Aristarchus, mijn medegevangene; en Markus, de neef van Barnabas, aangaande welken gij bevelen ontvangen hebt; zo hij tot u komt, ontvangt hem;"
+                        },
+                        {
+                            "marker": "m",
+                            "kind": "crossref",
+                            "text": "Kolos. 4:14; 2 Tim. 4:10. Kolossensen 4:14: U groet Lukas, de medicijnmeester, de geliefde, en Demas. 2 Timotheüs 4:10: Want Demas heeft mij verlaten, hebbende de tegenwoordige wereld liefgekregen, en is naar Thessalonica gereisd; Krescens naar Galatië, Titus naar Dalmatië."
+                        },
+                        {
+                            "marker": "n",
+                            "kind": "crossref",
+                            "text": "Kolos. 4:14; 2 Tim. 4:11. Kolossensen 4:14: U groet Lukas, de medicijnmeester, de geliefde, en Demas. 2 Timotheüs 4:11: Lukas is alleen met mij. Neem Markus mede, en breng hem met u; want hij is mij zeer nut tot den dienst."
+                        }
+                    ]
+                },
+                {
+                    "verse": 25,
+                    "text": "De genade van onzen Heere Jezus Christus zij met uw geest. Amen.",
+                    "notes": [
+                        {
+                            "marker": "57",
+                            "kind": "explanatory",
+                            "text": "57 met uw geest: Dat is, met ulieder geest. Zie Gal. 6:18; 2 Tim. 4:22. Galaten 6:18: De genade van onzen Heere Jezus Christus zij met uw geest, broeders! Amen. 2 Timotheüs 4:22: De Heere Jezus Christus zij met uw geest. De genade zij met ulieden. Amen."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
