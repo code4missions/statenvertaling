@@ -3918,7 +3918,7 @@
                         {
                             "marker": "33",
                             "kind": "explanatory",
-                            "text": "Te weten, die met een stompe bijl hout wil klieven."
+                            "text": "Dat is, maar de wijsheid is de beste hulp om iets terdege richtig te maken. Anders, maar de wijsheid is ene treffelijke beslichting; dat is, als men iets recht en wel verrichten wil, zo is het met geweld niet te doen, gelijk als wanneer men hout klieft, maar met wijsheid en verstand."
                         }
                     ]
                 },
@@ -4130,6 +4130,11 @@
                     "verse": 20,
                     "text": "Vloek den koning niet, zelfs in uw gedachten, en vloek den rijke niet in het binnenste uwer slaapkamer; want het gevogelte des hemels zou de stem wegvoeren, en het gevleugelde zou het woord te kennen geven.",
                     "notes": [
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "Exod. 22:28. Exodus 22:28: De goden zult gij niet vloeken, en de oversten in uw volk zult gij niet lasteren."
+                        },
                         {
                             "marker": "62",
                             "kind": "explanatory",

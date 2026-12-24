@@ -270,7 +270,7 @@
                         {
                             "marker": "18",
                             "kind": "explanatory",
-                            "text": "openbaarlijk te schande maken: Het Griekse woord betekent zoveel als iemand tot een voorbeeld openlijk tentoonstellen en smaadheid aandoen."
+                            "text": "openbaarlijk te schande maken: Het Griekse woord betekent zoveel als iemand, anderen tot een voorbeeld, openlijk tentoonstellen en smaadheid aandoen."
                         },
                         {
                             "marker": "19",
@@ -3055,18 +3055,34 @@
                             "marker": "13",
                             "kind": "explanatory",
                             "text": "zijn vrouws moeder: Waaruit blijkt dat de apostel Petrus getrouwd is geweest en, apostel geworden zijnde, zijn huisvrouw niet heeft verlaten; zie ook 1 Kor. 9:5 . 1 Korinthiërs 9:5 : Hebben wij niet macht, om een vrouw, een zuster zijnde, met ons om te leiden, gelijk ook de andere apostelen, en de broeders des Heeren, en Cefas?"
+                        },
+                        {
+                            "marker": "*",
+                            "kind": "other",
+                            "text": "liggen: Grieks, geworpen."
                         }
                     ]
                 },
                 {
                     "verse": 15,
                     "text": "En Hij raakte haar hand aan, en de koorts verliet haar; en zij stond op, en diende henlieden.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "*",
+                            "kind": "other",
+                            "text": "henlieden: Anders, Hem."
+                        }
+                    ]
                 },
                 {
                     "verse": 16,
                     "text": "En als het laat geworden was, hebben zij velen, van den duivel bezeten, tot Hem gebracht, en Hij wierp de boze geesten uit met den woorde, en Hij genas allen, die kwalijk gesteld waren;",
                     "notes": [
+                        {
+                            "marker": "*",
+                            "kind": "other",
+                            "text": "laat: Of, avond."
+                        },
                         {
                             "marker": "14",
                             "kind": "explanatory",
@@ -4071,6 +4087,11 @@
                             "marker": "l",
                             "kind": "crossref",
                             "text": "Marc. 6:11 ; Lukas 10:12 . Marcus 6:11 : En zo wie u niet zullen ontvangen, noch u horen, vertrekkende van daar, schudt het stof af, dat onder aan uw voeten is, hun tot een getuigenis. Voorwaar zeg Ik u: Het zal Sodom en Gomorra verdragelijker zijn in den dag des oordeels dan dezelve stad. Lukas 10:12 : En Ik zeg u, dat het dien van Sodom verdragelijker wezen zal in dien dag, dan dezelve stad."
+                        },
+                        {
+                            "marker": "19",
+                            "kind": "explanatory",
+                            "text": "den lande: Of, den lande van die van Sodom en Gomorra."
                         }
                     ]
                 },
@@ -4084,7 +4105,7 @@
                             "text": "Lukas 10:3 . Lukas 10:3 : Gaat henen; ziet, Ik zend u als lammeren in het midden der wolven."
                         },
                         {
-                            "marker": "19",
+                            "marker": "20",
                             "kind": "explanatory",
                             "text": "Of, eenvoudig. Het Griekse woord is genomen bij gelijkenis van dingen, die onvermengd en onvervalst zijn."
                         }
@@ -4100,7 +4121,7 @@
                             "text": "Matth. 24:9 ; Lukas 21:12 ; Joh. 15:20 ; Joh. 16:2 ; Openb. 2:10 . Mattheüs 24:9 : Alsdan zullen zij u overleveren in verdrukking, en zullen u doden, en gij zult gehaat worden van alle volken, om Mijns Naams wil. Lukas 21:12 : Maar voor dit alles, zullen zij hun handen aan ulieden slaan, en u vervolgen, u overleverende in de synagogen en gevangenissen; en gij zult getrokken worden voor koningen en stadhouders, om Mijns Naams wil. Johannes 15:20 : Gedenk des woords, dat Ik u gezegd heb: Een dienstknecht is niet meerder dan zijn heer. Indien zij Mij vervolgd hebben, zij zullen ook u vervolgen; indien zij Mijn woord bewaard hebben, zij zullen ook het uwe bewaren. Johannes 16:2 : Zij zullen u uit de synagogen werpen; ja, de ure komt, dat een iegelijk, die u zal doden, zal menen Gode een dienst te doen. Openbaring 2:10 : Vrees geen der dingen, die gij lijden zult. Ziet, de duivel zal enigen van ulieden in de gevangenis werpen, opdat gij verzocht wordt; en gij zult een verdrukking hebben van tien dagen. Zijt getrouw tot den dood, en Ik zal u geven de kroon des levens."
                         },
                         {
-                            "marker": "20",
+                            "marker": "21",
                             "kind": "explanatory",
                             "text": "Grieks, Synedria (συνέδρια). Zie daarvan de verklaring Matth. 5:22 , en een voorbeeld Hand. 5:40 . Mattheüs 5:22 : Doch Ik zeg u: Zo wie te onrecht op zijn broeder toornig is, die zal strafbaar zijn door het gericht; en wie tot zijn broeder zegt: Raka! die zal strafbaar zijn door den groten raad; maar wie zegt: Gij dwaas! die zal strafbaar zijn door het helse vuur. Handelingen 5:40 : En zij gaven hem gehoor; en als zij de apostelen tot zich geroepen hadden, geselden zij dezelve, en geboden hun, dat zij niet zouden spreken in den Naam van Jezus; en lieten hen gaan."
                         }
@@ -4116,7 +4137,7 @@
                             "text": "Hand. 24:1 ; Hand. 25:4 . Handelingen 24:1 : En vijf dagen daarna kwam de hogepriester Ananias af met de ouderlingen, en een zekeren voorspraak, genaamd Tertullus, dewelke verschenen voor den stadhouder tegen Paulus. Handelingen 25:4 : Doch Festus antwoordde, dat Paulus te Cesarea bewaard werd, en dat hij zelf haast derwaarts zou verreizen."
                         },
                         {
-                            "marker": "21",
+                            "marker": "22",
                             "kind": "explanatory",
                             "text": "stadhouders en koningen: Namelijk der provinciën, gelijk waren Festus en Felix, en dergelijken. Zie Hand. 24:10 en 1 Petr. 2:14 . Zie ook dergelijke Neh. 5:14 . Handelingen 24:10 : Maar Paulus, als hem de stadhouder gewenkt had, dat hij zou spreken, antwoordde: Dewijl ik weet, dat gij nu vele jaren over dit volk rechter zijt geweest, zo verantwoord ik mijzelven met des te beteren moed. 1 Petrus 2:14 : Hetzij den stadhouderen, als die van hem gezonden worden, tot straf wel der kwaaddoeners, maar tot prijs dergenen, die goed doen. Nehemia 5:14 : Ook van dien dag af, dat hij mij bevolen heeft hun landvoogd te zijn in het land Juda, van het twintigste jaar af, tot het twee en dertigste jaar van den koning Arthahsasta, zijnde twaalf jaren, heb ik, met mijn broederen, het brood des landvoogds niet gegeten."
                         }
@@ -4132,7 +4153,7 @@
                             "text": "Marc. 13:11 ; Lukas 12:11 ; Lukas 21:14 . Marcus 13:11 : Doch wanneer zij u leiden zullen, om u over te leveren, zo zijt te voren niet bezorgd, wat gij spreken zult, en bedenkt het niet; maar zo wat u in die ure gegeven zal worden, spreekt dat; want gij zijt het niet, die spreekt, maar de Heilige Geest. Lukas 12:11 : En wanneer zij u heenbrengen zullen in de synagogen, en tot de overheden en de machten, zo zijt niet bezorgd, hoe of wat gij tot verantwoording zeggen, of wat gij spreken zult; Lukas 21:14 : Neemt dan in uw harten voor, van te voren niet te overdenken, hoe gij u verantwoorden zult;"
                         },
                         {
-                            "marker": "22",
+                            "marker": "23",
                             "kind": "explanatory",
                             "text": "bezorgd zijn: Niet dat wij ons tevoren niet zouden mogen bedenken, of God om wijsheid bidden, maar dat wij daarover niet te zeer beangst of bekommerd moeten zijn. Zie Hand. 4:29 . Handelingen 4:29 : En nu dan, Heere, zie op hun dreigingen, en geef Uw dienstknechten met alle vrijmoedigheid Uw woord te spreken;"
                         }
@@ -4153,7 +4174,7 @@
                             "text": "Micha 7:2 ; idem v. 5 ; Lukas 21:16 . Micha 7:2 : De goedertierene is vergaan uit het land, en er is niemand oprecht onder de mensen; zij loeren altemaal op bloed, zij jagen, een iegelijk zijn broeder, met een jachtgaren. Micha 7:5 : Gelooft een vriend niet, vertrouwt niet op een voornaamsten vriend; bewaar de deuren uws monds voor haar, die in uw schoot ligt. Lukas 21:16 : En gij zult overgeleverd worden ook van ouders, en broeders, en magen, en vrienden; en zij zullen er sommigen uit u doden."
                         },
                         {
-                            "marker": "23",
+                            "marker": "24",
                             "kind": "explanatory",
                             "text": "Of, ter dood brengen."
                         }
@@ -4180,7 +4201,7 @@
                             "text": "Matth. 2:13 ; Matth. 4:12 ; Matth. 12:15 ; Hand. 8:1 ; Hand. 9:25 ; Hand. 14:6 . Mattheüs 2:13 : Toen zij nu vertrokken waren, ziet, de engel des Heeren verschijnt Jozef in den droom, zeggende: Sta op, en neem tot u het Kindeken en Zijn moeder, en vlied in Egypte, en wees aldaar, totdat ik het u zeggen zal; want Herodes zal het Kindeken zoeken, om Hetzelve te doden. Mattheüs 4:12 : Als nu Jezus gehoord had, dat Johannes overgeleverd was, is Hij wedergekeerd naar Galilea; Mattheüs 12:15 : Maar Jezus, dat wetende, vertrok van daar, en vele scharen volgden Hem, en Hij genas ze allen. Handelingen 8:1 : En Saulus had mede een welbehagen aan zijn dood. En er werd te dien dage een grote vervolging tegen de Gemeente, die te Jeruzalem was; en zij werden allen verstrooid door de landen van Judea en Samaria, behalve de apostelen. Handelingen 9:25 : Doch de discipelen namen hem des nachts, en lieten hem neder door den muur, hem aflatende in een mand. Handelingen 14:6 : Zijn zij, alles overlegd hebbende, gevlucht naar de steden van Lykaonië, namelijk Lystre en Derbe, en het omliggende land;"
                         },
                         {
-                            "marker": "24",
+                            "marker": "25",
                             "kind": "explanatory",
                             "text": "gekomen zijn: Dat is, zal wederom bij u komen en u ontmoeten."
                         }
@@ -4207,7 +4228,7 @@
                             "text": "Matth. 9:34 ; Matth. 12:24 ; Marc. 3:22 ; Lukas 11:15 ; Joh. 8:48 . Mattheüs 9:34 : Maar de Farizeën zeiden: Hij werpt de duivelen uit door den overste der duivelen. Mattheüs 12:24 : Maar de Farizeën, dit gehoord hebbende, zeiden: Deze werpt de duivelen niet uit, dan door Beëlzebul, den overste der duivelen. Marcus 3:22 : En de Schriftgeleerden, die van Jeruzalem afgekomen waren, zeiden: Hij heeft Beëlzebul, en door den overste der duivelen werpt Hij de duivelen uit. Lukas 11:15 : Maar sommigen van hen zeiden: Hij werpt de duivelen uit door Beëlzebul, den overste der duivelen. Johannes 8:48 : De Joden dan antwoordden en zeiden tot Hem: Zeggen wij niet wel, dat Gij een Samaritaan zijt, en den duivel hebt?"
                         },
                         {
-                            "marker": "25",
+                            "marker": "26",
                             "kind": "explanatory",
                             "text": "Anderen lezen Beëlzebub , welke was de opperste afgod der Ekroniten, 2 Kon. 1:2 , met welke naam de Joden de Overste der Duivelen noemden, omdat de afgoden der heidenen Duivelen waren. Zie 1 Kor. 10:20 . 2 Koningen 1:2 : En Ahazia viel door een tralie in zijn opperzaal, die te Samaria was, en werd krank. En hij zond boden, en zeide tot hen: Gaat heen, vraagt Baäl-zebub, den god van Ekron, of ik van deze krankheid genezen zal. 1 Korinthiërs 10:20 : Ja, ik zeg, dat hetgeen de heidenen offeren, zij den duivelen offeren, en niet Gode; en ik wil niet, dat gij met de duivelen gemeenschap hebt."
                         }
@@ -4234,12 +4255,12 @@
                     "text": "Hetgeen Ik u zeg in de duisternis, zegt het in het licht; en hetgeen gij hoort in het oor, predikt dat op de daken.",
                     "notes": [
                         {
-                            "marker": "26",
+                            "marker": "27",
                             "kind": "explanatory",
                             "text": "in het oor: Dat is, wat gij van mij in het bijzonder hebt gehoord, verkondigt dat openbaar of overluid."
                         },
                         {
-                            "marker": "27",
+                            "marker": "28",
                             "kind": "explanatory",
                             "text": "op de daken: De daken van de Joodse huizen waren boven plat, met een leuning rondom, vanwaar men gemakkelijk de lieden op de straten kon aanspreken. Zie Deut. 22:8 . Deuteronomium 22:8 : Wanneer gij een nieuw huis zult bouwen, zo zult gij op uw dak een leuning maken; opdat gij geen bloedschuld op uw huis legt, wanneer iemand, vallende, daarvan afviel."
                         }
@@ -4261,12 +4282,12 @@
                     "text": "Worden niet twee musjes om een penningsken verkocht? En niet een van deze zal op de aarde vallen zonder uw Vader.",
                     "notes": [
                         {
-                            "marker": "28",
+                            "marker": "29",
                             "kind": "explanatory",
                             "text": "Anders, vogeltjes."
                         },
                         {
-                            "marker": "29",
+                            "marker": "30",
                             "kind": "explanatory",
                             "text": "een penningsken verkocht: Grieks, Assarion (ἀσσαρίου); hetwelk een penning was, wegende ontrent vier greinen of azen zilvers, doende omtrent een duit (ruim 1/2 cent)."
                         }
@@ -4298,7 +4319,7 @@
                             "text": "Marc. 8:38 ; Lukas 9:26 ; Lukas 12:8 ; 2 Tim. 2:12 . Marcus 8:38 : Want zo wie zich Mijns en Mijner woorden zal geschaamd hebben, in dit overspelig en zondig geslacht, diens zal Zich de Zoon des mensen ook schamen, wanneer Hij zal komen in de heerlijkheid Zijns Vaders, met de heilige engelen. Lukas 9:26 : Want zo wie zich Mijns en Mijner woorden zal geschaamd hebben, diens zal de Zoon des mensen Zich schamen, wanneer Hij komen zal in Zijn heerlijkheid, en in de heerlijkheid des Vaders, en der heilige engelen. Lukas 12:8 : En Ik zeg u: Een iegelijk, die Mij belijden zal voor de mensen, dien zal ook de Zoon des mensen belijden voor de engelen Gods. 2 Timotheüs 2:12 : Indien wij verdragen, wij zullen ook met Hem heersen; indien wij Hem verloochenen, Hij zal ons ook verloochenen;"
                         },
                         {
-                            "marker": "30",
+                            "marker": "31",
                             "kind": "explanatory",
                             "text": "belijden voor mijn Vader: Dat is, voor mijn ware discipelen erkennen; gelijk verlochenen is voor zijn ware discipelen niet erkennen. Zie Matth. 7:23 . Mattheüs 7:23 : En dan zal Ik hun openlijk aanzeggen: Ik heb u nooit gekend; gaat weg van Mij, gij, die de ongerechtigheid werkt!"
                         }
@@ -4319,7 +4340,7 @@
                             "text": "Lukas 12:51 . Lukas 12:51 : Meent gij, dat Ik gekomen ben, om vrede te geven op de aarde? Neen, zeg Ik u, maar veeleer verdeeldheid."
                         },
                         {
-                            "marker": "31",
+                            "marker": "32",
                             "kind": "explanatory",
                             "text": "Dat is onenigheid en vervolging, die op de predikatie zou volgen; waarvan oorzaak is, niet eigenlijk Christus, die de vredevorst is, Jes. 9:5 , of zijn Evangelie, hetwelk een Evangelie des vredes is, Ef. 6:15 , maar de moedwil dergenen, die het verwerpen, en de gelovigen haten en vijandig vervolgen. Jesaja 9:5 : Want een Kind is ons geboren, een Zoon is ons gegeven, en de heerschappij is op Zijn schouder; en men noemt Zijn naam Wonderlijk, Raad, Sterke God, Vader der eeuwigheid, Vredevorst; Efeziërs 6:15 : En de voeten geschoeid hebbende met bereidheid van het Evangelie des vredes;"
                         }
@@ -4335,7 +4356,7 @@
                             "text": "Micha 7:6 . Micha 7:6 : Want de zoon veracht den vader, de dochter staat op tegen haar moeder, de schoondochter tegen haar schoonmoeder; eens mans vijanden zijn zijn huisgenoten."
                         },
                         {
-                            "marker": "32",
+                            "marker": "33",
                             "kind": "explanatory",
                             "text": "Grieks, nieuwgehuwde, of bruid."
                         }
@@ -4384,7 +4405,7 @@
                             "text": "Matth. 16:25 ; Marc. 8:35 ; Lukas 9:24 ; Lukas 17:33 ; Joh. 12:25 . Mattheüs 16:25 : Want zo wie zijn leven zal willen behouden, die zal hetzelve verliezen; maar zo wie zijn leven verliezen zal, om Mijnentwil, die zal hetzelve vinden. Marcus 8:35 : Want zo wie zijn leven zal willen behouden, die zal hetzelve verliezen; maar zo wie zijn leven zal verliezen, om Mijnentwil, en om des Evangelies wil, die zal hetzelve behouden. Lukas 9:24 : Want zo wie zijn leven behouden wil, die zal het verliezen; maar zo wie zijn leven verliezen zal, om Mijnentwil, die zal het behouden. Lukas 17:33 : Zo wie zijn leven zal zoeken te behouden, die zal het verliezen; en zo wie hetzelve zal verliezen, die zal het in het leven behouden. Johannes 12:25 : Die zijn leven liefheeft, zal hetzelve verliezen; en die zijn leven haat in deze wereld, zal hetzelve bewaren tot het eeuwige leven."
                         },
                         {
-                            "marker": "33",
+                            "marker": "34",
                             "kind": "explanatory",
                             "text": "ziel vindt: Dat is, die zijn leven zal willen behouden met verlochening mijns naams, die zal het ware leven, namelijk de zaligheid, verliezen."
                         }
@@ -4411,7 +4432,7 @@
                             "text": "1 Kon. 17:10 ; 1 Kon. 18:4 ; 2 Kon. 4:8 . 1 Koningen 17:10 : Toen maakte hij zich op, en ging naar Zarfath. Als hij nu aan de poort der stad kwam, ziet, zo was daar een weduwvrouw, hout lezende; en hij riep tot haar, en zeide: Haal mij toch een weinig waters in dit vat, dat ik drinke. 1 Koningen 18:4 : Want het geschiedde, als Izebel de profeten des HEEREN uitroeide, dat Obadja honderd profeten nam, en verborg ze bij vijftig man in een spelonk, en onderhield hen met brood en water. 2 Koningen 4:8 : Het geschiedde ook op een dag, als Elisa naar Sunem doortrok, dat aldaar een grote vrouw was, dewelke hem aanhield om brood te eten. Voorts geschiedde het, zo dikwijls hij doortrok, week hij daarin, om brood te eten."
                         },
                         {
-                            "marker": "34",
+                            "marker": "35",
                             "kind": "explanatory",
                             "text": "in den naam eens profeten: Dat is, om diens wil, dat hij een profeet of oprecht leraar is van het heilig Evangelie."
                         }
@@ -4427,12 +4448,12 @@
                             "text": "Matth. 25:40 ; Marc. 9:41 ; Hebr. 6:10 . Mattheüs 25:40 : En de Koning zal antwoorden en tot hen zeggen: Voorwaar zeg Ik u: Voor zoveel gij dit een van deze Mijn minste broeders gedaan hebt, zo hebt gij dat Mij gedaan. Marcus 9:41 : Want zo wie ulieden een beker water zal te drinken geven in Mijn Naam, omdat gij discipelen van Christus zijt, voorwaar zeg Ik u, hij zal zijn loon geenszins verliezen. Hebreeën 6:10 : Want God is niet onrechtvaardig dat Hij uw werk zou vergeten, en den arbeid der liefde, die gij aan Zijn Naam bewezen hebt, als die de heiligen gediend hebt en nog dient."
                         },
                         {
-                            "marker": "35",
+                            "marker": "36",
                             "kind": "explanatory",
                             "text": "kleinen te drinken geeft: Dat is, die hier klein geacht worden; of die voor de allerminsten zouden mogen gerekend worden."
                         },
                         {
-                            "marker": "36",
+                            "marker": "37",
                             "kind": "explanatory",
                             "text": "een beker koud water : Dat is, ook de allerminste dienst of weldaad, omdat hij een oprecht discipel en lidmaat van Christus is."
                         }
@@ -6358,7 +6379,7 @@
                         {
                             "marker": "4",
                             "kind": "explanatory",
-                            "text": "Deze Herodias was de huisvrouw van Filippus, den broeder van Herodes, door wien zij verleid zijnde, haren man verlaten heeft, en bij diens leven Herodes tot zijne vrouw genomen was. Zie Josef. Antiq. lib. 18, cap. 7,9."
+                            "text": "Deze Herodias was de huisvrouw van Filippus, den broeder van Herodes, door wien zij verleid zijnde, haren man verlaten heeft, en bij diens leven van Herodes tot zijne vrouw genomen was. Zie Josef. Antiq. lib. 18, cap. 7,9."
                         }
                     ]
                 },

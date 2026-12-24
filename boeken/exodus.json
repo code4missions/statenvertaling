@@ -1431,7 +1431,7 @@
                         {
                             "marker": "38",
                             "kind": "explanatory",
-                            "text": "Te weten, mededogendheid, gelijk Exod. 3:7 . Exodus 3:7 : En de HEERE zeide: Ik heb zeer wel gezien de verdrukking Mijns volks, hetwelk in Egypte is, en heb hun geschrei gehoord, vanwege hun drijvers; want Ik heb hun smarten bekend."
+                            "text": "Te weten, met mededogendheid, gelijk Exod. 3:7 . Exodus 3:7 : En de HEERE zeide: Ik heb zeer wel gezien de verdrukking Mijns volks, hetwelk in Egypte is, en heb hun geschrei gehoord, vanwege hun drijvers; want Ik heb hun smarten bekend."
                         }
                     ]
                 }
@@ -7909,7 +7909,7 @@
                         {
                             "marker": "21",
                             "kind": "explanatory",
-                            "text": "haar huwelijksplicht niet onttrekken: Versta door den huwelijksplicht datgene, waarvan de apostel sprekt 1 Kor. 7:3 . Anders, bijwoning. 1 Korinthiërs 7:3 : De man zal aan de vrouw de schuldige goedwilligheid betalen; en desgelijks ook de vrouw aan den man."
+                            "text": "haar huwelijksplicht niet onttrekken: Versta door den huwelijksplicht datgene, waarvan de apostel spreekt 1 Kor. 7:3 . Anders, bijwoning. 1 Korinthiërs 7:3 : De man zal aan de vrouw de schuldige goedwilligheid betalen; en desgelijks ook de vrouw aan den man."
                         }
                     ]
                 },
@@ -15500,22 +15500,46 @@
                 {
                     "verse": 1,
                     "text": "Hij maakte ook het brandofferaltaar van sittimhout; vijf ellen was deszelfs lengte, en vijf ellen zijn breedte, vierkant, en drie ellen zijn hoogte.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "a",
+                            "kind": "crossref",
+                            "text": "Exod. 27:1. Exodus 27:1: Gij zult ook een altaar maken van sittimhout; vijf ellen zal de lengte zijn, en vijf ellen de breedte (vierkant zal dit altaar zijn), en drie ellen zijn hoogte."
+                        }
+                    ]
                 },
                 {
                     "verse": 2,
                     "text": "En hij maakte deszelfs hoornen op zijn vier hoeken; uit hetzelve waren zijn hoornen; en hij overtrok het met koper.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "b",
+                            "kind": "crossref",
+                            "text": "Exod. 27:2. Exodus 27:2: En gij zult zijn hoornen maken op zijn vier hoeken; uit hetzelve zullen zijn hoornen zijn, en gij zult het met koper overtrekken."
+                        }
+                    ]
                 },
                 {
                     "verse": 3,
                     "text": "Hij maakte ook al het gereedschap des altaars, de potten, en de schoffelen, en de besprengbekkens, en de krauwelen, en de koolpannen; al zijn vaten maakte hij van koper.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "c",
+                            "kind": "crossref",
+                            "text": "Exod. 27:3. Exodus 27:3: Gij zult het ook potten maken, om zijn as te ontvangen, ook zijn schoffelen, en zijn besprengbekkens, en zijn krauwelen, en zijn koolpannen; al zijn gereedschap zult gij van koper maken."
+                        }
+                    ]
                 },
                 {
                     "verse": 4,
                     "text": "Ook maakte hij aan het altaar een rooster van koperen netwerk, onder zijn omloop, van beneden tot zijn midden toe.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "d",
+                            "kind": "crossref",
+                            "text": "Exod. 27:4, 27:5. Exodus 27:4: Gij zult het een rooster maken van koperen netwerk; en gij zult aan dat net vier koperen ringen maken aan zijn vier einden. Exodus 27:5: En gij zult het onder den omloop des altaars van beneden opleggen, alzo dat het net tot het midden des altaars zij."
+                        }
+                    ]
                 },
                 {
                     "verse": 5,
@@ -15530,22 +15554,51 @@
                 {
                     "verse": 7,
                     "text": "En hij deed de handbomen in de ringen, aan de zijden des altaars, dat men het met dezelve droeg; hij maakte hetzelve hol van planken.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "e",
+                            "kind": "crossref",
+                            "text": "Exod. 27:8. Exodus 27:8: Gij zult hetzelve hol van planken maken; gelijk als Hij u op den berg gewezen heeft, alzo zullen zij doen."
+                        }
+                    ]
                 },
                 {
                     "verse": 8,
                     "text": "Hij maakte ook het koperen wasvat, met zijn koperen voet, van de spiegels der te hoop komende vrouwen, die te hoop kwamen voor de deur van de tent der samenkomst.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "f",
+                            "kind": "crossref",
+                            "text": "Exod. 30:18. Exodus 30:18: Gij zult ook een koperen wasvat maken, met zijn koperen voet, om te wassen; en gij zult het zetten tussen de tent der samenkomst, en tussen het altaar, en gij zult water daarin doen;"
+                        },
+                        {
+                            "marker": "1",
+                            "kind": "explanatory",
+                            "text": "der te hoop komende vrouwen: Te weten, om zich te laten gebruiken in den dienst des tabernakels, gelijk de vrouwen, 1 Sam. 2:22; of, die daar bijeenkwamen, om zich met vasten en bidden te oefenen, gelijk de profetes Anna, Luk. 2:37. Doch inzonderheid om hun koperen spiegels tot dit werk te brengen. 1 Samuël 2:22: Doch Eli was zeer oud, en hoorde al, wat zijn zonen aan gans Israël deden, en dat zij sliepen bij de vrouwen, die met hopen samenkwamen aan de deur van de tent der samenkomst. Lukas 2:37: En zij was een weduwe van omtrent vier en tachtig jaren, dewelke niet week uit den tempel, met vasten en bidden, God dienende nacht en dag."
+                        }
+                    ]
                 },
                 {
                     "verse": 9,
                     "text": "Hij maakte ook den voorhof, aan den zuidhoek zuidwaarts; de behangselen tot den voorhof waren van fijn getweernd linnen, van honderd ellen.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "g",
+                            "kind": "crossref",
+                            "text": "Exod. 27:9. Exodus 27:9: Gij zult ook den voorhof des tabernakels maken; aan den zuidhoek zuidwaarts, zullen aan den voorhof behangselen zijn van fijn getweernd linnen; de lengte ener zijde zal honderd ellen zijn."
+                        }
+                    ]
                 },
                 {
                     "verse": 10,
                     "text": "Hun twintig pilaren en derzelver twintig voeten, waren van koper; de haken dezer pilaren en hun banden waren van zilver.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "2",
+                            "kind": "explanatory",
+                            "text": "Hun twintig pilaren: Te weten, der behangselen."
+                        }
+                    ]
                 },
                 {
                     "verse": 11,
@@ -15570,7 +15623,13 @@
                 {
                     "verse": 15,
                     "text": "En aan de andere zijde van de deur des voorhofs, van hier en van daar, waren behangselen van vijftien ellen; hun pilaren drie en derzelver voeten drie.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "3",
+                            "kind": "explanatory",
+                            "text": "van hier en van daar: Dat is, aan beide de zijden."
+                        }
+                    ]
                 },
                 {
                     "verse": 16,
@@ -15585,7 +15644,13 @@
                 {
                     "verse": 18,
                     "text": "En het deksel van de poort des voorhofs was van geborduurd werk, van hemelsblauw, en purper, en scharlaken, en fijn getweernd linnen; en twintig ellen was de lengte, en de hoogte in de breedte was vijf ellen, tegenover de behangselen des voorhofs.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "4",
+                            "kind": "explanatory",
+                            "text": "tegenover: Of, gelijk als."
+                        }
+                    ]
                 },
                 {
                     "verse": 19,
@@ -15600,7 +15665,18 @@
                 {
                     "verse": 21,
                     "text": "Dit zijn de getelde dingen van den tabernakel, van den tabernakel der getuigenis, die geteld zijn naar den mond van Mozes, ten dienste der Levieten, door de hand van Ithamar, den zoon van den priester Aäron.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "5",
+                            "kind": "explanatory",
+                            "text": "naar den mond van Mozes: Dat is, naar het zeggen, of door het bevel."
+                        },
+                        {
+                            "marker": "6",
+                            "kind": "explanatory",
+                            "text": "door de hand van Ithamar: Zie Num. 4:33. Numeri 4:33: Dit is de dienst van de geslachten der zonen van Merari, naar hun gansen dienst, in de tent der samenkomst, onder de hand van Ithamar, den zoon van Aäron, den priester."
+                        }
+                    ]
                 },
                 {
                     "verse": 22,
@@ -15610,12 +15686,29 @@
                 {
                     "verse": 23,
                     "text": "En met hem Aholiab, de zoon van Ahisamach, van den stam van Dan, een werkmeester en vernuftig kunstenaar, en een borduurder in hemelsblauw, en in purper, en in scharlaken, en in fijn linnen.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "7",
+                            "kind": "explanatory",
+                            "text": "een werkmeester en vernuftig kunstenaar: Zie Exod. 35:35. Exodus 35:35: Hij heeft hen vervuld met wijsheid des harten, om te maken alle werk eens werkmeesters, en des allervernuftigsten handwerkers, en des borduurders in hemelsblauw, en in purper, in scharlaken, en in fijn linnen, en des wevers; makende alle werk, en bedenkende vernuftigen arbeid."
+                        }
+                    ]
                 },
                 {
                     "verse": 24,
                     "text": "Al het goud, dat tot het werk verarbeid is, in het ganse werk des heiligdoms, te weten, het goud des beweegoffers, was negen en twintig talenten, en zevenhonderd en dertig sikkelen, naar den sikkel des heiligdoms.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "8",
+                            "kind": "explanatory",
+                            "text": "talenten: Zie de aantekeningen Exod. 25:39. Exodus 25:39: Uit een talent louter goud zal men dat maken, met al dit gereedschap."
+                        },
+                        {
+                            "marker": "9",
+                            "kind": "explanatory",
+                            "text": "sikkel des heiligdoms: Zie Num. 3:47. Numeri 3:47: Gij zult voor elk hoofd vijf sikkels nemen; naar den sikkel des heiligdoms zult gij ze nemen; die sikkel is twintig gera."
+                        }
+                    ]
                 },
                 {
                     "verse": 25,
@@ -15625,7 +15718,23 @@
                 {
                     "verse": 26,
                     "text": "Een beka voor elk hoofd, dat is een halve sikkel, naar den sikkel des heiligdoms, van een ieder, die overging tot de getelden, van twintig jaren oud en daarboven, namelijk zeshonderd drie duizend, vijfhonderd en vijftig.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "10",
+                            "kind": "explanatory",
+                            "text": "beka: Dat is, een halve of gekloven sikkel."
+                        },
+                        {
+                            "marker": "11",
+                            "kind": "explanatory",
+                            "text": "hoofd: Hebreeuws, hersenbekken; dat is, persoon, gelijk Exod. 16:16. Exodus 16:16: Dit is het woord, dat de HEERE geboden heeft: Verzamelt daarvan een ieder naar dat hij eten mag, een gomer voor een hoofd, naar het getal van uw zielen; ieder zal nemen voor degenen, die in zijn tent zijn."
+                        },
+                        {
+                            "marker": "12",
+                            "kind": "explanatory",
+                            "text": "twintig jaren oud: Hebreeuws, een zoon van twintig jaren."
+                        }
+                    ]
                 },
                 {
                     "verse": 27,
@@ -15635,12 +15744,24 @@
                 {
                     "verse": 28,
                     "text": "Maar uit de duizend zevenhonderd vijf en zeventig sikkelen maakte hij de haken aan de pilaren, en hij overtrok hun hoofden, en omtoog ze met banden.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "13",
+                            "kind": "explanatory",
+                            "text": "hun hoofden: Te weten, der pilaren."
+                        }
+                    ]
                 },
                 {
                     "verse": 29,
                     "text": "Het koper nu des beweegoffers was zeventig talenten, en twee duizend vierhonderd sikkelen.",
-                    "notes": []
+                    "notes": [
+                        {
+                            "marker": "14",
+                            "kind": "explanatory",
+                            "text": "Het koper nu des beweegoffers: Dat is, het koper dat geofferd werd."
+                        }
+                    ]
                 },
                 {
                     "verse": 30,
