@@ -29,6 +29,10 @@ overgenomen:
   inleiding vóór elk boek zijn die van de Statenvertalers, naar de druk van 1657: hun woorden
   en zinsbouw, in de spelling van de gangbare tekst. Kennelijke zetfouten van de druk zijn
   hersteld.
+- **De waarschuwing bij de apocriefe boeken.** De Statenvertalers gaven de apocriefe boeken
+  niet uit zonder hun *Waarschuwing aan de lezers*: deze boeken behoren niet tot de Heilige
+  Schrift. Zij staat hier in haar geheel, naar de druk van 1657 in de spelling van de gangbare
+  tekst, en hoort bij de apocriefe boeken te blijven voor wie ze overneemt.
 
 Het herstel staat in de bewoording en de spelling van de gangbare tekst zelf. Niet alles is
 nagelopen: hoofdletters en leestekens zijn alleen hersteld waar zij de betekenis raken. Hoe de toetsing is gedaan, en wat wij
@@ -52,6 +56,9 @@ versie.json           het versienummer van deze export, met aantallen
 boeken.json           de 82 boeken in volgorde, met aantal hoofdstukken en verzen
 boeken/<slug>.json    één bestand per boek: de boekinleiding, en per hoofdstuk de inhoudsopgave
                       en de verzen met hun kanttekeningen
+waarschuwing-apocriefen.json
+                      de Waarschuwing aan de lezers van de apocriefe boeken: `title` en
+                      `paragraphs` (de alinea's; de indeling in alinea's is van de redactie)
 ```
 
 De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `1samuel`,
