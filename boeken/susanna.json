@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 77
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 Susanna, de huisvrouw van Jojakim, ene dochter van Chilkias, ene schone en godzalige vrouw, 15 gaat in haren hof om zich te wassen, 17 en zendt hare maagden weg om zeep te halen. 19 Twee oudsten, zijnde rechters, die op haar verliefd waren, verzoeken haar tot oneer. 21 met dreigementen, indien zij het weigert, dat zij haar zullen beschuldigen van overspel. 22 Susanna zucht, en heeft liever te sterven. 25 De oudsten maken gerucht, en beschuldigen haar valselijk van overspel met een jonggezel. 41 waarop zij ter dood veroordeeld en geleid wordt. 42 Susanna klaagt hare onnozelheid den Heere. 45 die den jongeling Daniël verwekt, welke deze oudsten nader onderzoekt. 54 en hen uit hun eigen mond van valse beschuldiging overtuigt. 62 die daarom met den dood gestraft worden. 63 en de vader en de man van Susanna loven den Heere.",
             "verses": [
                 {
                     "verse": 1,

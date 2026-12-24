@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 5
     },
+    "intro": "Dit boek wordt met een Grieks woord genoemd Deuteronomium, dat is, tweede of wederhaalde Wet: Omdat Mozes de wetten Gods, die in de voorgaande boeken beschreven zijn, hier kortelijk wederhaalt, verklaart, en den volke met een zonderlingen ijver, en vele zeer heilige beweegredenen, getrouwelijk en onverdrietelijk inscherpt. Zodat dit boek met recht een kort wetboek in het bijzonder mag genoemd worden. Dit heeft Mozes gedaan in de twee laatste maanden des veertigsten jaars na den uittocht der kinderen Israëls uit Egypte, in de velden der Moabieten, als hij nu Israël tot aan de palen des lands Kanaän had gebracht, en al die wederspannige Israëlieten, volgens Gods dreigementen en eed, in de woestijn waren omgekomen: om het volk, dat in de woestijn was opgewassen, en voor een deel aan deze zijde van de Jordaan blijven, en voor het meeste deel door Jozua in het beloofde land zou worden ingevoerd, korts voor zijnen dood van hunnen schuldigen plicht volkomenlijk te onderwijzen, wetende, dat hij haast sterven, en over de Jordaan in het land Kanaän niet komen zou.\n\nEerstelijk dan, stelt hij den volke voor ogen de grote veelvoudige weldaden, die God aan hen deze veertig jaren had bewezen, mitsgaders de straffen, die den wederspannigen waren overgekomen: Om henlieden tot vlijtige opmerking, en gehoorzaamheid der goddelijke geboden te bereiden, kap. 1, 2, 3. Daarna wederhaalt en verklaart hij niet alleen de zedelijke wet der tien geboden, maar ook de ceremoniële wetten, aangaande den uiterlijken godsdienst, alsook de politieke of burgerlijke wetten, en krijgsordinantiën, mitsgaders het ambt der regenten en richteren: hier en daar invoegende enige nieuwe wetten, en zeer heftige vermaningen en betuigingen, met ene zeer aanmerkelijke profetie van het hoofd aller profeten, onzen Heere Jezus Christus. Dit alles bevestigt hij veelvoudiglijk met beloften van Gods overvloedigen zegen, indien zij hem zouden aanhangen en gehoorzamen, en met dreiging zijns zwaren vloeks, indien zij van hem zouden afwijken en zijn verbond verbreken, tot het 31 kap. Eindelijk stelt hij Jozua in zijne plaats, levert het wetboek aan de priesteren en Levieten, met bevel van dat in het allerheiligste weg te leggen, en op zekeren tijd den gansen volke voor te lezen. Hij schrijft ook en leert den kinderen Israëls een zeer heerlijk profetisch lied, voorzeggende, wat hun overkomen zou tot op de komst van Jezus Christus, en de beroeping der heidenen. Hij zegent de twaalf stammen, en het beloofde land van den berg Nebo gezien hebbende, sterft aldaar, wordt van Gode begraven, en van den volke beweend; En Jozua treedt in zijne plaats.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Waar en wanneer Mozes de wet Gods wederhaald hebbe, vers 1, enz. Kort verhaal van hetgeen zich met Israël toegedragen heeft, van den tijd af, dat zij van Horeb zijn vertogen, totdat zij gekomen zijn tot Kades-Barnea, als: Gods bevel van te vertrekken, met belofte, 6. Instelling van richteren en ambtlieden, 9. Reis door de woestijn en komst tot Kades-Barnea, 19. uitzending, wederkomst, en rapport der verspieders, 22. wederspannigheid en murmurering des volks, 26. Gods toorn en vonnis tegen de ongehoorzamen, 34. Die tegen Gods bevel optrekkende, van de Amorieten geslagen, en klagende van God niet verhoord worden, 41.",
             "verses": [
                 {
                     "verse": 1,
@@ -715,6 +717,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Optocht van Kades-Barnea, vers 1, enz. hoe zij zich in het trekken moesten houden tegen de Edomieten, 4. Moabieten, 9. en Ammonieten, 19. Hiertussen wordt verhaald de langdurigheid dezes trekkens, en het omkomen der ongehoorzamen, 14. Eindelijk hoe de Israëlieten Sihon den koning der Amorieten hebben overwonnen, en zijn land ingenomen, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -1181,6 +1184,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Hoe Og, de andere koning der Amorieten, van Israël overwonnen, en zijn land ingenomen zij, vers 1, enz. hetwelk, alsook het koninkrijk Sihons, Mozes gegeven heeft den Rubenieten, Gadieten, en den halven stam Manasse, 12. Jozua tot successeur van Mozes gesterkt, 21. hoe Mozes biddende om in het land Kanaän te mogen komen, van God afgeslagen, 23. en het land hem getoond zij op enen berg, 27, 28.",
             "verses": [
                 {
                     "verse": 1,
@@ -1588,6 +1592,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Vermaningen tot onderhouding van Gods geboden, zonder die enigszins te veranderen, vers 1, enz. met voorstelling zo van de straffen der ongehoorzamen, 3. als van den zegen en lof der gehoorzamen, 4. Verhaal van het geven der wet, 9. wijdlopig en ernstig verbod van allerlei afgoderij door beelden en gelijkenissen, met zware dreigementen, en troostelijke beloften, 15. Verhaal van Gods bijzondere weldaden aan Israël bewezen, die hen tot gehoorzaamheid behoren te bewegen, 32. Verordening van drie vrijsteden aan deze zijde der Jordaan, 41. Voorrede van de volgende wederhaling der wetten Gods, 44.",
             "verses": [
                 {
                     "verse": 1,
@@ -2269,6 +2274,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Wederhaling der tien geboden Gods, met ene voorrede, 1, enz. van de verschrikking en het verzoek des volks, dat zij de stem Gods alzo niet meer mochten horen, maar dat God door Mozes met hen wilde spreken, 22. Zulks de HEERE toestaat, 30. vermaning tot gehoorzaamheid, 32.",
             "verses": [
                 {
                     "verse": 1,
@@ -2659,6 +2665,7 @@
         },
         {
             "chapter": 6,
+            "summary": "Bevel van de geboden Gods te houden, en hem als den enigen waren God lief te hebben, met bijgevoegde belofte, vers 1, enz. Bevel van Gods geboden den kinderen in te scherpen, en anderszins altijd voor ogen te hebben, 6. Item, van God en zijne weldaden niet te vergeten, 10. Van Gods vreze, en vermijding der afgoderij, 13. Van God niet te verzoeken, maar hem onderdanig te zijn, 16. Van de verlossing uit Egypte den kinderen vlijtiglijk voor te houden, opdat zij God leren vrezen en gehoorzaam zijn, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -2920,6 +2927,7 @@
         },
         {
             "chapter": 7,
+            "summary": "Hoe de kinderen Israëls zich moesten houden tegen de heidense inwoners van Kanaän, en derzelver afgoderijen, 1, enz. de heerlijkheid Israëls boven alle volken, met de oorzaak van dien, 6. Beloften van menigerlei zegeningen, indien zij Gode zullen gehoorzaam zijn, 9. Troost en versterking tegen de veelheid en macht der heidense volken, 17. Verbod van der afgoden zilver en goud te behouden, 25.",
             "verses": [
                 {
                     "verse": 1,
@@ -3281,6 +3289,7 @@
         },
         {
             "chapter": 8,
+            "summary": "Vermaning tot gehoorzaamheid, door verhaal van vele grote weldaden Gods aan Israël bewezen, vers 1, enz. Item, door ene beschrijving van de schoonheid en vruchtbaarheid des beloofden lands, 7. met waarschuwingen voor hoogmoed en vergetenis Gods en zijner goeddaden, 10. alsook dreigementen van zware straffen, indien zij ter contrarie zouden doen, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -3561,6 +3570,7 @@
         },
         {
             "chapter": 9,
+            "summary": "Getrouwe waarschuwingen aan Israël, dat zij hunne vijanden overwonnen hebbende, en in het beloofde land gebracht zijnde, geenszins moesten gedenken, dat God zulks om hunne gerechtigheid gedaan had, maar om der inwoners boosheid te straffen, en zijne genadige verbondsbeloften aan Israël te volbrengen, vers 1, enz. hetwelk Mozes bewijst met een lang verhaal van Israëls wederspannigheid en gruwelijke zonden, begaan aan Horeb, 7. te Thab-era, Massa, Kibroth Thaava, 22. Alsook te Kades-Barnea, 23. waarbij Mozes verhaalt, hoezeer hij om hunner zonden wil zij ontsteld geweest, en wat voorbiddingen hij heeft moeten doen, om Gods toorn te stillen, 25.",
             "verses": [
                 {
                     "verse": 1,
@@ -3977,6 +3987,7 @@
         },
         {
             "chapter": 10,
+            "summary": "Verhaal van het maken der twee andere tafelen, en de inschrijving der tien geboden in dezelve, alsook van de kist of ark, waarin zij van Mozes weggelegd zijn, vers 1, enz. Aärons dood, en de afzondering van den stam Levi tot des HEEREN dienst, 6. Mozes' verblijf op den berg, 10. Ene heerlijke vermaning aan Israël tot Gods vreze, gehoorzaamheid, en liefde des naasten, in het bijzonder der vreemdelingen, alsook tot de kennis des waren Gods, met verscheidene beweeglijke redenen, 12.",
             "verses": [
                 {
                     "verse": 1,
@@ -4331,6 +4342,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Mozes vermaant Israël wederom tot onderhouding van Gods geboden, ten I. met verhaal van Gods weldaden en wonderwerken aan hen bewezen, vers 1, enz. ten II. met beschrijving van het beloofde land, 9. ten III. met belofte van bekwaam weder en vruchtbaarheid des lands, 13. ten IIII. met dreigementen van het tegendeel, in geval van afwijking, 16. vermaning van Gods geboden steeds voor ogen te hebben, en den kinderen te leren, met schone beloften, 18. Voorstelling van zegen en vloek, 26. Bevel en orde nopende de uitspraak van dien, als zij in Kanaän zouden gekomen zijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -4734,6 +4746,7 @@
         },
         {
             "chapter": 12,
+            "summary": "Bevel van alle afgoderij in den lande Kanaän uit te roeien, vers 1, enz. en den uiterlijken godsdienst naar Gods instelling te verrichten ter plaatse, die hij verkiezen zou, 5. Wat hun toegelaten zij te eten, met wien, en aan wat plaatsen, en wat dien aangaande verboden zij, 7, 12. Item, is wederom een gebod van den rechten godsdienst waar te nemen, en de afgodische wijze der Kanaänieten geenszins te volgen, 26.",
             "verses": [
                 {
                     "verse": 1,
@@ -5123,6 +5136,7 @@
         },
         {
             "chapter": 13,
+            "summary": "Hoe het volk Gods zich moest houden tegen enen valsen profeet, die hen zou zoeken te brengen tot afval van den waren God, vers 1, enz. alsook tegen anderen, zelfs de naaste en beste vrienden, radende tot afgoderij, 6. Item, tegen ene afgevallene stad, 12.",
             "verses": [
                 {
                     "verse": 1,
@@ -5371,6 +5385,7 @@
         },
         {
             "chapter": 14,
+            "summary": "Verbod van heidensen rouw over doden, vers 1, enz. wat gedierte toegelaten of verboden was te eten, 3. van het opbrengen en gebruik der tienden, 22.",
             "verses": [
                 {
                     "verse": 1,
@@ -5654,6 +5669,7 @@
         },
         {
             "chapter": 15,
+            "summary": "Wanneer en hoe zij het vrijjaar moesten houden, vers 1, enz. Een ernstig bevel van het bezorgen der armen in Israël met belofte van Gods zegen, 7. Van de vrijlating der gekochte Hebreeuwse knechten en maagden, Item, hoe men met hen zou handelen, indien zij begeerden te blijven, 12. Van het heiligen des eerstgeboren vees, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -6045,6 +6061,7 @@
         },
         {
             "chapter": 16,
+            "summary": "Van het houden der feesten, als Pasen, vers 1, enz. Pinksteren, 9. loofhuttenfeest, 13. wie, waar, en hoe zij op deze feesten moesten verschijnen, 16. van het ambt der richteren, 18. van afgodische bossen en pilaren, 21.",
             "verses": [
                 {
                     "verse": 1,
@@ -6374,6 +6391,7 @@
         },
         {
             "chapter": 17,
+            "summary": "Wat offervee voor God een gruwel was, vers 1, enz. van de straf dergenen die van den waren godsdienst tot afgoderij afweken, 2. hoe de nederrichters zich moesten dragen in zware duistere gerechtszaken, 8. van de kiezing eens konings en zijnen plicht, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -6685,6 +6703,7 @@
         },
         {
             "chapter": 18,
+            "summary": "Van het erfdeel en recht der priesteren en Levieten aan offeranden en eerstelingen, vers 1, enz. verbod van de heidense afgodische duivelse gruwelen na te volgen, 9. Ene zeer heerlijke belofte van de zending onzes Heeren Christus, die het hoofd aller profeten is, 15. van de straf en het kenteken eens valsen profeets, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -6976,6 +6995,7 @@
         },
         {
             "chapter": 19,
+            "summary": "Van drie vrijsteden in het land Kanaän te ordineren, en voor wien die ene toevlucht zouden zijn, vers 1, enz. van nog drie andere vrijsteden daarna te ordineren, 8. van straf des moedwilligen doodslagers, 11. verbod van de palen des naasten te verrukken, 14. van het getal der getuigen voor het gericht, en de straf der valse getuigen, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -7300,6 +7320,7 @@
         },
         {
             "chapter": 20,
+            "summary": "Goddelijke krijgsordinantiën, als: met wat vertrouwen zij in den krijg zouden trekken, vers 1. Hoe de priester het volk moest aanspreken, als zij tot den strijd zouden komen, 2. de ambtlieden moesten zekere personen gebieden naar huis te trekken, 5. en alsdan hoofdlieden aan des volks spits ordineren, 9. Order op de belegering en inneming van steden, zo buiten als binnen Kanaän, 10. wat bomen zij in de belegering mochten afhouwen, of niet, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -7506,6 +7527,7 @@
         },
         {
             "chapter": 21,
+            "summary": "Wat men doen moest, wanneer iemand in het veld verslagen gevonden, en de doodslager onbekend was, vers 1, enz. Hoe een Israëliet handelen moest met ene heidense vrouw, die in den krijg gevangen was, als hij die begeerde te trouwen, 10. Wet, van het recht des eerstgeborenen zoons geenszins te bekorten, wanneer iemand twee wijven, en bij beide zonen mocht gewonnen hebben, 15. Wet, van de straf eens wederspannigen zoons, 18. Wet, van een, die aan den houte was opgehangen, 22.",
             "verses": [
                 {
                     "verse": 1,
@@ -7800,6 +7822,7 @@
         },
         {
             "chapter": 22,
+            "summary": "Verscheidene wetten, als van liefde en getrouwigheid aan den naaste, als iets van het zijne verdwaald, verloren, of anderszins in perikel is, vers 1, enz. Van verwisseling der mannelijke en vrouwelijke klederen, 5. Van een vogelnest, 6. Van leuningen op het dak, 8. Van verscheidene vermenging ongelijker dingen, 9. Van snoerkens aan de klederen, 12. Van de straf desgenen, die zijn wijf met valse geruchten bezwaart, 13. Van de straf ener jonge dochter, die in haars vaders huis tevoren gehoereerd heeft, 20. Van straf des overspelers, 22. en in het bijzonder, als ene ondertrouwde jonge dochter in de stad bij iemand ligt, 23. Item, als zij in het veld verkracht wordt, 25. Item, als iemand ligt bij ene vrije dochter, 28. Van bloedschande, 30.",
             "verses": [
                 {
                     "verse": 1,
@@ -8207,6 +8230,7 @@
         },
         {
             "chapter": 23,
+            "summary": "Wie in de vergadering des HEEREN ganselijk niet mochten komen, en wie ter contrarie enigszins, vers 1, enz. hoe en waarom het veldleger rein moest gehouden worden, 9. hoe men handelen zou met een knecht, die zijn heer ontvlucht was, 15. van hoeren en boggers, 17. van woeker, 19. van geloften, 21. van het plukken der druiven en aren, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -8543,6 +8567,7 @@
         },
         {
             "chapter": 24,
+            "summary": "Van de vrouw, die van haar man met een scheidbrief verlaten is, vers 1, enz. vrijheid des nieuwgetrouwden, 5. panden, 6. mensendieven, 7. melaatsheid, 8. weder van panden, 10. Van dagloon, 14. niemand te straffen om eens anderen misdaad, 16. Van recht en liefde aan weduwen, wezen, en vreemdelingen te bewijzen, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -8869,6 +8894,7 @@
         },
         {
             "chapter": 25,
+            "summary": "Hoedanig de vonnissen der richteren moeten zijn tussen partijen, vers 1, enz. Hoe ver zij moeten doen slaan dengene, die slagen verdiend heeft, 2. een dorsende os, 4. Van de plicht des naasten broeders, of bloedvriends, aan de weduwe des verstorvenen broeders, die geen mannelijke erven heeft nagelaten, 5. straf ener onbeschaamde vrouw, 11. Recht gewicht en maat, 13. Gebod van de uitroeiing der Amalekieten, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -9186,6 +9212,7 @@
         },
         {
             "chapter": 26,
+            "summary": "Offering van de eerstelingen aller vruchten, met ene schone belijdenis, dankzegging, en vrolijkheid voor den HEERE, vers 1, enz. alsook van de driejarige tienden, 12. Bevesting des verbonds tussen God en zijn volk van wederzijden, 16.",
             "verses": [
                 {
                     "verse": 1,
@@ -9426,6 +9453,7 @@
         },
         {
             "chapter": 27,
+            "summary": "Bevel van gedenkstenen, en een altaar op te richten over de Jordaan, en tot wat einde, vers 1, enz. Bevel en order van den zegen en vloek aldaar uit te spreken, met het formulier des vloeks, 11.",
             "verses": [
                 {
                     "verse": 1,
@@ -9686,6 +9714,7 @@
         },
         {
             "chapter": 28,
+            "summary": "Register der zegeningen, die Mozes van Gods wege den volke belooft, indien zij hem gehoorzamen, vers 1, enz. Daartegen een register der vervloekingen, die hij hunlieden dreigt en voorzegt, zo zij van God afwijken en zijne geboden verlaten, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -10525,6 +10554,7 @@
         },
         {
             "chapter": 29,
+            "summary": "Mozes verhaalt wederom de grote en menigerlei weldaden Gods aan den volke tot hiertoe bewezen, vers 1, enz. Vermaant en verplicht ze daarop zeer ernstelijk voor des HEEREN aangezicht, dat zij zijn verbond met hen en hunne nakomelingen gemaakt, getrouwelijk onderhouden, 9. Waarschuwt ze voor ongeloof, zorgeloze verachting, en verbreking des Goddelijken verbonds, met dreiging eens schrikkelijken verderfs, 18. Besluit met ene korte en leerzame spreuk, begrijpende het einde en gebruik van het geopenbaarde Goddelijke woord, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -10910,6 +10940,7 @@
         },
         {
             "chapter": 30,
+            "summary": "Belofte van genadige verlossing, en bekering der Joden, met aanwijzing van den oorsprong der heilzame bekering, en den zegen die daarop volgt, vers 1, enz. Roem van de heerlijke openbaring des Goddelijken woords, 11. Voorstelling van leven en dood, met ene heftige betuiging en vermaning om het leven en den zegen te verkiezen, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -11164,6 +11195,7 @@
         },
         {
             "chapter": 31,
+            "summary": "Mozes verklaart voor den volke, dat hij haast zal sterven, en in het land Kanaän niet komen, belovende, dat God hen door Jozua daarin brengen, en hunne vijanden verdelgen zal, vers 1, enz. hij sterkt en troost Jozua, 7. schrijft en levert dit wetboek den priesteren, Levieten en oudsten over, met bevel, van hetzelve alle zeven jaren voor den gansen volke te lezen, 9. God stelt Jozua in zijn ambt, 14. en voorzegt Mozes en Jozua de ongehoorzaamheid en afwijking des volks, mitsgaders de toekomstige straffen, 16. beveelt Mozes een lied tot waarschuwing en overtuiging des volks te schrijven, en hun dat te leren, 19. Mozes beveelt den Levieten dit wetboek te leggen aan de zijde der ark des verbonds, 24. gebiedt het ganse volk te verzamelen, om het lied aan te horen, 28.",
             "verses": [
                 {
                     "verse": 1,
@@ -11597,6 +11629,7 @@
         },
         {
             "chapter": 32,
+            "summary": "Het Goddelijke lied, waarin zeer heerlijk geroemd worden, zo God zelf, als zijne overgrote weldaden aan Israël, vers 1, tot 5. en vers 7, tot 15. daartegen zeer heftiglijk gescholden hunne gruwelijke ondankbaarheid, 5, 6, 15, enz. Gods toorn en toekomstige straffen voorgesteld, 19. zonder nochtans de afgodische gruwelen van zijns volks vijanden te verschonen, 31. waarop dan God zijn volk wederom troost, belovende dat hij zich aan zijne en hunne afgodische vijanden wreken, zijne kerk met zich verzoenen, verheugen, en ook onder den heidenen uitbreiden zal, 36. Mozes dit lied uitgesproken hebbende, vermaant ze wederom tot betrachting van Gods woord tot hun beste, 44. en ontvangt ten zelfden dage bevel, van het land Kanaän op een berg te zien, en aldaar te sterven, 48.",
             "verses": [
                 {
                     "verse": 1,
@@ -12429,6 +12462,7 @@
         },
         {
             "chapter": 33,
+            "summary": "Mozes zegent de twaalf stammen Israëls voor zijn dood, en voorzegt wat elken stam wedervaren zal.",
             "verses": [
                 {
                     "verse": 1,
@@ -13053,6 +13087,7 @@
         },
         {
             "chapter": 34,
+            "summary": "Mozes klimt op den berg Nebo, vanwaar hem God het beloofde land laat zien, vers 1, enz. Mozes, nog fris zijnde, sterft aldaar, wordt van God begraven, en van Israël beweend, 5. Jozua wordt geroemd, maar Mozes veel meer, 9.",
             "verses": [
                 {
                     "verse": 1,

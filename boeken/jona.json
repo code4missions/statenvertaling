@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 32
     },
+    "intro": "Dit boek begrijpt ene wonderlijke historie van den profeet Jona, die van God beroepen zijnde tot het profetisch ambt onder de tien stammen, of Israël, (als afgenomen wordt uit 2 Kon. 14:25.) hier extraordinaarlijk, tot beschaming van de hardnekkige Israëlieten, gezonden wordt om de heidense Ninevieten hunnen aanstaanden ondergang te profeteren: Zulks hij door menselijke zwakheid zoekende te ontgaan, vliedt naar Tarsis, maar wordt van God, door zijne onbegrijpelijke regering, gemaakt tot een voorbeeld onzes Zaligmakers Jezus Christus, dewijl hij (het onweder, als hij in de zee geworpen was, gestild zijnde) drie dagen en drie nachten geweest is in den buik des walvis, ondertussen evenwel naar ziel en lichaam behouden, en daarna op het land weder uitgespogen: gelijk onze Heere Christus, Gods toorn gestild hebbende, drie dagen en nachten geweest is in den buik der aarde (Matth. 12:40.) en daarna uit den grave verrezen. Jona van God alzo gekastijd, wonderbaarlijk behouden, en andermaal gezonden zijnde, is gehoorzaam: Doch ziende der Ninevieten bekering, en Gods genadige verschoning, toont hij wederom zijne menselijke zwakheid door het groot verdriet, dat hij daarover had, en wordt van God daarom berispt, zeer lieflijk onderwezen, en overtuigd.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Jona van God gezonden zijnde om te prediken binnen Nineve, vlucht naar Tarsis, vers 1, enz. wordt op zee van God vervolgd met een groot onweder, en door het lot ontdekt, 4. en van het scheepsvolk, op zijn eigen raad, ten laatste geworpen in de zee, en het onweder daarmede gestild, 12. God beschikt enen groten vis, die Jona inslokt, in wiens buik hij blijft drie dagen en drie nachten, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -369,6 +371,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Het gebed van Jona, vers 1, enz. de vis spuwt Jona, op Gods bevel, aan land, 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -588,6 +591,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Jona, andermaal van God gezonden zijnde, predikt den Ninevieten hunnen ondergang, vers 1, enz. zulks zij gelovende, verootmoedigen zich voor den HEERE (zowel de koning, als de onderdanen) met vasten, bidden, en beteren huns levens, 5. waarop hen God verschoont, 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -808,6 +812,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Jona is hierover zeer verdrietig, en beklaagt zich des voor den HEERE, vers 1, enz. die hem daarover bestraft, en door den wonderboom onderwijst en overtuigt, 6, enz.",
             "verses": [
                 {
                     "verse": 1,

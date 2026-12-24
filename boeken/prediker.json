@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 21
     },
+    "intro": "Vele onder de geleerden houden het daarvoor, dat Salomo dit boek geschreven heeft in zijnen groten ouderdom, nadat hij vele jaren van het rechte pad der ware godzaligheid was afgetreden, maar nu wederom tot God bekeerd. (Ziet de aant. 2 Kron. 11 op vers 17.) In hetwelk hij door het ingeven des Heiligen Geestes, voor de ganse gemeente des HEEREN, is betuigende zijn ernstig berouw en leedwezen over zijn voorgaande leven, verfoeiende hetzelve, als zijnde ijdelheid der ijdelheden, door dewelke de mens niet kan verkrijgen de tijdelijke rust, en het genoegen des gemoeds, veel weiniger het hoogste goed, hetwelk is de eeuwige zaligheid. Tegelijk is zijn voornemen, alle mensen met zijn exempel of voorgang aan te leiden tot vromigheid en godzaligheid. Tot dezen einde beschrijft hij vooreerst in het korte den loop zijns levens, en waarin dat hij principalijk zijn genoegte en vermaak genomen hebbe. Daarna verhaalt hij ook, dat hij gelet heeft op den handel en wandel daarmede zich vele mensen in dit leven meest bekommeren, zijnde meestendeels ijdelheden, ja ook wel goddeloze overdenkingen, hij betuigende, dat de alwijze en almachtige God, alles stiert en regeert naar zijnen wil en welbehagen, en dat de zaken in de wereld geenszins bij geval toegaan, gelijk vele mensen zichzelven inbeelden. Eindelijk vermaant Salomo alle mensen, dat zij God zullen vrezen en oprechtelijk dienen, en alle goede werken oefenen, met eer en vromigheid zich verheugende in hetgeen dat zij van de milde hand Gods ontvangen hebben, inzonderheid dewijl zij nog jong, sterk, en bij verstand zijn, het gestrenge oordeel Gods altijd voor ogen hebbende.\n\nWat den titel dezes boeks aangaat, die is in het Hebreeuws Koheleth, in het Grieks Ecclesiastes. Koheleth, komt van Kahal, dat is, vergaderen, en het betekent zoveel als vergaderende, te weten, ene vergaderende ziel: dat is, persoon. Alle mensen zijn van nature als verstrooide schapen; doch God zendt zijne dienaars uit, als herders, om dezelve te vergaderen. Enige menen, dat Koheleth is een van de eigene namen des konings Salomo, hetwelk zij daaruit besluiten, omdat er in dit boek doorgaans in het mannelijk geslacht staat, amar Koheleth. Dit is mede de opinie veler onder de Joodse rabbijnen.\n\nWat nu aangaat den Grieksen titel dezes boeks, Ecclesiastes, dat is, Prediker, dien moet men hier alzo niet verstaan, alsof Salomo zich daartoe begeven had, om voor de gemeente te prediken, (dit was eigenlijk het ambt der profeten, priesteren en Levieten) maar ten dien aanzien, dat hij hier als ene predikatie doet in dit boek, vol van goede stichtelijke leringen en onderwijzingen: En het kan wel wezen, dat hij dezelve heeft gelezen, of lezen laten in ene volle vergadering der gemeente. Andere verstaan door het woord Ecclesiastes, enen die in de gemeente ene rede doet; gelijk die plachten te doen, die voor de vergadering der gelovigen hunne begane zonden openlijk belijden.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Alle ding is ijdelheid en onrust, zo ten aanzien der mensen zelf, als ten aanzien der dingen, die in de wereld geschieden, zijnde al te zamen onbestendig, vergankelijk, en vol bekommernis, vers 1, 2, enz. Dit bewijst de Prediker met zijn eigen exempel, 12.",
             "verses": [
                 {
                     "verse": 1,
@@ -346,6 +348,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Salomo wijst aan met zijn eigen exempel, dat de ware gelukzaligheid niet bestaat in de dingen die het vlees aangenaam zijn, als statelijke timmeragiën, planting van bomen, wijngaarden, hoven, vers 1, 2, enz. maar in vredige en vrolijke genieting der gaven, die God den mens geeft, 24, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -912,6 +915,7 @@
         },
         {
             "chapter": 3,
+            "summary": "De Prediker leert hier, hoe dat alle ding in de wereld zijnen tijd en beloop heeft, zoals het God verordineerd heeft, vers 1, 2, enz. daaruit besluitende, dat de mens niet beter doen kan, dan dat hij in dit leven de gaven Gods met vreugd geniete, doende goed aan zijnen evennaaste, 12. Daarna spreekt hij van de ongerechtigheid die men in het gericht ziet plegen, 16, enz. hij wijst ook aan, dat de mensen zowel moeten sterven, als het vee, 18, 19. alsook dat zij uit de gemene conditiën der stervenden niet verstaan kunnen, of hunne ziel onsterfelijk zij, 19, enz. besluitende vers 22. als boven.",
             "verses": [
                 {
                     "verse": 1,
@@ -1311,6 +1315,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Salomo verhaalt in dit kapittel, hoe de armen van de machtigen dezer wereld onderdrukt worden, vers 1, enz. hoe de voortreffelijke lieden benijd worden, 4. Onaardigheid der luiaards, 5. Dat enigen het hart niet hebben hunnen arbeid te genieten, 6. Roemt boven dezen degenen die zich vergezellen met andere lieden, 7. hoe enigen roemen op hunne macht, maar dat wijsheid meer te achten is, 13. De gunst der onderzaten tegen hunne overheid is onbestendig, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -1632,6 +1637,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Salomo onderwijst de gemeente, hoe zij zich dragen zal in het oefenen des uiterlijken godsdienstes, vers 1, enz. Daarna, hoe men zich dragen zal, als men ziet dat de regenten geen gerechtigheid oefenen, 7. welke de beste nering zij, 8. ijdelheid des rijkdoms en der gierigheid, 9. Vorder leert hij, dat des mensen gelukzaligheid bestaat in het vrolijk genieten der gaven Gods, 17. Hetwelk te kunnen doen, ook een gave Gods is, 18.",
             "verses": [
                 {
                     "verse": 1,
@@ -2066,6 +2072,7 @@
         },
         {
             "chapter": 6,
+            "summary": "In dit kapittel verhaalt de Prediker de ellende der karige en gierige mensen, die God het hart niet geeft, om hunne goederen te gebruiken, oordelende dat de rijkdom denzelven geenszins dienlijk is, om de tijdelijke gelukzaligheid te erlangen; maar dat zij ter contrarie denzelven hinderlijk is.",
             "verses": [
                 {
                     "verse": 1,
@@ -2337,6 +2344,7 @@
         },
         {
             "chapter": 7,
+            "summary": "De wijze man leert ons in dit kapittel, hoe wij ons onder zo vele ijdele dingen die in de wereld zijn, zullen bevlijtigen een goed gerucht te hebben en te houden, vers 1. Dat wij onze sterfelijkheid dikwijls moeten voor ogen hebben, 2. Daarna geeft hij enige goede lessen, hoe men zich zal laten onderrichten van wijze mannen, 5. tot geduld, en bestandigheid, 7. en andere deugden, 8. lof der wijsheid, 11. en anderer deugden, 14. lof der middelmatigheid, 16. der wijsheid, 19. Alle mensen zijn zondaars, 20. Dat men niet al te nauw alles moet onderzoeken, 21. Een kwade vrouw zal men mijden, 26. God heeft den mens goed geschapen, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -2891,6 +2899,7 @@
         },
         {
             "chapter": 8,
+            "summary": "Een vermaning, dat men den koning, of de overheid alle behoorlijke gehoorzaamheid bewijze, vers 1, enz. Dat men zich niet te zeer bekommere met het aanstaande kwaad, 6. Daarna verhaalt hij nog enige andere ijdelheden dezes levens, als namelijk, hoe de onderdanen van de kwade overheden onderdrukt worden, 9. Dat vele mensen in zonden blijven steken, omdat zij niet straks gestraft worden, 11. Doch de straf zullen zij niet ontgaan, 12. alhoewel het dikwijls den vromen kwalijk, en den bozen in deze wereld wel gaat, 14. daarop besluit hij, dat het best is, dat men in dit leven de gaven Gods met vrolijkheid geniete, 15. verlatende de onnodige en overtollige zorg dezes levens, 16.",
             "verses": [
                 {
                     "verse": 1,
@@ -3278,6 +3287,7 @@
         },
         {
             "chapter": 9,
+            "summary": "De Prediker verhaalt enige dingen, die zo den vromen, als den goddelozen wedervaren, vers 1, enz. Daarom oordeelt hij, dat het best is, dat men met vrolijkheid de gaven Gods geniete, 7. en naarstig zij in zijn beroep, 10. En dat men den uitgang Gode bevele, 11. Daarna leert hij, dat den mens de tijd zijns doods, of ongeluks, onbekend is, 12. Ten laatste roemt hij de wijsheid op het hoogste, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -3680,6 +3690,7 @@
         },
         {
             "chapter": 10,
+            "summary": "Salomo recommandeert een iegelijk de wijsheid, en waarschuwt een iegelijk voor de dwaasheid, vers 1, enz. En hij vermaant, hoe men zich bij den koning houden zal, als hij vertoornd is, 4. hoewel het dikwijls geschiedt dat loze lieden van den koning verheven, en vromen veracht worden, 5. Daarna spreekt hij van de onvoorzichtigheid eniger mensen, 8. En hij leert wederom hoe profijtelijk de wijsheid, en hoe schadelijk de dwaasheid zij, 10, enz. inzonderheid in een prins, 16, enz. die men niet vloeken zal, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -4155,6 +4166,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Vermaning tot milddadigheid aan den armen, zonder aan te zien hunne onwaardigheid, vers 1, enz. altijd voor ogen hebbende de voorzichtigheid Gods, 5. zonder nochtans den arbeid te verzuimen, 6. het leven is den mensen zoet, nochtans zijn er kwader dagen meer, dan der goede, 7. Vermaning aan de jonge lieden, dat zij in hunne genoegten altijd aan het oordeel des HEEREN moeten gedenken, 9.",
             "verses": [
                 {
                     "verse": 1,
@@ -4415,6 +4427,7 @@
         },
         {
             "chapter": 12,
+            "summary": "De wijze man leert de jonge lieden, dat zij zich tot godzaligheid zullen schikken en wennen, eer de ouderdom aankomt, vers 1. welken hij met velerlei gelijkenissen beschrijft, 2, enz. hierop volgt het besluit dezes boeks, dat het al ijdelheid is, 8. en hij zegt, dat de som aller leer deze is, God te vrezen, en zijne geboden te houden, 13.",
             "verses": [
                 {
                     "verse": 1,

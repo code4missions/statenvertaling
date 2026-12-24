@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 13
     },
+    "intro": "Dit eerste boek, en het naastvolgende, zijn bij de Hebreën maar een boek: doch het is van ouden tijden in twee boeken gedeeld geworden, en wordt bij de Hebreën genoemd De woorden der dagen: Bij de Grieken Paraleipomena: En bij ons De boeken der Kronieken. De woorden der dagen, Dat is, der tijden, dat is, zulks als er van tijd tot tijd in de kerk Gods, in de landen, en steden Israëls, gedenkwaardigs gepasseerd is. De Grieken noemen deze boeken Paraleipomena, dat is, voorbijgegane, of, nagelatene dingen, omdat in dezelve verhaald worden verscheidene dingen, die in de voorgaande boeken der Heilige Schrift, om redenen, voorbijgegaan of nagelaten zijnde, nochtans wel waardig zijn beschreven, en der gemeente Gods medegedeeld te worden. Wij noemen ze De boeken der Kronieken, gelijk ook dezelve bij de Latijnen, en andere natiën genoemd worden, dat is, Beschrijvingen der tijden, omdat in dezelve kortelijk verhaald worden verscheidene gedenkwaardige zaken, die in de oude tijden geschied zijn. Wie dat hetgeen dat in deze boeken staat, vergaderd of bijeengebracht hebbe, weet men niet zekerlijk, maar men houdt het daarvoor, dat Ezra hetzelve geschreven, en der gemeente Gods nagelaten hebbe: Daartoe gebruikende niet alleen de vijf boeken van Mozes, maar ook de boeken en nagelatene schriften van verscheidene profeten, die voor hem geleefd, en de gedenkwaardigste geschiedenissen hunner tijden in het lange en brede bij geschrifte gesteld hebben, maar tot onze noch tot onzer voorvaderen handen niet gekomen zijn. Hetgeen dat gezegd is van het vergaderen dezer Bijbelse Kronieken uit de schriften van andere profeten, dat blijkt daaruit, dat in deze boeken elke reis aldus staat: Het overige zijner woorden, of daden, staat geschreven in het boek van Gad, van Iddo, Jesaja, enz. Wat dit eerste boek der Kronieken aangaat, in de eerste negen kapittelen worden beschreven de afkomsten, en geslachtsregisters veler voorvaderen van Adam af tot op Abraham, en daarna de afkomelingen Abrahams uit Jakob, in verscheidene stammen afgedeeld, hetwelk in gene van de voorgaande boeken zo wijdlopig noch volkomenlijk geschied is. Daarna wordt in dit eerste boek beschreven de regering des konings Davids, en hoe hij voor zijn dood, door het ingeven des Heiligen Geestes, alles zeer bekwamelijk, zo in de kerk, als in de politie, hebbe geordineerd: Mitsgaders de grote voorraad dien hij nagelaten heeft tot de opbouwing des tempels, denwelken zijn zoon Salomo binnen Jeruzalem bouwen zou, ter ere en tot den zuiveren dienst des alleen waren Gods van Israël. Zodat dit eerste boek der Kronieken, gaande van den beginne der wereld tot op de regering Salomo's, is als een kort verhaal der dingen, die zich hebben toegedragen, naar sommiger rekening, in den tijd van tweeduizend negenhonderd vijf en tachtig jaar.\n\nIn dit eerste boek der Kronieken wordt ons in het korte voor ogen gesteld, het begin der kerk Gods, en hoe dezelve na den zondvloed in het huis en nakomelingen Sems zij behouden en bewaard, en voortaan in het huis en geslacht Abrahams, en bij namen in de nakomelingen Abrahams, van Jakob, tot op David, uit wiens nakomelingen Jezus Christus moest geboren worden, gelijk hem beloofd en toegezegd was.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "In dit kapittel worden verhaald de nakomelingen Adams tot op Noach, vers 1, enz. Daarna de nakomelingen Noachs, 4. van Jafeth, 5. van Cham, 8. en van Sem, tot op Abraham, 17. Item de nakomelingen Abrahams, eerst die van Ismaël afkomstig zijn, 28. Daarna die van Ketura geboren zijn, 32. Daarna van Izak, en van zijn zoon Ezau, 34. mitsgaders de koningen die in het land Edoms geregeerd hebben, 43. en de vorsten in Edom, 51.",
             "verses": [
                 {
                     "verse": 1,
@@ -495,6 +497,7 @@
         },
         {
             "chapter": 2,
+            "summary": "De nakomelingen van Jakob, vers 1, enz. en van Juda uit Thamar, 4. van Isaï, 13. van Kaleb den zoon Hezrons, 18. van Hezron uit de dochter Machirs, 21. van Jerahmeël, 25. van Sesan, 34. Een andere tak van Kalebs nakomelingen, 42. De nakomelingen Kalebs des zoons Hur, 50.",
             "verses": [
                 {
                     "verse": 1,
@@ -1121,6 +1124,7 @@
         },
         {
             "chapter": 3,
+            "summary": "De zonen Davids, vers 1, enz. De koningen van Juda van Salomo tot op Zedekia, 10. De nakomelingen van Jechonia, anders Jojachin genoemd, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -1444,6 +1448,7 @@
         },
         {
             "chapter": 4,
+            "summary": "De zonen en nakomelingen van Juda, van Kaleb den zoon van Hur, vers 1, enz. van Assur, 5. van Jabez; en van zijn gebed, 9. De nakomelingen van Selah, 21. De nakomelingen, steden, en dorpen Simeons, 24. Item, hoe zij Gedor, en de weidelanden daaromheen innamen, 39. en de overige Amalekieten sloegen, en het gebergte Seïrs innamen, 42.",
             "verses": [
                 {
                     "verse": 1,
@@ -1995,6 +2000,7 @@
         },
         {
             "chapter": 5,
+            "summary": "De zonen en nakomelingen Rubens, tot op de Babylonische gevangenis, vers 1, enz. Hunne oorlogen tegen de Hagarenen, 10. De woningen en de voornaamste mannen des stams Gads, 11. Het getal der Rubenieten, Gadieten, en des halven stams Manasse, die ten krijge trokken, 18. Hunne krijgen tegen de Hagarenen, 19. Hunne victorie over dezelve, 20. Woonplaatsen van den halven stam Manasse, 23. derzelver voortreffelijkste mannen, 24. Die drie stammen worden gevankelijk naar Assyrië gevoerd vanwege hunne zonden, 25.",
             "verses": [
                 {
                     "verse": 1,
@@ -2330,6 +2336,7 @@
         },
         {
             "chapter": 6,
+            "summary": "De zonen van Levi, vers 1, enz. de nakomelingen der hogepriesteren van Aäron tot de wegvoering naar Babylonië, 3. De nakomelingen van Gerson, Merari, en Kahath, 16. De zangers, naar de ordening Davids, 31. De bedieningen Aärons, en zijner nakomelingen tot op Ahimaäz, 49. De woningen der nakomelingen Aärons, 54. De steden der Kahathieten, 66. en der Gersonieten, 71. en der Merarieten, 77.",
             "verses": [
                 {
                     "verse": 1,
@@ -3197,6 +3204,7 @@
         },
         {
             "chapter": 7,
+            "summary": "Geslachtsregister van Issaschar, vers 1, enz. van Benjamin, 6. van Nafthali, 13. van Manasse, 14. van Efraïm, 20. van Aser, 30.",
             "verses": [
                 {
                     "verse": 1,
@@ -3637,6 +3645,7 @@
         },
         {
             "chapter": 8,
+            "summary": "Geslachtsregister des stams Benjamins, vers 1, enz. en in het bijzonder de voorouderen Sauls, die uit dezen stam was, en zijne nakomelingen, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -3996,6 +4005,7 @@
         },
         {
             "chapter": 9,
+            "summary": "Hier worden verhaald de voornaamsten uit den stam Juda, Benjamin, Efraïm, en Manasse, die na de Babylonische wegvoering wedergekeerd zijnde, te Jeruzalem zijn komen wonen, vers 1, enz. alsook de priesteren en Levieten, en hoe dezelve hun ambt bedienden in den tempel te Jeruzalem, 10. Daarbij dan eindelijk verhaald wordt het geslacht Sauls, 35.",
             "verses": [
                 {
                     "verse": 1,
@@ -4545,6 +4555,7 @@
         },
         {
             "chapter": 10,
+            "summary": "De Filistijnen slaan het leger der Israëlieten, vers 1, enz. Sauls drie zonen worden verslagen, 2. Saul begeert van zijnen wapendrager, dat hij hem doorsteke, toen hij dat weigerde, zo doorsteekt Saul zichzelven, 4. De wapendrager doorsteekt ook zichzelven, 5. Sauls ganse huis komt om, 6. De Israëlieten verlaten hunne steden, uit vrees der Filistijnen, die dezelve innemen, 7. Zij vinden Saul en zijne zonen dood liggende op het gebergte Gilboa, 8. Zij houwen zijn hoofd af, en zenden hetzelve met zijne wapenen rondom in hun land, 9. Daarna stellen zij dezelve in het huis huns gods, en zijnen hoofdschedel hechten zij in het huis Dagons, 10. Die van Jabes in Gilead nemen Sauls en zijner zonen lichamen, en begraven hunne beenderen aldaar, en vasten zeven dagen, 11. waarom dat God den Saul aldus hebbe laten omkomen, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -4703,6 +4714,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Al de Israëlieten vergaderen te Hebron, vers 1, enz. en zalven David tot koning over hen, 3. Daarna trekken zij te zamen naar Jeruzalem, 4. David overwint die stad, 5. door Joab, 6. David gaat op den burcht te Jeruzalem wonen, 7. Die stad wordt vernieuwd, 8. David wordt dagelijks groter, 9. Vorder worden verhaald de helden, en voornaamste oversten Davids, en hunne kloeke daden, 10. Als zijn Jasobam, 11. Eleazar, 12. Davids lust om water te mogen drinken uit den bornput onder de poort Bethlehems, 17. hetwelk hem die drie helden halen, doch hij wilde het niet drinken, 18. Abisai is de derde onder die helden, 20. Benaja verslaat twee leeuwen, 22. en een groten Egyptischen man, 23. Helden onder het krijgsvolk, 26.",
             "verses": [
                 {
                     "verse": 1,
@@ -5239,6 +5251,7 @@
         },
         {
             "chapter": 12,
+            "summary": "Hier worden nog enige helden Davids genoemd, die tot hem gekomen zijn, toen hij nog van Saul vervolgd werd, vers 1, enz. Eerst uit het geslacht van Saul zelf, 2. daarna uit den stam Gads, 14. ook uit de stammen Benjamins en Juda, 16. en van Manasse, 19. Eindelijk worden verhaald de oversten der krijgslieden, die tot David te Hebron gekomen zijn, om hem koning te maken, mitsgaders het getal uit elken stam, 23. Gans Israël is het eens om David koning te maken over hen, 38. Zij maken goede sier met malkander drie dagen lang, 39.",
             "verses": [
                 {
                     "verse": 1,
@@ -5705,6 +5718,7 @@
         },
         {
             "chapter": 13,
+            "summary": "David houdt raad met de oversten des volks, vers 1, enz. aangaande ene generale vergadering, 2. en het halen der ark van Kirjath-Jearim naar Sion, 3. dit behaagt de ganse gemeente wel, 4. Tot dezen einde trekt David zelf op met de ganse gemeente, 6. zij zetten de ark op een nieuwen wagen, 7. David en het ganse volk bedrijven grote vreugde met gezang en muziekinstrumenten, 8. Uza steekt zijn hand uit om de ark te houden, 9. Daarom slaat hem God, dat hij sterft, 10. David noemt de plaats daar dit geschiedt, Perez-Uza, 11. en hij is bevreesd de ark tot zich te laten brengen, 12. Maar laat ze in Obed-Edoms huis brengen, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -5907,6 +5921,7 @@
         },
         {
             "chapter": 14,
+            "summary": "De koning Hiram zendt boden aan David, met timmerlieden en cederenhout, vers 1. David neemt toe in macht, 2. hij neemt meer wijven, en krijgt veel kinderen, 3. hunne namen, 4. De Filistijnen trekken op ten strijde tegen David, en David tegen hen, 8. David vraagt God wat hij doen zal: Die beveelt hem op te trekken, met belofte van victorie, 10. David slaat ze, en noemt die plaats Baäl-Perazim, 11. David laat hunne afgoden verbranden, 12. De Filistijnen hervatten den krijg, 13. David vraagt wederom den HEERE, die hem zegt wat hij doen zou, 14. hem tegelijk zijne hulp toezeggende, 15. David slaat de Filistijnen ten tweeden male, 16. waarvan hij een groten naam krijgt, en wordt overal gevreesd, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -6109,6 +6124,7 @@
         },
         {
             "chapter": 15,
+            "summary": "David bereidt de ark Gods ene plaats, vers 1. En hij beveelt dat de Levieten de ark Gods dragen zullen, 2. Gans Israël komt te Jeruzalem, om de ark aldaar op te halen, 3. Namen der Levieten, die tot dezen einde daar kwamen, 4. David beveelt de oversten derzelve, wat, en hoe zij doen zullen, 11. Zij gehoorzamen David, 14. Dit is geschied met grote triomf van muziek, 16. Michal, de dochter Sauls, ziende den koning David voor de ark springen en spelen, veracht hem, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -6439,6 +6455,7 @@
         },
         {
             "chapter": 16,
+            "summary": "David en het volk offeren brandoffer en dankoffer, als zij de ark brachten in de tent, die David daartoe verordineerd had, vers 1, enz. en hij zegent het volk, 2. en geeft een iegelijk brood, vlees, en wijn, 3. en hij ordineert Levieten ten dienste der ark, en om den God Israëls te loven, 4. Wie de hoofden waren over degenen die met muziekinstrumenten God loofden, 5. daar wordt beschreven een psalm, dien David aan Asaf en zijne broederen gegeven heeft, om den HEERE daarmede te loven en te prijzen, 7. dewelke gezongen zijnde, zo sprak al het volk, Amen, den HEERE lovende, 36. David verordineert zangers, 37. poortiers, 38. priesters om brandofferen te offeren, tot dienst der ark, 39. Dit gedaan zijnde trok een ieder naar huis, 43.",
             "verses": [
                 {
                     "verse": 1,
@@ -7067,6 +7084,7 @@
         },
         {
             "chapter": 17,
+            "summary": "Zie den inhoud dezes kapittels, 2 Sam. kap. 7.",
             "verses": [
                 {
                     "verse": 1,
@@ -7451,6 +7469,7 @@
         },
         {
             "chapter": 18,
+            "summary": "In dit kapittel wordt verhandeld even hetzelfde, dat 2 Sam. kap. 8. staat.",
             "verses": [
                 {
                     "verse": 1,
@@ -7691,6 +7710,7 @@
         },
         {
             "chapter": 19,
+            "summary": "Zie den inhoud 2 Sam. kap. 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -7900,6 +7920,7 @@
         },
         {
             "chapter": 20,
+            "summary": "Zie den inhoud dezes kapittels, 2 Sam. kapit. 11. vers 1. en kap. 12. vers 26. en kap. 21.",
             "verses": [
                 {
                     "verse": 1,
@@ -8043,6 +8064,7 @@
         },
         {
             "chapter": 21,
+            "summary": "In dit kapittel wordt wederhaald hetgeen dat geschreven staat 2 Sam. kap. 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -8389,6 +8411,7 @@
         },
         {
             "chapter": 22,
+            "summary": "David bestelt voorraad tot den bouw des tempels, vers 2, enz. hij vermaant Salomo, dat hij, den HEERE vrezende, naarstig zijn zou in het opbouwen deszelven, 6. En hij gebiedt de vorsten, dat zij Salomo hierin getrouwelijk de hand bieden zouden, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -8609,6 +8632,7 @@
         },
         {
             "chapter": 23,
+            "summary": "David heeft kort voor zijn dood, zijnen zoon Salomo koning verklaard, vers 1, enz. En hij heeft de Levieten, van dertig jaar af, en daarboven, doen tellen, die bevonden worden acht en dertig duizend man sterk te zijn, 3. Zij worden verdeeld tot verscheidene ambten, naar hunne familiën, 4, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -9043,6 +9067,7 @@
         },
         {
             "chapter": 24,
+            "summary": "David deelt de priesters in vier en twintig hopen of klassen, tot bediening hunner ambten, vers 1. En hij geeft hun dienaars uit de Levieten, uit den stam der Kahathieten en Merarieten, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -9367,6 +9392,7 @@
         },
         {
             "chapter": 25,
+            "summary": "Ordening der zangers uit de kinderen Asafs, Hemans, en Jeduthuns, vers 1, enz. in vier en twintig ordenen afgedeeld, 31.",
             "verses": [
                 {
                     "verse": 1,
@@ -9641,6 +9667,7 @@
         },
         {
             "chapter": 26,
+            "summary": "Orde en afdeling der deurwachters des tempels, vers 1, enz. En der schatmeesters over de schatten des tempels, 20. Alsook der Levitische ambtlieden en richters, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -10033,6 +10060,7 @@
         },
         {
             "chapter": 27,
+            "summary": "Orde der krijgslieden, vers 1, enz. Vorsten der stammen, 16. Overste bewaarders der goederen Davids, 25. Zijn voornaamste raadsheren en vrienden, 32.",
             "verses": [
                 {
                     "verse": 1,
@@ -10417,6 +10445,7 @@
         },
         {
             "chapter": 28,
+            "summary": "Davids laatste bevel aan de vorsten, vers 1, enz. En aan Salomo, aangaande het onderhouden aller geboden Gods, en bij namen der opbouwing des tempels, 9. Hij geeft Salomo een voorbeeld van het ganse gebouw, mitsgaders aller vaten daartoe gehorende, 14. Korte wederhaling der vermaning Davids aan Salomo, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -10747,6 +10776,7 @@
         },
         {
             "chapter": 29,
+            "summary": "David verhaalt voor de ganse gemeente den groten voorraad van allerlei materialen die hij vaardig had tot den bouw des tempels, vers 1, enz. En hij vermaant hen, zo de vorsten, als het volk, tot ene vrijwillige gave daartoe, 5. dewelke zij mildelijk geven, 6. Daarvoor David den HEERE dankt, 10. En hij bidt den HEERE voor het ganse volk, 18. En voor den koning, 19. Dankzegging en offer des volks, 20. Salomo wordt koning gezalfd, en Zadok hogepriester, 22. God maakt Salomo zeer treffelijk en groot, 25. Hoe lang David geregeerd hebbe, 26, 27. Hij sterft, 28.",
             "verses": [
                 {
                     "verse": 1,

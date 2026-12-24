@@ -5,9 +5,11 @@
         "testament": "NT",
         "order": 50
     },
+    "intro": "De apostel Paulus in een Goddelijk gezicht van een Macedonisch man vermaand zijnde, dat hij het Evangelie zoude prediken in Macedonië, heeft zulks aangevangen in de stad Filippi, en aldaar een gemeente geplant hebbende, heeft hij uit zijne banden te Rome dezen brief aan hen door Epafroditus gezonden, om hen in het geloof te versterken, Filipp. 2:25. Tot welken einde hij, na het opschrift, vooreerst de Filippensen prijst over hunne standvastigheid in het geloof, niettegenstaande zijne banden en verdrukkingen, die hij verhaalt, met de vrucht derzelve: en verklaart daarna, hoewel hij liever had te sterven en bij Christus te zijn, dat hij nochtans vertrouwde, dat hij nog een tijd lang zoude in het leven blijven tot hun dienst en beste, kap. 1. Vermaant vorders hen tot allerlei Christelijke deugden, voornamelijk tot lijdzaamheid, standvastigheid, enigheid, en nederigheid, met het exempel van Christus, die in de gedaante Gods zijnde, zichzelven vernederd heeft tot den dood des kruises: en voegt daarbij een recommandatie van Timotheüs en Epafroditus, kap. 2. Daarna waarschuwt hij hen voor de valse apostelen die de wet en het Evangelie te zamen mengden, en leerden dat door de onderhouding der wet, nevens het geloof in Christus, de zaligheid verkregen moest worden: waartegen hij zijn exempel en geloof op Christus alleen stelt, om na te volgen, kap. 3. En twee vrouwen aldaar tot vreedzaamheid vermaand hebbende, doet daar wederom bij een algemene vermaning tot verscheidene Christelijke deugden: en prijst eindelijk de milddadigheid die de gemeente der Filippensen aan hem betoond had tot zijn onderhoud: en daarop besluit hij den brief met gewoonlijke groetenissen, kap. 4.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 Na het opschrift dezes briefs, en de gewoonlijke groet, 3 verklaart de apostel dat hij God dankt over de gemeenschap der Filippenzen aan het Evangelie. 6 en dat hij vertrouwt dat zij daarin, en vorders in alle Christelijke deugden, meer en meer zullen toenemen. 12 Beschrijft zijne verdrukking en banden, die hij leed om des Evangelies wil, en de vrucht die door dezelve ontstond. 15 Leert dat het Evangelie van sommigen gepredikt wordt uit goedwilligheid en liefde, tot zijner verlichting, en van anderen uit nijd en twisting tot zijner bezwaring in zijne banden. 19 Doch dat hij vertrouwt dat hetzelve gedijen zal tot zijner zaligheid, en tot grootmaking van Christus, hetzij door het leven hetzij door den dood. 21 Verklaart dat hij tot beide is bereid, alzo het beide nut was: te blijven in het leven, voor de gemeente: en te sterven, voor zichzelven. 25 en dat hij hoopt dat hij nog enen tijd lang in het leven zal blijven tot dienst der gemeente. 27 Voegt daar wederom bij een vermaning tot enigheid, tot kloekmoedigheid, en lijdzaamheid in de verdrukkingen, 30 volgende zijn exempel.",
             "verses": [
                 {
                     "verse": 1,
@@ -732,6 +734,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 De apostel vermaant de Filippenzen zeer beweeglijk tot enigheid. 3 en tot nederigheid en gedienstigheid. 5 tot dien einde hun voorstellende het exempel des Heeren Jezus Christus. 6 dewelke zijnde de waarachtige God, zich zo vernietigd heeft, dat hij onze menselijke natuur heeft aangenomen, en aan het kruis voor ons gestorven is. 9 en daarna wederom zeer uitnemend verhoogd. 12 Voegt daarbij een gemene vermaning tot gehoorzaamheid, vreze Gods, en allerlei Christelijke deugden, 15 om zich als lichten midden onder de ongelovigen te betonen. 17 Verklaart zo hij zou mogen te Rome gedood worden, dat hij zich daarover zou verblijden, en dat zij ook hetzelve behoren te doen. 19 Belooft dat hij Timotheüs haast tot hen zal zenden. 24 en hoopt zelf ook tot hen te komen. 25 Beveelt hun zeer ernstelijk hunnen herder Epafroditus, die dezen brief hun bracht. 26 Verklaart dat dezelve zeer krank was geweest, doch van den Heere wederom gesterkt. 29 Vermaant de Filippenzen dat zij hem blijdelijk willen ontvangen, alzo hij om huns diensts wil in gevaar zijns levens was geweest.",
             "verses": [
                 {
                     "verse": 1,
@@ -1572,6 +1575,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 De apostel waarschuwt vorders de Filippenzen tegen de verleiding der valse apostelen, die de wet en het Evangelie te zamen mengden. 3 en leert daartegen, dat niet de uiterlijke besnijdenis, maar de geestelijke ter zaligheid nodig is. 4 hetwelk hij met zijn eigen exempel en geloof bevestigt. 5 En tot dien einde verhaalt hij, dat hij ook al die uiterlijke voordelen had, die dezen roemden te hebben. 7 maar dat hij die dingen niet achtte, noch daarop geen vertrouwen stelde, maar alleen op Christus. 9 niet steunende op zijne eigen gerechtigheid die uit de wet is, maar alleen op de gerechtigheid van Christus, die hij beschrijft met hare vruchten. 12 Bekent evenwel zijne onvolmaaktheid, hoezeer hij ook naar de volmaaktheid tracht. 15 En vermaant de Filippenzen dat zij hetzelve ook doen, naar dezen regel, en naar zijn exempel. 18 bestraffende degenen die anders deden, met verkondiging aan hen van het eeuwig verderf. 20 en vertroost de ware gelovigen met de heerlijkheid, ook des lichaams, die ons de Heere Christus zal toebrengen.",
             "verses": [
                 {
                     "verse": 1,
@@ -2273,6 +2277,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 De apostel vermaant de Filippenzen tot standvastigheid in het geloof, 2 en twee vrouwen onder hen tot enigheid. 4 vorders tot Christelijke blijdschap. 5 bescheidenheid. 6 gerustheid des gemoeds. 8 en tot verscheidene andere Christelijke deugden. 10 Daarna bedankt hij de Filippenzen van het onderhoud hetwelk zij hem door Epafroditus gezonden hadden: 11 dat hij zulks niet uit gierigheid had genoten, alzo hij geleerd had gebrek te lijden. 14 Dat zij daaraan wel hadden gedaan, en meer als al de andere gemeenten. 18 Dat hij het wel had van Epafroditus ontvangen. 19 en dat God het zou vergelden. 20 Eindelijk besluit hij dezen brief met lofzegging tot God, en gewoonlijke groetenissen, en wensingen.",
             "verses": [
                 {
                     "verse": 1,

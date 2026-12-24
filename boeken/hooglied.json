@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 22
     },
+    "intro": "De auteur of beschrijver dezes boeks is Salomo, die hetzelve beschreven heeft door ingeven des Heiligen Geestes. Het is een gesprek tussen Christus als Bruidegom, en de bruid zijne kerk, onder het voorbeeld van Salomo en zijne bruid: in voege, als in den vijfenveertigsten psalm. Ook spreken in dit Hooglied somtijds de vrienden des Bruidegoms, en de speelmaagden der bruid. Onder den naam van de vrienden des Bruidegoms kan men verstaan de oprechte, vrome, godzalige profeten des Ouden, en de apostelen des Nieuwen Testaments, mitsgaders alle getrouwe predikanten of leraars en voorstanders der kerk. Onder den naam der speelmaagden, of vriendinnen der bruid, kan men verstaan, de belijders des naams van Jezus Christus, en der ware religie. Onder den naam des Bruidegoms, en der bruid, worden in dit Hooglied, onder verbloemde woorden, beschreven de hartelijke liefde, en de voortreffelijke weldaden des Heeren Jezus Christus des Bruidegoms, tot de Christelijke kerk zijne bruid: En aan de andere zijde, der bruid, zijner heilige kerk, hartelijk verlangen naar haren lieven Bruidegom den Heere Jezus Christus. Ook wordt in dit boek ons voor ogen gesteld de gelegenheid die het met de kerk Gods hier op aarde heeft: alsook derzelver deugden, ook hare vlekken en onvolmaaktheden.\n\nDe leermeesters der Joden hebben gewild, dat niemand het eerste kapittel van Genesis, noch dit Hooglied van Salomo, noch het begin, noch het einde des profeten Ezechiël lezen zou, totdat hij dertig jaar oud zou wezen, doch te onrechte, en uit superstitie; hoewel de diepgrondige redenen en zaken die in dezelve staan en verhandeld worden, vereisen een mannelijk, gezet, en wel geoefend verstand, alsook gematigde en geheiligde affecten, gans noodwendig om de diepe verborgenheden die daarin staan, grondelijk te begrijpen: Met de verklaringen die tot verlichting hierbij gevoegd zijn, worden nochtans niet verworpen andere schriftmatige uitleggingen, die daarop zouden mogen gepast worden.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "In dit kapittel wordt ons vooreerst beschreven, het groot verlangen der kerk naar Christus' genade, vers 1, enz. hare uitwendige verachtzame gestaltenis, maar inwendige schoonheid, 5. mitsgaders haar perikel onder de valse broederen, 6. en haar verlangen naar Christus, 7. Een vertroosting en onderrichting van Christus aan zijne gemeente, 8. de grote blijdschap der Bruid vanwege de liefde van Christus tot haar, 12. Het welbehagen van Christus aan zijne gemeente, 15. En de liefde der gemeente tot haren Bruidegom, 16.",
             "verses": [
                 {
                     "verse": 1,
@@ -465,6 +467,7 @@
         },
         {
             "chapter": 2,
+            "summary": "De waardigheid van Christus, vers 1. en zijner gemeente, 2. De zorg van Christus over zijne Bruid, en de troost die zij van hem ontvangt, 3. Ene opwekking tot openbare belijdenis van Christus, dewijl de winter der vervolging voorbij was, 11. Waarschuwing voor de heimelijke vijanden der kerk, 15. onderlinge liefde tussen den Bruidegom, en de Bruid, 16.",
             "verses": [
                 {
                     "verse": 1,
@@ -912,6 +915,7 @@
         },
         {
             "chapter": 3,
+            "summary": "De Bruid vertelt, hoe naarstelijk dat zij haren Bruidegom gezocht heeft, doch tevergeefs, vers 1, 2, 3. eindelijk vindt zij hem, en houdt hem vast, 4. hij wil niet dat men zijne Bruid zal opwekken, 5. het sieraad der Bruid, nadat zij gekomen was uit de verdrukking, 6. het bed, of de koets des Bruidegoms, onder de figuur van Salomo's bed en koets, 7. De gelovigen worden genodigd, onder verbloemde woorden van Salomo's bruiloft met zijne bruid, tot het rijk der heerlijkheid, 11.",
             "verses": [
                 {
                     "verse": 1,
@@ -1178,6 +1182,7 @@
         },
         {
             "chapter": 4,
+            "summary": "De Bruidegom prijst de Bruid vanwege hare schoonheid, vers 1, enz. Geeft te kennen, dat hij een tijdlang van haar wezen zal, 6. Hij roept haar, dat zij tot hem afkome, 8. betuigende zijne liefde tot haar, 9. en haar nog vorder prijzende, 10. De Bruid bidt haren Bruidegom, dat hij snellijk tot haar wille komen, en door zijnen Heiligen Geest krachtelijk in haar werken, opdat zij vruchten drage die hem mogen aangenaam wezen, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -1659,6 +1664,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Hier antwoordt de Bruidegom op de noding der Bruid, kap. 4. vers 16. en geeft te kennen, dat hij een zonderlijk behagen heeft aan de vruchten der Bruid, vers 1. Zij bekent, dat zij eens verzuimd heeft haren Bruidegom in te laten, 2. Doch dat zij daarna opgestaan zijnde om hem in te laten, 5. hij weggegaan was, hetwelk haar zeer moeide, 6. in wat ongemak zij geraakt was toen zij hem zocht, 7. Zij geeft haren speelgenoten te kennen hare uitnemende grote liefde tot hem, 8. met een beschrijving zijner schone gestaltenis, 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -2140,6 +2146,7 @@
         },
         {
             "chapter": 6,
+            "summary": "De speelgenoten vragen de Bruid naar haar Lief, vers 1. denwelken zij haar aanwijst, 2. De Bruidegom verhaalt de gestaltenis zijner Bruid, 4. alsook, dat hij zijnen hof bezoekt, 11. De Bruidegom nodigt zijne Bruid tot zich, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -2533,6 +2540,7 @@
         },
         {
             "chapter": 7,
+            "summary": "De Bruid wordt geroemd vanwege hare schoonheid en lieflijkheid, vers 1, enz. Zij verheugt zich vanwege de gemeenschap met haren Bruidegom, 10. Zij nodigt hem, en zij begeert met hem de kerken te gaan bezoeken, 11, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -2926,6 +2934,7 @@
         },
         {
             "chapter": 8,
+            "summary": "De Bruid wenst dat de Bruidegom in den vleze mocht verschijnen, en haar bijwonen, vers 1, enz. Een verwondering vanwege den opgang der kerk, 5. wens der Bruid, om te mogen hebben verzekering der liefde haars Bruidegoms tot haar, 6, enz. Daarna spreekt de Bruid van hare jonge zuster, dat is, van de gemeente uit de heidenen, 8. Antwoord daarop, 9. Daarmede stelt zich de Bruid gerust en tevreden, 10. De zorg die de Bruidegom zelf over zijnen wijngaard draagt, 11, enz. Doch hij wil ook van anderen verkondigd wezen, 13. De Bruid wenst naar de haastige verschijning haars Bruidegoms, 14.",
             "verses": [
                 {
                     "verse": 1,

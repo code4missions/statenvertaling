@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 12
     },
+    "intro": "De historie van de koningen Israëls, en Juda, die in het voorgaande boek aangevangen was, wordt nu in dit boek voltrokken. En wat aangaat de koningen Israëls, die zijn in hunne afgoderij, (hoewel de ene gruwelijker dan de andere,) met hunne onderzaten hardnekkelijk gebleven. Daarom heeft ze de HEERE niet alleen door den dienst zijner profeten, maar ook door zeer zware straffen doorgaans tot bekering geroepen: Ja tot een voorspel van hunnen gansen ondergang, zo zij zich niet bekeerden, heeft hij den stam Nafthali laten door Tiglath-Pilezer in Assyrië vervoeren. Maar het heeft al niet geholpen. Het is wel zo, dat God zich altijd een uitverkoren overblijfsel der ware gelovigen behouden heeft; waartoe de scholen, en collegiën der profeten veel goeds gedaan hebben: maar dewijl de afvalligen geen einde der goddeloosheid maakten, heeft ze God ten laatste, naar een rechtvaardig oordeel, van zijn aangezicht weggeworpen. Want Salmaneser de koning van Assyrië, in het land van Israël met ene grote macht gevallen zijnde, heeft na ene driejarige belegering de stad van Samaria ingenomen, en de Israëlieten naar Assyrië zijn land, gevankelijk weggevoerd: waarmede dit koninkrijk een einde genomen heeft, hebbende geduurd, naar sommiger rekening, van de verdeling der stammen af, den tijd van omtrent tweehonderd twee en zestig jaren. Niet zeer ongelijke straf is het koninkrijk van Juda eindelijk overgekomen. Want hoewel de wettelijke godsdienst bij de Joden veeltijds plaats had, voornamelijk als godvruchtige koningen, en kloeke overpriesters, alle naarstigheid aanlegden, dat de afgoderij geweerd, en het vervallene in den godsdienst trouwelijk weder opgericht zou worden, nochtans heeft het volk den wettelijken godsdienst met vele afgodische superstitiën vermengd, of immers niet recht gemeend. Of nu schoon de ernstige vermaningen der profeten, en de dadelijke kastijdingen des HEEREN, waardoor zij tot bekering geroepen werden, niet ophielden; zo zijn evenwel de gruwelen in den godsdienst, en de overtredingen in het gemene leven zo groot, en menigvuldig geworden, dat God dit volk overgegeven heeft in de hand Nebukadnezars des konings van Babel, die het land verwoest, de stad Jeruzalem ingenomen, den tempel verbrand, en de Joden gevankelijk naar Babel vervoerd heeft. Hetwelk geschied is, als dit rijk van Juda, nadat de tien stammen daarvan gescheurd waren, omtrent driehonderd vijf en negentig jaren (naar eniger mening) gestaan had. Doch God heeft alzo zijnen toorn gematigd, dat hij in zijn woord en beloften, getrouw gebleven is, overmits hij altijd een uitverkoren volk, en het geslacht Davids, daaruit de Messias naar den vleze voortkomen moest, tot den tijd zijner komst toe, door ene gans vaderlijke zorgvuldigheid bewaard heeft. De historie dezes boeks begrijpt den tijd van omtrent driehonderd twintig jaren.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Moab valt van Israël af, vers 1, enz. Ahazia zoekt uit den afgod Baäl-Zebub te vernemen de uitkomst zijner ziekte, 2. maar Elia voorzegt zijn dood, 3. dat wordt Ahazia aangezegd, 5. Deze zendt twee hoofdmannen, den een na den ander, elk met vijftig mannen, om Elia tot hem te brengen, die met vuur uit den hemel verslonden worden, 9. met den derde gaat Elia tot den koning, 13. en voorzegt hem zijn dood, 16. hij sterft, en Joram regeert in zijne plaats, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -284,6 +286,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Elia verdeelt de Jordaan, vers 1, enz. Hij vergunt Elisa zijne bede met zekere conditie, en vaart ten hemel in een vurigen wagen, 9. Elisa verdeelt ook de Jordaan, 13. wordt erkend voor een profeet van de kinderen der profeten, 15. dezen zoeken Elia, maar tevergeefs, 16. Elisa maakt de wateren te Jericho gezond, 19. Hij vloekt enige kinderen, die hem spottelijk nariepen, en worden van twee beren verscheurd, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -624,6 +627,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Joram regeert, en volgt de zonde Jerobeams, vers 1, enz. trekt in den strijd tegen de Moabieten, met Josafat, en met den koning van Edom, 4. alzo zij gebrek van water krijgen, wordt God om raad gevraagd door den profeet Elisa, 10. God belooft water, en overwinning der vijanden, 16. en volbrengt zijne belofte, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -1054,6 +1058,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Elisa vermenigvuldigt door een mirakel de olie ener arme weduwe, vers 1, enz. Hij wordt van de Sunamitische geherbergd, 8. hij belooft haar een zoon, 12. dien zij krijgt, 17. de zoon sterft, 18. dien Elisa weder levend maakt, 29. hij beneemt de kolokwinten hunne vergiftigheid, 38. en spijst honderd mannen met twintig gerstebroden, en groene aren, 42.",
             "verses": [
                 {
                     "verse": 1,
@@ -1736,6 +1741,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Naäman komt tot Elisa, om van zijne melaatsheid genezen te worden, vers 1, enz. Gelast zijnde zich in de Jordaan te wassen, neemt zulks eerst onwaardelijk, 10. daarna doet hij het, 13. hij wordt genezen, 14. neemt zijn afscheid van Elisa, die zijne geschenken weigert te nemen, en laat hem gaan in vrede, 15. Zijn knecht Gehazi neemt van hem geschenken, 20. waarover hij met Naämans melaatsheid gestraft wordt, 25.",
             "verses": [
                 {
                     "verse": 1,
@@ -2190,6 +2196,7 @@
         },
         {
             "chapter": 6,
+            "summary": "Elisa maakt het ijzer zwemmende, vers 1, enz. Hij ontdekt de lagen des konings van Syrië, 8. die hem zoekt te vangen binnen Dothan, 11. maar wordt bewaard van de engelen, 17. de Syriërs worden met blindheid geslagen, binnen Samaria gebracht, en vandaar met vrede weggelaten, 18. Samaria wordt belegerd, en komt tot zulken hongersnood, dat twee vrouwen der ene kind eten, 24. De koning zoekt Elisa te vermoorden, 31.",
             "verses": [
                 {
                     "verse": 1,
@@ -2635,6 +2642,7 @@
         },
         {
             "chapter": 7,
+            "summary": "Elisa voorzegt den Samaritanen groten overvloed, en den dood eens hoofdmans, die hem niet geloofde, vers 1, enz. Vier melaatsen bezoeken het leger, daar zij niemand vinden, 3. zijnde de Syriërs van God verjaagd, 6. de melaatsen boodschappen dit in de stad, 8. naar de waarheid daarvan wordt vernomen, 12. de zaak blijkende, wordt de profetie van Elisa vervuld, 16.",
             "verses": [
                 {
                     "verse": 1,
@@ -2947,6 +2955,7 @@
         },
         {
             "chapter": 8,
+            "summary": "De Sunamitische vrouw, om zekere duurte het land door Elisa's raad geruimd hebbende, keert weder, vers 1, enz. en krijgt al haar goed weder, door last des konings, 4. Elisa voorzegt den dood Benhadads, 7. en de regering Hazaëls over Syrië, 12. Joram wordt koning na Josafat, 16. verlaat den HEERE, 18. dies vallen de Edomieten van hem af, en die van Libna, 20. hij sterft, en Ahazia wordt koning in zijne plaats, 24. hij houdt vriendschap met Joram den koning Israëls, 28.",
             "verses": [
                 {
                     "verse": 1,
@@ -3408,6 +3417,7 @@
         },
         {
             "chapter": 9,
+            "summary": "Een profeet door last van Elisa, zalft Jehu tot koning over Israël, vers 1, enz. dien hij belast het huis Achabs uit te roeien, 7. Jehu wordt van de krijgsoversten voor koning erkend, en uitgeroepen, 11. hij maakt een verbond tegen Joram, 14. trekt naar hem tot Jizreël, 15. doorschiet hem, 24. doodt ook Ahazia den koning van Juda, 27. en laat Izebel ter venster uitwerpen, 30. dewelke van de honden gegeten wordt, 34.",
             "verses": [
                 {
                     "verse": 1,
@@ -4032,6 +4042,7 @@
         },
         {
             "chapter": 10,
+            "summary": "Jehu doodt zeventig zonen Achabs, vers 1, enz. en het maagschap des konings Ahazia, 12. komt met Jonadab den Rechabiet te Samaria, 15. daar hij, al de priesters, en profeten Achabs doodt, zijne beelden, en tempel afbreekt, 18. maar hangt de zonde Jerobeams aan, 29. wordt verdrukt van Hazaël, den koning van Syrië, 32. sterft, zijn zoon Joahaz regeert, 35.",
             "verses": [
                 {
                     "verse": 1,
@@ -4592,6 +4603,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Athalia doodt het ganse koninklijke geslacht, vers 1, enz. uitgenomen Joas, 2. die zeven jaren oud zijnde, door het beleid van Jojada, koning wordt van Juda, 4. Athalia, die het regiment tot zich getrokken had, wordt gedood, 13. Het verbond wordt vernieuwd, tussen God, den koning, en het volk, 15. de Baälsdienst uitgeroeid, 18. en de koning in zijn koninklijken troon gezet, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -4956,6 +4968,7 @@
         },
         {
             "chapter": 12,
+            "summary": "Joas regeert vromelijk, zo lang als Jojada leefde, vers 1, enz. hij stelt orde, dat de tempel vermaakt worde, 4. hij keert Hazaël van Jeruzalem af, hem gevende de schatten des tempels, 17. hij wordt van zijne knechten gedood; en zijn zoon Amazia wordt koning in zijne plaats, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -5321,6 +5334,7 @@
         },
         {
             "chapter": 13,
+            "summary": "Joahaz de koning Israëls volgt de zonde Jerobeams, vers 1, enz. wordt verdrukt van Hazaël, 3. geholpen door zijn gebed, 4. sterft, en zijn zoon Joas regeert, die zijn vader gelijk is in afgoderij, 9. hij sterft: Elisa wordt krank, profeteert tegen de Syriërs, sterft, 14. De Moabieten vallen in het land, 20. Een dood man geworpen zijnde in het graf van Elisa, wordt levend, 21. Joas nam de steden weder in, die de Syriërs zijn vader afgenomen hadden, 22.",
             "verses": [
                 {
                     "verse": 1,
@@ -5644,6 +5658,7 @@
         },
         {
             "chapter": 14,
+            "summary": "Amazia in het begin zijner regering is vroom, vers 1, enz. hij straft de vermoorders zijns vaders, 5. overwint de Edomieten, 7. biedt den koning Israëls den oorlog aan, 8. wordt van hem geslagen, 12. van zijn eigen volk verjaagd, gedood, begraven, 19. Zijn zoon Azaria regeert, 21. Jerobeam is koning over Israël, 23. zijne daden, 25. hij sterft, en zijn zoon Zacharia regeert na hem, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -6072,6 +6087,7 @@
         },
         {
             "chapter": 15,
+            "summary": "Azaria hangt den HEERE aan, vers 1, enz. wordt met melaatsheid gestraft, en sterft, 5. Zacharia wordt koning over Israël, 8. van Sallum gedood, 10. die regeert, en wordt van Menahem gedood, 13. Menahems regering, 16. Hij wordt van Pul in zijn rijk bekrachtigd, 19. sterft, en Pekahia wordt koning in zijne plaats, 23. wordt gedood van Pekah, die in zijne plaats komt, 25. In wiens tijd een deel der Israëlieten van Tiglath-Pileser naar Assyrië vervoerd werd, 29. Hosea doodt Pekah, en komt in zijne plaats, 30. Jotham regeert over Juda, 32. na hem regeert Achaz, 38.",
             "verses": [
                 {
                     "verse": 1,
@@ -6522,6 +6538,7 @@
         },
         {
             "chapter": 16,
+            "summary": "Achaz is een gruwelijk afgodendienaar, vers 1, enz. bekrijgd zijnde van Rezin, en Pekah, huurt tegen hen Tiglath-Pileser, 5. Hij reist naar Damaskus, en laat te Jeruzalem een altaar maken, naar het patroon des altaars, dat hij te Damaskus zag, 10. daarop hij offert, verdervende den zuiveren godsdienst, 12. hij sterft, en Hizkia regeert, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -6839,6 +6856,7 @@
         },
         {
             "chapter": 17,
+            "summary": "Hosea wordt koning Israëls, vers 1, enz. wordt den koning van Assyrië onderworpen, daarna van hem belegerd, gevangen, en met al het volk naar Assyrië gevoerd, 3. zulks alles om hunne zonden, 7. De vreemde volken, daarmede hun land bezet was, worden van de leeuwen gekweld, 24. daarom wordt hun een Israëlitisch priester toegezonden, 27. waaruit volgt ene vermengeling van religie, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -7492,6 +7510,7 @@
         },
         {
             "chapter": 18,
+            "summary": "Hizkia wordt koning over Juda, vers 1, enz. is zeer godvrezende, en vreest den koning van Assyrië niet, en overwint de Filistijnen, 3. Salmaneser wint Samaria, en Israël wordt gevankelijk naar Assyrië gevoerd, 9. Sanherib valt in het land van Juda, en Hizkia betaalt hem schatting, 13. evenwel eist hij Jeruzalem op, 17. Rabsake hitst het volk op, en lastert God, 19. hetwelk den koning aangezegd wordt, 37.",
             "verses": [
                 {
                     "verse": 1,
@@ -7993,6 +8012,7 @@
         },
         {
             "chapter": 19,
+            "summary": "Hizkia laat den profeet Jesaja aandienen de lasteringen van Rabsake, vers 1, enz. Jesaja belooft van den HEERE verlossing, 6. Sanherib wordt gedwongen op te trekken tegen de Moren, 8. Zendt weder boden aan Hizkia met godslasterlijke brieven, 10. Hizkia bidt den HEERE om hulp, 14. die Jesaja hem andermaal toezegt, 20. In dezelve nacht wordt het Assyrische leger van den engel Gods verslagen, en Sanherib te Ninevé gekomen zijnde, wordt van zijne zonen vermoord, 35.",
             "verses": [
                 {
                     "verse": 1,
@@ -8623,6 +8643,7 @@
         },
         {
             "chapter": 20,
+            "summary": "Hizkia krank zijnde, wordt van God door Jesaja gedreigd met den dood, vers 1, enz. maar den HEERE gebeden hebbende, verkrijgt hij nog vijftien jaren levens, 2. Daarvan wordt hij verzekerd door een mirakel, 8. Berodach Baladan bezoekt Hizkia door gezanten, die hun al zijne schatten toont, 12. Daarop voorzegt hem Jesaja de Babylonische gevangenis, 14. hij sterft, en Manasse wordt koning, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -8925,6 +8946,7 @@
         },
         {
             "chapter": 21,
+            "summary": "Manasse is een gruwelijk afgodendienaar, vers 1, enz. Hierom worden zeer zware straffen gedreigd, 10. Manasse vergiet ook veel onschuldig bloed, en sterft, 16. zijn zoon Amon komt in zijne stede, en volgt de voetstappen zijns vaders, 19. hij wordt omgebracht van zijne knechten, 23. zijn zoon Josia wordt koning, 26.",
             "verses": [
                 {
                     "verse": 1,
@@ -9331,6 +9353,7 @@
         },
         {
             "chapter": 22,
+            "summary": "Josia's vrome regering, vers 1, enz. hij draagt zorg dat de tempel vermaakt worde, 3. het wetboek wordt van Hilkia in den tempel gevonden, en van Safan den koning behandigd, 8. de koning verstaan hebbende, wat God daarin den afvalligen dreigt, laat door de profetes Hulda den HEERE om raad vragen, 11. de profetes geeft antwoord, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -9644,6 +9667,7 @@
         },
         {
             "chapter": 23,
+            "summary": "Josia laat het wetboek voorlezen, en vernieuwt het verbond met den HEERE, vers 1, enz. reinigt den tempel, en roeit alle afgoderij uit, 4. breekt het altaar te Beth-El, en brandt daarop mensenbeenderen, 15. hij houdt het paasfeest, 21. Verhaal van nog andere bewijzen zijner godvruchtigheid, 24. hoewel Gods toorn tegen het land niet ophield, 26. hij trekt in den strijd tegen Farao Necho, wordt gewond, en sterft, 29. zijn zoon Joahaz werd koning, 31. denwelken Farao Necho afzet, en voor hem koning maakt, Eljakim, dien hij Jojakim noemt, 33. zijne regering, 35.",
             "verses": [
                 {
                     "verse": 1,
@@ -10383,6 +10407,7 @@
         },
         {
             "chapter": 24,
+            "summary": "Jojakim werd des konings Nebukadnezars knecht, maar valt van hem af, vers 1, enz. Zijn land wordt afgelopen van de vijanden, 2. Hij sterft, en zijn zoon Jojachin komt in zijne plaats, 6. den koning van Egypte wordt veel lands afgenomen, door den koning van Babel, 7. Jojachins regering, 8. Jeruzalem wordt van de Chaldeën belegerd, en beroofd, 10. Jojachin met vele Joden gevankelijk weggevoerd naar Babel, 14. Matthanja, anders genaamd Zedekia, wordt koning, en valt van den koning van Babel af, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -10745,6 +10770,7 @@
         },
         {
             "chapter": 25,
+            "summary": "Jeruzalem wordt belegerd, vers 1, enz. Zedekia gevangen, geblind en naar Babel gevoerd, 5. Nebuzaradan verbrandt Jeruzalem, en den tempel, en breekt de stadsmuren, 8. Hij neemt veel volks weg, 11. Item vele schatten, 14. Voert enige voornaamsten naar Ribla, alwaar zij gedood worden, 18. Gedalia wordt overste van Juda, 22. omgebracht, 25. de Joden vluchten naar Egypte, 26. De koning Jojachin wordt door Evilmerodach verlost, en verheven, 27.",
             "verses": [
                 {
                     "verse": 1,

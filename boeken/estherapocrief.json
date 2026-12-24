@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 74
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 10,
+            "summary": "4 Mordechai gedenkt aan zijnen droom, dien hij gedroomd had, van een kleine fontein en van twee draken. 6 En legt denzelven uit.",
             "verses": [
                 {
                     "verse": 4,
@@ -63,6 +65,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 Mordechai's afkomst, gelegenheid, en aanzienlijkheid. 4 Zijn droom wordt wederom verhaald. 10 en hij is begerig om te verstaan wat ze beduidt.",
             "verses": [
                 {
                     "verse": 1,
@@ -118,6 +121,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 Mordechai verneemt de verraderij, die twee kamerlingen voorgenomen hadden tegen den koning Artaxerxes, en ontdekt die den koning. 3 Waarover de kamerlingen worden gehangen. 5 Mordechai vereerd. 6 en Haman vergramd tegen de Joden.",
             "verses": [
                 {
                     "verse": 1,
@@ -153,6 +157,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 Afschrift des briefs van den koning Artaxerxes, aan alle zijne landvoogden, door het aanraden van Haman geschreven, om al de Joden in zijne landen om te brengen. 8 Mordechai en het ganse volk bidden den Heere, dat hij deze zwarigheid van hen wil afwenden.",
             "verses": [
                 {
                     "verse": 1,
@@ -253,6 +258,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 De koningin Esther legt haar sieraad af, en bidt ook den Heere met treurigheid, zo voor zichzelve, als voor het volk.",
             "verses": [
                 {
                     "verse": 1,
@@ -353,6 +359,7 @@
         },
         {
             "chapter": 15,
+            "summary": "1 Esther haar sieraad weder aangedaan hebbende verschijnt voor den koning. 7 Die haar met toornig gezicht aanziet, zodat zij in onmacht valt. 8 De koning neemt haar op, en vertroost ze.",
             "verses": [
                 {
                     "verse": 1,
@@ -428,6 +435,7 @@
         },
         {
             "chapter": 16,
+            "summary": "1 De brief des konings Artaxerxes, waarin hij Haman beschuldigt, dat hij hem bedrogen heeft. 17 en wederroept het besluit door Hamans aanrading gemaakt, van de Joden om te brengen. 22 Belast den Joden dat zij, tot gedachtenis van deze hunne verlossing, een bijzonder feest jaarlijks zullen houden.",
             "verses": [
                 {
                     "verse": 1,

@@ -5,9 +5,11 @@
         "testament": "NT",
         "order": 45
     },
+    "intro": "Deze zendbrief is van den apostel Paulus uit Korinthe aan de gemeente van Christus tot Rome geschreven, om haar in de leer des heiligen Evangelies, tegen alle oprijzende dwalingen, scheuringen, en ergernissen te versterken: en begrijpt in zich ene korte en bondige verklaring van de voornaamste hoofdstukken der Christelijke religie, en van al de weldaden die wij in Christus en door Christus van God ontvangen. Waarom deze brief met recht gehouden wordt voor een sleutel van het recht verstand der gehele Heilige Schriftuur: en inzonderheid van het recht verstand der vervulling van de beloften den volke Israëls door Mozes en de profeten gedaan, tot zaligheid beide van Joden en heidenen. En heeft drie delen: (gelijk ook meest al de volgende brieven) Ten eerste, Ene inleiding tot het 16 vers. Ten tweede, de verhandeling der leer van het 16 vers des eersten kapittels af tot het 14 vers van het 15 kap. Ten derde, en daarna, het besluit van den brief van daar af tot het einde toe. De verhandeling der leer van de zaligheid heeft wederom verscheiden leden: I. Van de rechtvaardigmaking des mensen voor God, niet door de werken, maar door het geloof in Jezus Christus, handelt hij van het 16 vers des eersten kapittels tot het einde van het 5 kap. II. Van de heiligmaking, of vernieuwing des mensen, handelt hij van het begin des 6 kap. tot het begin van het zevende, in hetwelk hij beschrijft den strijd die degenen, welke alrede vernieuwd zijn, nog hebben tegen het vlees: gelijk in het achtste de overwinning die de vernieuwden door den Geest hebben over het vlees, en den troost en verzekerdheid van hunne zaligheid, die zij hierdoor scheppen, zelfs midden in alle kruis en vervolging. III. Van de eeuwige verkiezing Gods, als een oorsprong en fontein aller dezer weldaden, handelt hij in het negende kapittel tot het 24 vers van hetzelve. IIII. En van daar voorts van de krachtige beroeping Gods naar deze verkiezing, zo wel van heidenen als van Joden: tot het einde van het 11 kap. Bij welke gelegenheid hij ook van de verwerping tussen beiden handelt. In de volgende kapp. 12. 13. 14. 15. handelt hij van de plichten der liefde en der dankbaarheid, die wij God voor deze weldaden schuldig zijn, zo ten aanzien van de gehoorzaamheid der geboden Gods in het gemeen, in het 12 en 13 kap. als ten aanzien van het recht gebruik van middelmatige zaken, en van de verdraging dergenen die in kennis van de Christelijke vrijheid nog zwak zijn, in het 14 kap. en in de dertien eerste verzen van het 15 kap. van waar volgt het besluit dezes zendbriefs, bestaande in ene ontschuldiging van zijne vrijmoedigheid in het schrijven en vermanen, met ene toezegging van zijne komst tot haar, en verscheidene groetenissen aan enige personen: en ten laatste met ene dankzegging en gebed voor haar tot God. Zodat de apostel in het verhandelen van de leer houdt dezelve orde, die in den Catechismus der Gereformeerde kerken gehouden wordt.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 De inleiding dezes zendbriefs, waarin verklaard wordt, wie de schrijver is deszelven, namelijk Paulus, die zijn ambt, beroeping, en leer van den persoon van Christus kortelijk aanwijst. 6 De personen, aan welke hij schrijft, met ene prijzing van hun geloof. 9 De genegenheid die hij heeft om tot hen te komen, om hun zowel als anderen het Evangelie te prediken, hen te versterken, en van hen versterkt te worden. 16 Daarna stelt hij voor de ware leer van de rechtvaardigmaking des mensen voor God, door het geloof: en bewijst hetzelve met een plaats der Heilige Schrift. 18 Hij wederlegt het verkeerd gevoelen van anderen, en bewijst dat de heidenen door het licht der natuur niet kunnen gerechtvaardigd worden voor God. 19 overmits zij dat licht onderdrukken, en de kennis die zij van God hebben misbruiken tot afgoderij, 24 waarover zij in enen verkeerden zin overgegeven zijn. 29 en vol zijn van alle gruwelen in hun leven, die hij met een lang register verhaalt.",
             "verses": [
                 {
                     "verse": 1,
@@ -710,6 +712,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 Paulus wederlegt een tegenwerping dergenen die meenden daardoor rechtvaardig te zijn, omdat zij zulke gruwelijke zonden openbaarlijk niet bedreven, maar dezelve in anderen veroordeelden. 3 en die meenden dat zij in de genade Gods stonden, omdat hij hun in deze wereld goed deed, en zegende. 5 Verklaart daarentegen, dat God zonder aanzien van personen alle mensen zal oordelen, niet naar hun uitwendig gelaat of staat, maar naar hunne werken, zowel inwendige als uitwendige. 12 En dat zowel de Joden die de wet hadden, als de heidenen die de geschreven wet niet hadden. 17 Hij beneemt den Joden het gevoelen, dat zij door de kennis der wet, en onderrichting van anderen in dezelve, zouden rechtvaardig worden. 25 Of door de besnijdenis en andere uiterlijke voordelen die de Joden hadden boven de heidenen. 28 lerende welke de rechte Joden, en de rechte besnijdenis zijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -1317,6 +1320,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 De apostel wijst aan wat voordeel de Joden hebben. 3 en beantwoordt enige lasterlijke tegenwerpingen, die iemand uit zijne voorgaande leer kon trekken. 9 en bewijst met klare getuigenissen des Ouden Testaments, dat hij te recht gezegd heeft, dat ook zelfs de Joden grote overtreders zijn van Gods wet. 20 Besluit daarom, dat uit de werken der wet niemand kan voor God gerechtvaardigd worden. 21 maar dat God een andere wijze van rechtvaardigmaking in zijn woord heeft geopenbaard. 22 Namelijk, de rechtvaardigmaking uit genade, door den gelove in Jezus Christus, die door zijn bloed onze verzoening met God is geworden. 27 Waardoor de roem wordt uitgesloten. 29 en dat niet alleen voor de Joden, maar ook voor de Grieken of heidenen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1918,6 +1922,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 De apostel gaat voort en bewijst dat de mens door het geloof gerechtvaardigd wordt, met het exempel van Abraham. 6 en met het exempel en getuigenis van David. 9 en verklaart uit de omstandigheid des tijds, op welke Abraham het teken der besnijdenis heeft ontvangen, dat niet alleen den Joden, maar ook den heidenen de gerechtigheid wordt toegerekend door het geloof. 13 Hij bewijst ook hetzelve uit den oorsprong en vastigheid der beloften aan Abraham gedaan, dat hij erfgenaam zou zijn der wereld. 17 Beschrijft daarna de kracht en eigenschappen van het geloof van Abraham. 22 en betuigt dat hem door dit geloof de gerechtigheid is toegerekend. 23 en dat dezelve ook naar zijn exempel dengenen zal toegerekend worden, die in God door Christus zullen geloven.",
             "verses": [
                 {
                     "verse": 1,
@@ -2405,6 +2410,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 Paulus leert vorders wat vruchten in ons voortkomen door de rechtvaardigmaking des geloofs, namelijk, vrede met God, lijdzaamheid, hoop, en verzekerdheid van Gods liefde. 5 Verklaart daarna de fundamenten van deze hoop en verzekerdheid, namelijk het getuigenis des Heiligen Geestes in onze harten, en de bedenking dat God Christus voor ons in den dood heeft overgegeven, toen wij nog vijanden waren. 9 Besluit daaruit dat wij dan ook verzekerd moeten zijn van onze volharding, en in God daarvan mogen roemen. 12 Maakt daarna ene tegenstelling tussen Adam en Christus: en verklaart dat gelijk door de overtreding van Adam de zonde en de dood over alle mensen is gekomen, alzo ook door Christus' gehoorzaamheid de rechtvaardigheid en het leven over velen zal komen. 20 Eindelijk verklaart hij waartoe de geving van de wet heeft gediend.",
             "verses": [
                 {
                     "verse": 1,
@@ -2921,6 +2927,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 Van hier voort leert de apostel, dat degenen die door het geloof in Christus zijn gerechtvaardigd, ook door de kracht van Christus' dood en opstanding worden vernieuwd en geheiligd, en bewijst hetzelve door de betekenis van onzen doop. 5 alsook uit onze vereniging met Christus, waardoor wij met hem der zonde gestorven, en tot een nieuw leven opgewekt zijn. 9 Betuigt vorder, dat gelijk Christus maar eens is gestorven, en voortaan altijd leeft in heerlijkheid, wij ook alzo, als wij geloven, der zonde sterven, om voortaan heiliglijk te mogen leven. 12 Trekt hieruit ene gemene vermaning, dat de zonde dan over ons niet moet heersen, maar wij over de zonde. 15 en verklaart dat de genade Gods, en de vrijheid daar wij in staan, ons ook daartoe moet bewegen. 21 Eindelijk versterkt hij deze zijne vermaning door de bedenking van de vrucht der zonde, welke is de dood: en van het einde der heiligmaking, hetwelk is het eeuwige leven, ons uit genade door Christus gegeven.",
             "verses": [
                 {
                     "verse": 1,
@@ -3469,6 +3476,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 De apostel in het voorgaande kapittel verklaard hebbende dat de zonde over degenen, die in Christus zijn, niet meer heerst, gelijk zij heerst over degenen die onder de wet zijn, bewijst nu hetzelve door het exempel van de vrijmaking ener vrouw van de heerschappij haars mans door den dood des mans. 4 En past dat op de wedergeborenen. 7 Leert voorts waartoe de wet dient: en bewijst dat de wet geen oorzaak is van de zonde in de onwedergeborenen, al heerst de zonde door de wet over hen. 14 Beschrijft daarna den strijd tussen vlees en geest, en wijst aan de macht die de overblijfselen des vleses nog hebben tegen den geest in de gelovigen. 24 Besluit deze verklaring met ene klacht, en met enen wens om van dezen strijd geheel verlost te zijn, en met ene dankzegging tot God over de verlossing alrede geschied.",
             "verses": [
                 {
                     "verse": 1,
@@ -4028,6 +4036,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 Uit hetgeen tot nog toe verklaard is trekt de apostel deze vertroosting, dat er geen verdoemenis meer is voor de gelovigen. 4 en vermaant hen met verscheidene beweegredenen, dat zij niet naar den vleze maar naar den Geest moeten wandelen. 17 Verklaart vorders dat het lot der gelovigen in dit leven is met Christus te lijden, maar sterkt hen daartegen met de grootte der heerlijkheid, die daarna zal volgen. 19 en stelt hun voor het exempel van het gehele schepsel, hetwelk daarnaar een natuurlijk verlangen heeft. 23 Vertroost hen vorder door de hoop die zij zelf daarvan hebben. 26 en door de hulp des Heiligen Geestes in het gebed. 28 mitsgaders door de verzekerdheid, die zij, niettegenstaande al het lijden, vasthouden van hunne verkiezing, roeping, rechtvaardigmaking en verheerlijking. 31 Besluit dezen troost met enen roem in Christus tegen al hetgeen hen zou kunnen beschuldigen of hinderen. 37 en verzekert hen dat zij door Christus in alles zullen overwinnen.",
             "verses": [
                 {
                     "verse": 1,
@@ -4911,6 +4920,7 @@
         },
         {
             "chapter": 9,
+            "summary": "De apostel betuigt zijne uitnemende droefheid over de hardnekkigheid der Joden tegen Christus, en zijne voorgaande leer. 4 en verhaalt de voordelen die hun God in het Oude Testament boven andere volken heeft gegeven. 6 Bewijst dat Gods beloften nochtans niet krachteloos zijn, overmits die niet den kinderen des vleses, maar den kinderen der belofte, dat is, den uitverkorenen eigenlijk gedaan zijn: en dat eerst met het exempel van Ismaël en Izak. 10 daarna met het exempel van Ezau en Jakob. 14 verklaart dat God in het verkiezen van den ene, en verwerpen van den andere, altijd rechtvaardig is, door het exempel van Mozes en Farao. 19 Beantwoordt enige tegenwerpingen des vleses, en toont dat God de macht heeft om alzo te doen, met de gelijkenis eens pottenbakkers. 24 Hij verklaart voort, dat deze uitverkorenen ook krachtelijk van God worden geroepen, zo uit de Joden, als voornamelijk uit de heidenen. 25 hetwelk hij bewijst met verscheidene getuigenissen der profeten. 30 Besluit eindelijk met een verklaring van de naaste oorzaak, waarom de heidenen de rechtvaardigheid door den Messias hebben verkregen, en het meerder deel der Joden daarvan zijn vervreemd.",
             "verses": [
                 {
                     "verse": 1,
@@ -5669,6 +5679,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 Na ene betuiging van zijne genegenheid tot de Joden, handelt de apostel breder van de naaste oorzaak hunner wederspannigheid tegen Christus. 5 Stelt daarna een onderscheid, zelfs met de woorden van Mozes, tussen de rechtvaardigheid der wet, daar de Joden zich aan hielden, en de rechtvaardigheid des geloofs, dat zij verwierpen, en beschrijft ze beide met hare eigenschappen. 12 Verklaart vorder dat God door de predikatie des Evangelies nu in de gehele wereld beide Joden en Grieken roept tot het geloof in Christus. 16 maar dat het meerder deel der Joden deze roeping ongehoorzaam waren, en dat de heidenen daarentegen dezelve gehoorzaamden. 19 hetwelk hij bewijst alzo door de profeten voorzegd te zijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -6145,6 +6156,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 De apostel gesproken hebbende van de verwerping der Joden, en van de beroeping der heidenen, leert vorder dat deze verwerping niet algemeen is over al de Joden, hetwelk hij bewijst met zijn eigen exempel. 2 alsook uit de onveranderlijkheid der verkiezing Gods: en met het exempel der tijden van Elias. 5 Doch dat degenen die uit hen behouden worden, niet uit hunne werken, maar uit genade behouden worden. 7 en dat de anderen door hunne hardnekkigheid verloren gaan. 8 hetwelk hij uit de Schriftuur bewijst. 11 Daarna vermaant hij de heidenen, dat zij zich niet moeten verheffen tegen de Joden, alzo hunne verwerping een occasie is geweest van der heidenen beroeping, door welke de Joden ook zullen opgewekt worden om naar hun exempel mede te geloven: dewijl zij tot het verbond behoren, 17 en de heidenen, eer zij beroepen werden, daarvan vreemd waren: maar uit enkele genade zijn beroepen. 19 derhalve dat de heidenen wel moeten toezien, dat zij ook om hunne ongehoorzaamheid niet verworpen worden. 25 Ten zelfden einde openbaart hij ene verborgenheid, dat na der heidenen bekering, de Joden ook zullen bekeerd worden. 26 hetwelk hij bevestigt uit de Schriftuur. 28 en omdat God hen om der vaderen wil nog liefheeft. 30 Zodat dezelfde God die den heidenen genade gedaan heeft, hetzelve ook aan de Joden zal willen doen. 33 Eindelijk besluit hij met ene verwondering over de grote wijsheid Gods in het besturen van der mensen zaligheid. 36 Welker begin, voortgang, en einde hem alleen toegeschreven wordt.",
             "verses": [
                 {
                     "verse": 1,
@@ -7276,6 +7288,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 De apostel dusverre in de voorgaande kapittelen verhandeld hebbende de voornaamste leerstukken der Christelijke religie, begint nu, volgens zijne gebruikelijke orde in meest al zijne brieven, het deel dezes briefs, hetwelk bestaat in vermaningen tot een godzalig Christenleven, waarvan de eerste is, dat wij onszelven Gode opofferen, en der wereld niet gelijk worden. 3 Daarna vermaant hij ernstelijk en in het bijzonder degenen die in de gemeente openbare diensten en bijzondere gaven hadden, dat zij zich op hunne diensten of gaven niet verhovaardigen, maar dezelve tot de meeste stichting der gemeente getrouwelijk bedienen en besteden. 6 zo de leraars des woords, 8 als de ouderlingen en diakenen. 9 Voegt daarbij verscheidene vermaningen tot allerlei Christelijke deugden, als oprechte broederlijke liefde, 11 vurigen ijver tot Gods eer, 12 lijdzaamheid, bidden, hoop, 13 mededeelzaamheid, 14 zachtmoedigheid, 15 medelijden, 16 eendrachtigheid, nederigheid, 17 verdraagzaamheid, 18 vreedzaamheid, 19 aflegging van wraakgierigheid, 20 liefde der vijanden, 21 en standvastigheid in het goede.",
             "verses": [
                 {
                     "verse": 1,
@@ -7947,6 +7960,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 De apostel vermaant vorders de gelovigen zich den overheden met schuldige gehoorzaamheid te onderwerpen, dewijl hunne beroeping van God is, en die zulks niet doen, daarmede zichzelven straffen over den hals halen, en hunne consciëntiën kwetsen. 6 En gebiedt volgens dien hun ook tol en schatting te betalen, en alle eerbieding te bewijzen. 8 Daarna vermaant hij hen tot oefening der broederlijke liefde, met een verhaal van de geboden der tweede tafel der wet. 11 Eindelijk vermaant hij hen, alzo de nacht der onwetendheid voorbij is, en het licht des Evangelies hun is verschenen, dat zij zich wachten van dronkenschap, hoererij, haat, twist, en diergelijke zonden, en naar de deugden daartegen strijdende trachten. 14 en tot dien einde den Heere Christus aantrekken, afleggende de verzorging des vleses tot lusten.",
             "verses": [
                 {
                     "verse": 1,
@@ -8486,6 +8500,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 De apostel leert nu vorders, hoe de gelovigen zich dragen moeten tegen de zwakken, die de leer van de vrijheid der Christenen, voornamelijk aangaande het onderscheid van spijs en dagen, nog niet wel verstonden, namelijk, dat zij de zwakken moeten aannemen, en met hen daarom niet twisten, en dat de zwakken de anderen niet moeten veroordelen. 5 Dat beide zwakken en sterken enerlei einde moeten voor hebben, om God daarmede te dienen. 7 alzo wij in leven en sterven altijd schuldig zijn zijne eer te vorderen. 9 gelijk ook Christus daarom gestorven en opgestaan is, opdat wij hem, als onzen Heere en Rechter, zouden rekenschap geven van al ons doen. 13 dat dan de sterken toezien dat zij genen aanstoot geven den zwakken. 14 Dat nu het onderscheid der spijzen en dagen wel ophoudt, maar dat deze vrijheid niet moet gebruikt worden tot droefheid en verzwakking van anderen, voor welke Christus ook gestorven is. 17 nademaal de Christelijke religie niet bestaat in eten of drinken. 19 Dat men in dezen altijd moet trachten naar vrede. 20 en liever niet eten of drinken hetgeen den zwakken zou ergeren. 22 en voorts in dezen aan beide zijden niet doen met een twijfelende consciëntie, alzo zulks zonde is.",
             "verses": [
                 {
                     "verse": 1,
@@ -9259,6 +9274,7 @@
         },
         {
             "chapter": 15,
+            "summary": "1 De apostel vermaant vorders de sterken dat zij zich voegen naar de zwakheid hunner broederen. 3 door het exempel van Christus, die niet heeft zichzelven gezocht, maar ons voordeel, hetwelk hij uit de Schriften des Ouden Testaments bevestigt, die ook tot onzen troost geschreven zijn. 5 en dat zij met eendrachtiger harten Gode en den Heere Christus dienen. 7 Verklaart breder het exempel van Christus, hoe hij gediend heeft, zo den Joden, 9 als ook den heidenen, hetwelk hij ook uit dezelfde Schriften bewijst. 13 daarbij voegende enen wens dat zij in alle Christelijke deugden en kennis mogen toenemen. 14 Daarna begint hij te besluiten dezen zendbrief, ontschuldigende zijne vrijheid in het schrijven. 17 en verhalende hoe krachtelijk God zijnen dienst gezegend heeft, en hoe getrouwelijk hij denzelven bediend heeft. 22 Belooft dat hij tot Rome, in het reizen naar Spanje, komen zal. 25 en geeft te kennen, dat hij eerst naar Jeruzalem moest reizen, om daar te brengen de aalmoezen der gemeenten van Macedonië en Achaje. 30 Verzoekt van hen dat zij voor hem en zijnen dienst willen bidden. 33 En wenst hun alles goeds van God.",
             "verses": [
                 {
                     "verse": 1,
@@ -10112,6 +10128,7 @@
         },
         {
             "chapter": 16,
+            "summary": "1 De apostel recommandeert Febe aan de gemeente van Rome. 3 en groet met namen enigen van de bijzonderste broeders en zusters in dezelfde gemeente, prijzende hunne godzaligheid. 17 Vermaant de Romeinen dat zij zich wachten voor de aanrichters van tweedracht en ergernissen, en dat zij wijs zijn in het goede. 20 Belovende dat God den satan onder hunne voeten zal vertreden. 21 Groet de gemeente vanwege enige broeders, die bij hem waren. 24 En eindelijk besluit hij dezen zendbrief met enen wens, en lofprijzing Gods over de overvloedige openbaring des Evangelies.",
             "verses": [
                 {
                     "verse": 1,

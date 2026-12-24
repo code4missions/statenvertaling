@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 35
     },
+    "intro": "De profeet Habakuk voorzegt, dat God besloten heeft de Joden, vanwege hunne lelijke en menigvuldige zonden, te laten vervallen in de handen der Chaldeeën, doch alzo, dat die ook zelf, vanwege hunne zonden en boosheden, van God zouden gestraft worden. De profeet voegt hierbij een zeer beweeglijk gebed, God den HEERE biddende, dat de ellende die den volke van Israël en Juda overkwam, mocht zijn ene vaderlijke kastijding, niet ene eindelijke uitroeiing, kap. 3. Wij kunnen niet zekerlijk weten wanneer dat Habakuk geleefd en geprofeteerd hebbe: verscheidene geleerden menen, dat hij geprofeteerd heeft ten tijde der nazaten van Josia, of ten tijde van Manasse, overmits de zonden die hij bestraft, zeer wel overeenkomen, met de zonden van Manasse en des volks in die tijden levende. Immers blijkt het, uit kap. 1 vers 6. dat hij geleefd en geprofeteerd heeft, eer Jeruzalem van Nebukadnezar is verheerd geworden: Uit dezen profeet worden enige spreuken in het Nieuwe Testament aangetogen, als Hand. 13:41. Rom. 1:17. en Gal. 3:11. als ook Hebr. 10:38.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Klacht des profeten over de grote boosheid en ongerechtigheid des Joodsen volks, vers 2. hij verkondigt dat vanwege zulke zonden, de Chaldeeën met grote macht en snelligheid over hen komen, en alles verstoren zouden, 5. hij bidt den HEERE, dat hij toch de vijanden, die zwaarlijker dan de Joden gezondigd hadden, hunnen moedwil niet late volbrengen, maar veel meer dezelve wille straffen, 12, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -465,6 +467,7 @@
         },
         {
             "chapter": 2,
+            "summary": "De profeet antwoord verwacht hebbende op zijn voorgaand gebed en klacht, vers 1. Belast hem de HEERE, dat hij de profetie van den ondergang der Chaldeeën, den Joodsen volke duidelijk zou voor ogen stellen, dat die zekerlijk zou vervuld worden, maar dat men zulks met geduld moest verwachten, 4. hetwelk in de naastvolgende verskens wijdlopiger verklaard wordt, 7, enz. vanwege hunne hovaardij, gierigheid, tirannie, gulzigheid, bloeddorstigheid, en afgoderij.",
             "verses": [
                 {
                     "verse": 1,
@@ -1095,6 +1098,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Habakuk bidt den HEERE, dat hij zijn volk wille bewaren in de Babylonische gevangenis, vers 1, enz. Tot sterking van zijn, en des volks geloof, verhaalt hij, hoe krachtelijk God zijn volk hebbe beschermd, als hij hetzelve uit Egypte door de woestijn geleid heeft, 3. Vorder verhaalt hij, hoezeer hij zich verschrikt hebbe, als hij verstaan heeft, dat Jeruzalem zou verwoest worden, 16. Doch hij troost zichzelven wederom door de overlegging der hulp Gods des Almachtigen.",
             "verses": [
                 {
                     "verse": 1,

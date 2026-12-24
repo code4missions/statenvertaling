@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 68
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 Ezra wordt van God gelast den volke hunne zonden voor te houden. 24 en hen te dreigen, dat God hen daarom zal verstoten en straffen. 35 en een ander volk in hunne plaats aannemen. 39 hetwelk de patriarchen en profeten tot leiders zal hebben.",
             "verses": [
                 {
                     "verse": 1,
@@ -213,6 +215,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 God klaagt over de ondankbaarheid zijns volks, en dreigt hen te straffen. 10 Laat hun door Ezra aanzeggen, alzo zij zijn verbond verwierpen, dat hij de heidenen in hunne plaats zal roepen, en dezelve overvloedelijk zegenen. 42 Ezra ziet den Zoon Gods, en degenen die van hem gekroond worden.",
             "verses": [
                 {
                     "verse": 1,
@@ -458,6 +461,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Ezra wordt zeer ontroerd over de ellende zijns volks. 13 en belijdt de zonden en ondankbaarheid deszelven. 28 Klaagt daarover dat de heidenen, die nog goddelozer waren als zij, over hen heersten.",
             "verses": [
                 {
                     "verse": 1,
@@ -643,6 +647,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 De engel Uriël wijst Ezra aan zijne onwetendheid in het beseffen van de oordelen Gods. 13 en raadt dat hij zich niet bemoeie met dingen die zijn begrip te boven gaan. 23 Evenwel stelt Ezra vele kwestiën voor, en ontvangt op dezelve ook antwoord.",
             "verses": [
                 {
                     "verse": 1,
@@ -908,6 +913,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 De tekenen van de laatste tijden. 23 Ezra vraagt waarom God maar een volk heeft uitverkoren, en waarom hij datzelve laat verdrukken? 30 En hem wordt geantwoord dat de oordelen Gods ondoorgrondelijk zijn. 46 en dat God niet alle dingen teffens doet.",
             "verses": [
                 {
                     "verse": 1,
@@ -1193,6 +1199,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 Het voornemen Gods is van eeuwigheid voor de schepping der wereld. 8 De toekomende wereld zal terstond op deze volgen. 13 Wat in het laatste geschieden zal. 20 het laatste oordeel, en de opstanding uit de doden. 31 Ezra wordt meerder kennis beloofd. 38 Hij verhaalt de werken der schepping. 56 en klaagt dat Gods volk, om welke de wereld gemaakt is, in de wereld verdrukt wordt.",
             "verses": [
                 {
                     "verse": 1,
@@ -1493,6 +1500,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 De weg is eng, dien men moet ingaan. 12 verklaart wanneer zij eng geworden is. 28 Christus moet geopenbaard worden en sterven. 32 De doden zullen opgewekt worden, en het oordeel zal gehouden worden. 46 Van Adam is de zonde en alle ellende voortgekomen. 53 Het paradijs is niet tevergeefs gemaakt. 62 God is barmhartig en weldadig.",
             "verses": [
                 {
                     "verse": 1,
@@ -1848,6 +1856,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 Velen zijn er geschapen, doch weinigen worden behouden. 6 Hij vraagt hoe het komt dat God zijn eigen werk verderft. 26 en bidt God, dat hij wil zien op het volk dat hem alleen dient. 52 God antwoordt, dat het paradijs niet voor allen, maar voor degenen bereid is, die hem recht dienen.",
             "verses": [
                 {
                     "verse": 1,
@@ -2168,6 +2177,7 @@
         },
         {
             "chapter": 9,
+            "summary": "1 Dat al wat in de wereld is begin en einde heeft. 7 Wie verdoemd en wie behouden zullen worden. 15 Dat het getal dergenen die verdoemd worden groter is als dergenen die behouden worden. 33 Hij beklaagt dat die vergaan die de wet Gods houden. 38 En ziet ene vrouw wenende in een open veld.",
             "verses": [
                 {
                     "verse": 1,
@@ -2408,6 +2418,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 Hij vertroost de vrouw in het veld, en beklaagt de ellendigheid Sions. 27 Zij verdwijnt, en ene stad verschijnt in hare plaats. 29 De engel vertroost hem, en verklaart hem het gezicht, dat hij in het veld gezien had.",
             "verses": [
                 {
                     "verse": 1,
@@ -2713,6 +2724,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 Hij ziet in den droom een arend uit de zee opvliegende. 37 En een leeuw uit den woude lopende, die den arend bestraft.",
             "verses": [
                 {
                     "verse": 1,
@@ -2948,6 +2960,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 De arend, dien hij zag, wordt vernield. 10 en dit gezicht wordt hem uitgelegd. 37 en hem wordt belast hetzelve te schrijven. 39 Hij vast om nog meer te zien. 46 en vertroost degenen die bedroefd waren om zijn afwezen.",
             "verses": [
                 {
                     "verse": 1,
@@ -3208,6 +3221,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 Hij ziet in den droom een mens komende uit de zee, dien velen bekrijgden, 10 doch hij doodde ze door den wind zijns monds. 25 uitlegging van dezen droom. 54 Hij wordt geprezen, en hem wordt beloofd dat hij nog meer zien zal.",
             "verses": [
                 {
                     "verse": 1,
@@ -3503,6 +3517,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 Daar komt ene stem uit het bos tot Ezra. 10 En verhaalt hem dat de wereld oud wordt. 15 En dat de laatste tijden erger zullen zijn als de eerste. 22 Hij verzoekt dat hij de wet, die verbrand was, weder zou mogen schrijven. 23 hetwelk van hem gedaan wordt in veertig dagen door vijf schrijvers, 37 nadat hij door zeker water te drinken met wijsheid vervuld was. 45 En hij wordt belast alles niet aan allen te openbaren, dat er geschreven was.",
             "verses": [
                 {
                     "verse": 1,
@@ -3743,6 +3758,7 @@
         },
         {
             "chapter": 15,
+            "summary": "1 Dat de profetie van Ezra waarachtig is. 5 En dat God wraak doen wil over de goddelozen. 12 voornamelijk over die van Egypte. 28 een gruwelijk gezicht van draken uit Arabië. 43 die van Babylon en Azië worden gedreigd.",
             "verses": [
                 {
                     "verse": 1,
@@ -4063,6 +4079,7 @@
         },
         {
             "chapter": 16,
+            "summary": "1 Ezra dreigt die van Babylon, Azië, Egypte, en Syrië zware plagen. 14 die niet zijn te ontkomen. 23 en ene ganse vernieling en verwoesting 41 en vermaant de vromen dat zij zich tot lijden bereiden. 51 en hunne zonden niet verbergen. 74 en vertroost hen dat zij verlost zullen worden.",
             "verses": [
                 {
                     "verse": 1,

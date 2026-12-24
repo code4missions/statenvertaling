@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 36
     },
+    "intro": "De profeet Zefanja, is een van de kleine profeten, die voor de Babylonische gevangenis geprofeteerd hebben: want de drie naastvolgende profeten hebben geleefd en geprofeteerd, zo ten tijde der verlossing des Joodsen volks uit de Babylonische gevangenis, als daarna. Zefanja heeft geleefd ten tijde des konings Josia, toen Jeremia begon te profeteren, en de profetes Hulda ook profeteerde. Zefanja voorzegt den inwoners van Jeruzalem, en de ganse stam van Juda, dat zij vanwege hunne afgoderij, en andere zonden, door de Chaldeeën zouden verstoord worden: Middelerwijl vermaant hij ze tot boete: en hij profeteert tegen enige uitlandse volkeren. Daarna keert hij wederom tot de zonden en hardnekkigheid der inwoners van Jeruzalem, mitsgaders de straffen die zij te verwachten hadden. Eindelijk vermaant hij de godzaligen tot patiëntie, en troost ze met Evangelische beloften van de verzameling en uitbreiding der kerk ten tijde des Messias, door de beroeping der heidenen, mitsgaders hoe God dezelve zou heiligen, zegenen, en heerlijk maken, en dat hij ter contrarie alle hare vijanden verdelgen zou.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "De HEERE voorzegt den ondergang van Jeruzalem, en de verwoesting des gansen stams Juda door de Babyloniërs, vanwege hunne afgoderij, en andere zonden, hen vermanende tot boete, alzo de wegvoering naar Babel voorhanden was.",
             "verses": [
                 {
                     "verse": 1,
@@ -471,6 +473,7 @@
         },
         {
             "chapter": 2,
+            "summary": "De profeet vermaant de Joden tot bekering, eer hen de straffen overvallen, inzonderheid de vromen, die nog in het land overig waren, vers 1, enz. Dreigementen over enige uitlandse heidense volkeren, 4, enz. daarentussen voorzegt hij de beroeping der heidenen tot de kennis Gods, en den waren godsdienst.",
             "verses": [
                 {
                     "verse": 1,
@@ -861,6 +864,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Klacht des profeten over de zonden van alle standen des Joodsen volks, bij name over hunne halsstarrigheid, vers 1, enz. hij dreigt ze met de straf Gods, 8. Daarna profeteert hij, hoe God de heidenen zou tot zijne kennis brengen, zijne kerk van hare zonden zou reinigen, haar beschermende, en hare vijanden verdelgende, maar haar verheerlijken, 9, enz.",
             "verses": [
                 {
                     "verse": 1,

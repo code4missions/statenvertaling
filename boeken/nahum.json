@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 34
     },
+    "intro": "Wanneer de profeet Nahum geleefd en geprofeteerd hebbe, wordt ons nergens in de H. Schrift te kennen gegeven: Doch het schijnt, naar sommiger gevoelen, dat hij ten tijde des konings Hizkia, en korts daarna, geprofeteerd hebbe, omtrent negentig jaren na Jona, door wiens predicatie de Ninevieten zich wel tot God bekeerd hebben, en heeft derhalve te dier tijd de HEERE zijne dreigingen over hen, teruggehouden: Maar toen zij zich wederom tot alle boosheid en goddeloosheid begeven hadden, vervolgende en verdrukkende Gods volk: Zo voorzegt hier de profeet der stad Ninevé, en tegelijk den koning van Assyrië (wiens hoofdstad Ninevé was) hunnen ondergang, en volgens dien, den Joden hunne verlossing uit de hand der Assyriërs, hen alzo troostende in hunne ellende, hetwelk des profeten naam zelf medebrengt, want Nahum betekent zoveel als, Vertrooster. Zijne woorden worden aangetogen in het Nieuwe Testament, Rom. 10:15.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Ene beschrijving van de natuur Gods, die tegen zijne, en zijns volks vijanden sterk en straf is, 2. maar goedertieren tegen de vromen, en die hem liefhebben, 7, enz. De profeet dreigt vorder den Ninevieten hunnen ondergang, 8. Hij troost de vrome Joden, hun voorzeggende, dat hun vijand, de koning van Assyrië, zou verslagen worden, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -458,6 +460,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Breder voorzegging van den ondergang der Ninevieten door de Babyloniërs, vanwege hunne tirannie tegen het volk Gods, en andere natiën.",
             "verses": [
                 {
                     "verse": 1,
@@ -841,6 +844,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Vordere profetie van den ondergang der stad Nineve, en der Assyriërs, naar het exempel der stad No, die ook is verdelgd geworden, om dergelijke zonden als Nineve begaan had, 8. De profeet voegt daarbij, dat hunne sterkten en grote macht, hun niet helpen zouden, 12.",
             "verses": [
                 {
                     "verse": 1,

@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 33
     },
+    "intro": "De profeet Micha, (of Micheas) heeft mede ten zelfden tijde, en in substantie al hetzelfde, somtijds ook met dezelfde woorden, geprofeteerd, als de profeet Jesaja, gelijk uit de eerste verzen van beider boeken, en den inhoud hunner profetieën is te zien. Want Micha eensdeels zeer heftiglijk bestraft, de grove en menigvuldige zonden van Juda en Israël, als te zien is in den inhoud der kapittelen, dreigende hun beiden Gods zware straffen, specialijk de verwoesting door de Assyriërs en Babyloniërs. Anderdeels troost hij de gelovigen met belofte van de verlossing uit de Babylonische gevangenis, doch principalijk met zeer klare en heerlijke profetieën van de geestelijke verlossing door hunnen Koning Christus, van wiens komst, geboorteplaats Bethlehem, overvloedige zegeningen en weldaden aan zijne kerk (die door de predicatie des Evangelies en krachtige werking des Heiligen Geestes, uit Joden en heidenen zou worden vergaderd) hij wijdlopig profeteert, verzekerende de gewisse behoudenis en eeuwige zaligheid der kerk, en aller harer vijanden eindelijk en eeuwig verderf.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Micha's vaderland, beroep, en tijd zijner profetering, vers 1. Publicatie van Gods aankomst, om zijn volk te oordelen vanwege hunne afgoderij, 2. profetie, en profetische afbeelding van de verwoesting en ellenden, die Israël en Juda in het gemeen, en verscheidene plaatsen in het bijzonder, zouden overkomen, en hen alreeds drukten, 6.",
             "verses": [
                 {
                     "verse": 1,
@@ -484,6 +486,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Wee, harde dienstbaarheid, en verdrijving uit Kanaän, over de moedwillige geweldenaars, rovers en straatschenders onder den volke, vers 1, 2, 3, 5, 8, 9, 10. Klaaglied over het vijandelijk uitdelen huns lands, 4. God scheldt heftiglijk de walging zijns volks van de bestraffing zijner profeten, en hunnen zotten lust tot de pluimstrijkende valse profeten, 6, 11. Profetie van de vergadering en herstelling der kerk door haren Koning Christus, 12, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -897,6 +900,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Gods oordeel over de regenten, vanwege hunne tirannie en schenderij, vers 1, enz. over de profeten, die het volk verleiden en vrede toezeggen, 5. van dewelke zich Micha afscheidt, profeterende met grote vrijmoedigheid Jeruzalems en des tempels toekomstige verwoesting, om de gemene boosheid en verdorvenheid des volks, der regenten, priesteren en profeten, 8.",
             "verses": [
                 {
                     "verse": 1,
@@ -1219,6 +1223,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Profetie van de toekomst, heerlijkheid, uitbreiding, vredigen en gezegenden staat van het Koninkrijk des Messias, onder de uitverkorene Joden en heidenen, vers 1, enz. Vertroosting der Joodse kerk tegen de aanstaande Babylonische gevangenis, door verzekering van de verlossing, en victorie over alle vijanden der kerk, vermits de tegenwoordigheid en kracht van haren Koning Christus, 9.",
             "verses": [
                 {
                     "verse": 1,
@@ -1587,6 +1592,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Profetie van de geboorte onzes Heilands Jezus Christus te Bethlehem, en de bekering der heidenen, vers 1. van zijn koninklijk weiden en regeren, en de macht en middelen zijner kerk tegen hare vijanden, 4. van den wonderbaarlijken wasdom, vreselijkheid, victorieusheid, verzekerdheid, en heiligheid der kerk, en Gods wraak over de ongehoorzamen, 7.",
             "verses": [
                 {
                     "verse": 1,
@@ -1910,6 +1916,7 @@
         },
         {
             "chapter": 6,
+            "summary": "Verkondiging van Gods twist met zijn volk, vanwege hunne ondankbaarheid tegen zijne gedurige weldadigheid, vers 1, enz. God verwerpt hunne offeranden, en toont wat zijn eis en hun plicht zij, 6. en dewijl het tegendeel onder hen bekend was, te weten, onrechtvaardigheid, geweld, leugen en bedrog, item, den afgodischen handel van Omri, en Achab, dreigt hij hun, de verwoesting, den honger, reddeloosheid, en het zwaard, 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -2346,6 +2353,7 @@
         },
         {
             "chapter": 7,
+            "summary": "Klacht der kerk over haar klein getal, en de algemene verdorvenheid van groten en kleinen, dies Gods straf voorhanden is, vers 1, enz. zij waarschuwt voor vertrouwen op mensen, en stelt haar vertrouwen op God, 5. zij triomfeert door geloof over hare vijandin, 8. God troost haar met zijn toekomstig genadewerk door den Messias haren Herder, hoewel Kanaän woest zal zijn, 11. waarop de kerk Christus met blijdschap aanspreekt, 14. God belooft haar wonderen, 15. zij profeteert van de beschaming der vijanden des Evangelies, 16. verwondert zich over Gods genade, en verwacht in geloof de komst van Christus, 18.",
             "verses": [
                 {
                     "verse": 1,

@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 79
     },
+    "intro": "1 Manasse, koning van Juda, om zijner zonden wil gevankelijk naar Babylon weggevoerd zijnde, erkent Gods grote macht, majesteit, barmhartigheid, en rechtvaardigheid. 9 Belijdt voor God zijne grote zonden. 10 Klaagt over zijne zware verdrukking. 11 En bidt den Heere om genade en vergeving zijner zonden. 14 met belofte van betering zijns levens.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": null,
             "verses": [
                 {
                     "verse": 1,

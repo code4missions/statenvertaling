@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 30
     },
+    "intro": "Amos, die een herder was van Thekoa, in den lande Juda, is van God beroepen tot het profetisch ambt, en specialijk gezonden tot de tien stammen, of het koninkrijk Israëls, alwaar hij onder den koning Jerobeam, den zoon van Joas, nevens den profeet Hosea, al hetzelve door Gods bevel geprofeteerd heeft. Nadat hij den omliggenden volkeren Gods oordelen, vanwege hunne vijandschap tegen Gods volk, had verkondigd, komt hij kap. 2 vers 4. tot Juda, en principalijk tot Israël, welken hij in al de volgende kapittelen profeteert Gods rechtvaardige straffen, en wel uitdrukkelijk, den gehelen ondergang huns rijks en staats, door vijands geweld, mitsgaders wegvoering uit hun land en verstrooiing onder de heidenen, vanwege de veelheid hunner gruwelijke zonden tegen de eerste en tweede tafel, en hunne hardnekkigheid tegen alle Goddelijke bestraffingen en vermaningen tot bekering, als in den inhoud der kapittelen is te zien: welke profetieën door verscheidene gezichten, en verklaring van Gods macht en majesteit bevestigd worden. Doch daarnevens belooft God een overblijfsel genadiglijk te behouden, en het Koninkrijk des Messias Jezus Christus op te richten, tot zaligheid aller uitverkorene Joden en heidenen van het 8 vers des 9 kapittels, tot aan het einde.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Afkomst, en tijd der profetering van Amos, vers 1. hij verkondigt Gods schrikkelijke oordelen, 2. over Syrië, 3. over de Filistijnen, 6. over Tyrus, 9. over Edom, 11. en over Ammon, 13. principalijk om de vervolging en verdrukking zijns volks.",
             "verses": [
                 {
                     "verse": 1,
@@ -341,6 +343,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Gods oordeel over Moab, vers 1, enz. over Juda, 4. en over Israël, wiens gruwelijke zonden particulierlijk vermeld worden, als, onderdrukking der vromen en armen in het gericht, 6, 7. verfoeilijke onkuisheid, 7. onbeschaamdheid in hunne schenderij en afgoderij, 8. ondankbaarheid tegen Gods weldadigheid van ouds af, 9. onheiligheid en trots, tegen Nazireeërs, en profeten, 12. dies hun God dreigt een hard en onvermijdelijk verderf, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -656,6 +659,7 @@
         },
         {
             "chapter": 3,
+            "summary": "God wil Israël straffen, om hunne ondankbaarheid, vers 1, enz. bewijst dat zijne dreigementen en straffen rechtvaardig zijn en zeker gaan, 3. verwijt van hunne onbeweeglijkheid tegen alle waarschuwingen, 6. God roept de heidenen tot getuigen tegen Israël, 9. zegt hun des vijands komst aan, 11. wiens geweld zeer weinigen met groot perikel zullen ontkomen, 12. voorzegt de uitroeiing hunner afgoderij, en pracht, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -920,6 +924,7 @@
         },
         {
             "chapter": 4,
+            "summary": "God zweert den groten te Samaria, en al het volk, dat hij ze gevankelijk zal laten wegvoeren, en verjagen, om hun geweld, zuiperij, afgoderij, en onbekeerlijkheid in vele toegezondene plagen, vers 1, enz. nodigt ze evenwel nog tot bekering, met voorstelling zijner majesteit en macht, 12.",
             "verses": [
                 {
                     "verse": 1,
@@ -1238,6 +1243,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Onder een klaaglied voorzegt God Israëls val, en vermindering hunner menigte, omdat zij vermaand zijnde, den machtigen en vreselijken God te zoeken, en afgoderij te verlaten, evenzeer in gruwelijk onrecht, geweld, en menigte van zonden voortgingen, hatende alle bestraffingen, zulks dat er op Gods oordeel niet zal zijn te zeggen, vers 1, enz. vermaant ze dan nog wederom tot bekering, 14. maar vermits hunne verstoktheid, voorzegt hij hun den schrikkelijken en onvermijdelijken dag zijner oordelen, daarmede zij nu hunnen spot dreven, 16. verfoeit den gansen huichelsen schijn hunner godsdienstigheid, dewijl zij onder deksel van dien niet dan afgoderij pleegden, gelijk hunne voorvaders, 21.",
             "verses": [
                 {
                     "verse": 1,
@@ -1794,6 +1800,7 @@
         },
         {
             "chapter": 6,
+            "summary": "Wee, en gevangenis, over de principaalsten van Sion en Samaria, vanwege hunne vleselijke zekerheid, goddeloze dartelheid, en overdaad, vers 1, enz. God zweert, dat hij de stad, met al wat er in is, aan den vijand zal overgeven, en wie overblijft, door zijne plagen doen verdwijnen, zonder groten of kleinen te verschonen, 7. om Israëls domme verkeerdheid, of hardnekkigheid, en dwazen hoogmoed, zal God enen verdrukkenden vijand over hen zenden, 12.",
             "verses": [
                 {
                     "verse": 1,
@@ -2203,6 +2210,7 @@
         },
         {
             "chapter": 7,
+            "summary": "Door drie gezichten, het eerste van sprinkhanen, vers 1, enz. het tweede, van een verterend vuur, 4. in welke beide straffen God des profeten voorbede aanneemt; en het derde, van een paslood of richtsnoer, 7. wordt afgebeeld, dat God, na lang geduld, Israël niet meer wil verschonen, en de nakomelingen des konings uitroeien, 8. De priester Amazia beklaagt Amos bij den koning van conspiratie en oproer, 10. gebiedt hem, dat hij zich van Beth-El zal wegpakken naar Juda, 12. maar Amos verdedigt zich met Gods beroep, en zegt Amazia en den zijnen Gods oordeel aan, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -2564,6 +2572,7 @@
         },
         {
             "chapter": 8,
+            "summary": "Door het gezicht van enen korf met zomervruchten wordt afgebeeld, dat Israëls einde was nakende, vers 1, enz. om de onderdrukking der armen, goddeloze gierigheid, bedrieglijken koophandel, schenderij, en afgodisch zweren, 4, enz. (item 14.) zweert God Israël de uiterste algemene ruïne en rouw, 7. met troosteloosheid, vermits gebrek van zijn woord, 11.",
             "verses": [
                 {
                     "verse": 1,
@@ -2883,6 +2892,7 @@
         },
         {
             "chapter": 9,
+            "summary": "Door een ander gezicht, en de verklaring van dien, mitsgaders van zijne macht en majesteit, verzekert God Israëls onvermijdelijke uitroeiing, en wegvoering, vers 1, enz. vanwege hunne afaardigheid, ondankbaarheid en zorgeloosheid, 7, 10. belooft nochtans een uitverkoren overblijfsel te behouden, 8, 9. en het Koninkrijk van Christus op te richten, tot verlossing, en ene eeuwige vaste gelukzaligheid aller uitverkorene Joden en heidenen, 11.",
             "verses": [
                 {
                     "verse": 1,

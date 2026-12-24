@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 14
     },
+    "intro": "Van de benamingen dezes boeks, en des voorgaanden, kan de lezer zien den inhoud gesteld over het eerste boek der Kronieken. In dit tweede wordt de historie van het volk Gods, en hunne koningen, alzo zij in het voorgaande boek gelaten was, vervolgd, tot op de Babylonische gevangenis. Hoewel nu hier ook gesproken wordt van de koningen Israëls, die in het bijzonder zo genaamd werden, nadat de tien stammen zich van den huize Davids afgezonderd hadden, nochtans is in dit boek de historie der koningen van Juda, van Ezra (zo men houdt) voornamelijk beschreven. Daartoe waren merkelijke redenen. Want benevens dat Juda de ware leer, en den zuiveren godsdienst nog enigszins behouden had, waarvan de tien stammen zo afgeweken waren, dat God dezelve eindelijk door Salmaneser den koning van Assyrië uit hunnen lande had gevankelijk laten wegvoeren zonder hoop van verlossing, en dat Juda dienvolgende dan eigenlijk Gods volk alleen was, wiens historie Ezra bijzonderlijk voor had; zo moest ook de Messias uit denzelven stam, ja uit het koninklijke geslacht Davids naar den vleze voortkomen. Om welke oorzaak de historie zijner koninklijke voorvaderen van den aanvang af, tot zijne toekomst toe, naarstelijk opgetekend moest zijn, opdat de beloften Gods waarachtig bevonden zouden worden. En nadien in het voorgaande boek de historie Davids beschreven is, zo wordt dit tweede nu aangevangen met het verhaal van de regering Salomo's, die in de plaats zijns vaders gekomen is. Hij wordt begaafd extraordinaarlijk met grote wijsheid, die hij van God begeerd had: waarbij gekomen is zowel rijkdom, die hij aangelegd heeft in de bouwing des tempels, en andere gestichten, als eer die hij ontvangen heeft van de omliggende volkeren. Maar om zijner zonden wil is zijn rijk verdeeld geworden, als zijn zoon Rehabeam in zijne plaats komen zou. Tien stammen zijn van Juda afgeweken, verkiezende Jerobeam tot hunnen koning. Van Rehabeam af zijn voorts in de successie van het koninkrijk Juda gevolgd in orde Abia, Asa, Josafat, Joram, Ahazia, Joas, Amazia, Uzzia, Jotham, Achaz, Hizkia, Manasse, Amon, Josia, Joahaz, Jojakim, Jojachin, Zedekia; van dewelke velen afgodendienaars geweest zijn, sommigen de ware religie, en den zuiveren godsdienst voorstaande, als Asa, Josafat, Joas, Amazia, Uzzia, Jotham, Hizkia, Josia; hoewel zij in den goeden ijver, en de oprechte godvruchtigheid malkander ongelijk waren. Ook hebben enigen zich, of afgekeerd van het goede, tot het kwade, als Joas, en Amazia, of bekeerd van het kwade, tot het goede, als Manasse. Ondertussen heeft de HEERE nooit opgehouden zowel de koningen, als de ganse gemeente tot bekering te roepen, gebruikende hiertoe den dienst der profeten, dewelke gedurende dezen tijd malkander in groten getale achtervolgd zijn van Elia en Elisa af, tot op Ezechiël, en Daniël. Maar dewijl zij van de meeste menigte niet gehoord, ja veracht, en bespot werden, zo heeft de HEERE dit koninkrijk van Juda eindelijk laten overheerd worden door Nebukadnezar, den koning van Babel, die de Joden in zijn land gevankelijk weggevoerd heeft: alwaar zij zeventig jaren gebleven zijn, totdat Cyrus, die de monarchie der Babyloniërs aan de Perzen gebracht heeft, hun de vrijheid heeft gegeven, om weder naar huis te keren, gelijk dit breder te zien is in de volgende boeken van Ezra, en Nehemia. Zo is nu naar sommiger rekening, in dit boek begrepen de historie van vierhonderd en vier en twintig jaren.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Salomo bevestigd zijnde in zijn rijk, offert te Gibeon, vers 1, enz. Keur hebbende van God, om wat van hem te begeren, bidt om wijsheid, 7. deze verkrijgt hij, met de belofte van rijkdom, en eer, 11. hij keert weder van Gibeon, 13. zijne macht, en grote middelen, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -288,6 +290,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Salomo verordent werklieden, om den tempel te bouwen, vers 1, enz. Hij verzoekt ook van Hiram den koning van Tyrus werklieden, en hout, 3. met belofte van denzelven spijs te verzorgen, 10. Huram is gewillig, en zendt een uitnemenden werkmeester, 11. Salomo telt, en verdeelt zijne werklieden, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -594,6 +597,7 @@
         },
         {
             "chapter": 3,
+            "summary": "De plaats, waar, en de tijd, wanneer de tempel gebouwd is, vers 1, enz. de maat, en sieraad daarvan, 3. de cherubim, 11. de voorhang, en de pilaren, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -874,6 +878,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Beschrijving van het koperen altaar tot het brandoffer, vers 1, enz. van de gegoten zee, 2. van de wasvaten, 6. van de kandelaars, 7. van de tafelen, 8. en de voorhoven, 9. met een verhaal aller stukken, die Hiram tot het gebruik des tempels gemaakt heeft, dewelke waren van koper, 11. of van goud, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -1151,6 +1156,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Salomo laat al het geheiligde zijns vaders, vers 1, enz. en de ark Gods met ander gereedschap in den tempel brengen, 2. Wat in de ark geweest zij, 10. God wordt van de Levieten lof, en prijs gezongen, 11. waarover de HEERE in ene wolk verschijnt, die het huis vervult, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -1360,6 +1366,7 @@
         },
         {
             "chapter": 6,
+            "summary": "Salomo ziende het teken der Goddelijke tegenwoordigheid in den tempel, looft, en dankt den HEERE, dat hij zijne belofte aan zijnen vader David gedaan, vervuld had, 4. doet een heerlijk gebed, in hetwelk hij toont het rechte gebruik des tempels, 12.",
             "verses": [
                 {
                     "verse": 1,
@@ -1928,6 +1935,7 @@
         },
         {
             "chapter": 7,
+            "summary": "Het vuur valt uit den hemel, verteert de offeranden, en de heerlijkheid des HEEREN vervult den tempel, vers 1, enz. beschrijving der ceremoniën daarmede Salomo den tempel inwijdde, 4. het feest der loofhutten wordt gehouden, 8. De HEERE verschijnt Salomo, 12. belooft hem zijne gunst, met conditie van gehoorzaamheid, 17. Anders dreigt hij zware straffen, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -2227,6 +2235,7 @@
         },
         {
             "chapter": 8,
+            "summary": "Salomo bouwt steden, en sterkten, vers 1, enz. maakt de heidenen, die nog in den lande overgebleven waren, dienstbaar, 7. De eerlijke ambten geeft hij alleen den Israëlieten, 9. Zijn wijf, de dochter Farao's, komt in hare woning, 11. zijne ordinaire, en gewoonlijke offeranden, 12. zijne zorg over den godsdienst, 14. zijne schipsvloot naar Ofir, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -2565,6 +2574,7 @@
         },
         {
             "chapter": 9,
+            "summary": "De koningin van Scheba bezoekt Salomo, om zijne wijsheid te horen, vers 1, enz. daarover zij zich zeer verwondert, 3. en vereert hem met geschenken, 9. krijgt ook geschenken van Salomo, en keert weder naar huis, 12. Salomo's goud, en inkomen, 13. Zijne rondassen, en schilden, 15. elpenbenen troon, 17. gouden vaten, 20. hoe hij vereerd wordt van de naburige koningen, 23. Zijne macht, en rijkdom, 25. zijne regering, en dood, 30.",
             "verses": [
                 {
                     "verse": 1,
@@ -2999,6 +3009,7 @@
         },
         {
             "chapter": 10,
+            "summary": "Rehabeam trekt naar Sichem, om van het volk, dat aldaar vergaderd was, koning gemaakt te worden, vers 1, enz. het volk begeert door Jerobeam verlichting van de zware lasten, 2. Rehabeam volgende den raad niet der ouden, maar der jonge heren, geeft den volke een hard antwoord, 6. Daarom vallen tien stammen van hem af, 16. en stenigen zijnen commissaris Hadoram, maar hij vlucht naar Jeruzalem, 18.",
             "verses": [
                 {
                     "verse": 1,
@@ -3247,6 +3258,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Rehabeam zoekt den Israëlieten den oorlog aan te doen, vers 1. maar het werd hem van God verboden door den profeet Semaja, 2. hij bouwt sterkten, dewelke hij voorziet van allerlei voorraad, 5. ontvangt, en herbergt de priesters, en Levieten, die Israël verlaten om de afgoderij Jerobeams, 13. neemt vele vrouwen, en bijwijven, bij dewelke hij vele kinderen krijgt, 18. die hij tot gouverneurs maakt zijner sterke steden, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -3617,6 +3629,7 @@
         },
         {
             "chapter": 12,
+            "summary": "Alzo Rehabeam de wet des HEEREN verlaat, wordt hij bekrijgd van Sisak den koning van Egypte, vers 1, enz. zich met zijne vorsten verootmoedigende, wordt behouden in zijn koninkrijk, 5. maar beroofd van de schatten des tempels, en zijns koninklijken huizes, 9. Hij laat koperen schilden maken, in de plaats van de gouden, die Sisak geroofd had, 10. Om wat oorzaak God Juda, en Jeruzalem nog enigszins verschoond heeft, 12. Rehabeams regering, en dood, 13. Abia zijn zoon werd koning, 16.",
             "verses": [
                 {
                     "verse": 1,
@@ -3923,6 +3936,7 @@
         },
         {
             "chapter": 13,
+            "summary": "Abia krijgt tegen Jerobeam den koning Israëls, vers 1, enz. verklaart de gerechtigheid zijner zaak, 4. betrouwende op God heeft overwinning, 13. De wijven, en kinderen van Abia, 21.",
             "verses": [
                 {
                     "verse": 1,
@@ -4309,6 +4323,7 @@
         },
         {
             "chapter": 14,
+            "summary": "Na den dood van Abia werd zijn zoon Asa koning, vers 1, enz. die roeit de afgoderij uit, en herstelt den zuiveren godsdienst, 2. Vrede hebbende, maakt hij zijne steden sterk, en voorziet zich van krijgsvolk, 6. In krijgsnood tegen Zerah den Moor roept hij tot God, en slaat een geweldig leger, met vele steden, 9.",
             "verses": [
                 {
                     "verse": 1,
@@ -4553,6 +4568,7 @@
         },
         {
             "chapter": 15,
+            "summary": "De profeet Azaria vermaant Asa, en het volk, voort te gaan in de begonnen reformatie van den godsdienst, vers 1, enz. welke vermaning zij gehoorzaam zijn, 8. en vernieuwen het verbond met den HEERE, 12. Asa zet Maächa zijne moeder af van haren staat, om harer afgoderij wil, 16. brengt de geheiligde dingen weder in den tempel, 18. het land heeft rust, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -4937,6 +4953,7 @@
         },
         {
             "chapter": 16,
+            "summary": "Asa verzoekt hulp aan den koning van Syrië tegen Baësa den koning Israëls, vers 1, enz. en krijgt ze, 4. daarover hij van den profeet Hanani bestraft wordt, 7. dien hij daarom in de gevangenis werpt, 10. zijnde krank geworden, steunt meer op de medicijnmeesters, dan op den HEERE, 12. sterft eindelijk, en wordt met grote kostelijkheid begraven, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -5199,6 +5216,7 @@
         },
         {
             "chapter": 17,
+            "summary": "Josafat komende in zijns vaders Asa plaats, sterkt zijn koninkrijk, vers 1, enz. en dewijl hij godvruchtig was, wordt van God gezegend, 3. roeit de afgoderij uit, 6. laat overal zijn volk uit het wetboek onderwijzen, 7. wordt gevreesd, en geëerd van de omliggende volkeren, 10. de namen zijner krijgsoversten, en het getal zijns krijgsvolks, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -5425,6 +5443,7 @@
         },
         {
             "chapter": 18,
+            "summary": "Josafat met Achab in zwagerschap verenigd zijnde, verwilligt met hem te krijgen tegen Ramoth in Gilead, vers 1, enz. maar verzoekt, dat het woord des HEEREN daarop gehoord zou worden, 4. De profeten Achabs raden daartoe, 5. Micha een profeet des HEEREN wordt daarover ook ontboden, 6. de profeten Achabs blijven bij hun gevoelen, 10. Micha daarentegen ontraadt dien krijg, 12. wordt daarom geslagen van Zedekia, 23. in de gevangenis geworpen van Achab, 25. Josafat wordt geholpen van God, 28. Achab geschoten, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -5853,6 +5872,7 @@
         },
         {
             "chapter": 19,
+            "summary": "Josafat wordt door den profeet Jehu berispt, vers 1, enz. Hij blijft te Jeruzalem, en stelt daarna overal in zijn land richteren, die hij vermaant tot trouwe bediening van hun ambt, 4. item in Jeruzalem kerkelijke, en burgerlijke richteren, 8.",
             "verses": [
                 {
                     "verse": 1,
@@ -6083,6 +6103,7 @@
         },
         {
             "chapter": 20,
+            "summary": "Josafat in krijgsnood roept een vasten uit, vers 1, enz. doet zelf een gebed tot God, 5. hij wordt getroost van den profeet Jahaziël, door toezegging van Gods hulp, 14. die hij mirakuleuslijk krijgt, 20. krijgt groten buit, en komt met dankzegging tot God, naar Jeruzalem, 25. zijne regering, 31. zijne schipsvloot gelukt kwalijk, 35.",
             "verses": [
                 {
                     "verse": 1,
@@ -6667,6 +6688,7 @@
         },
         {
             "chapter": 21,
+            "summary": "Josafat sterft, en zijn zoon Joram regeert, vers 1, enz. die zijne broeders vermoordt, 2. zijne goddeloze regering, 5. De Edomieten, en Libna vallen van hem af, 8. en achtervolgende een schrift van Elia, 12. wordt hij van de Filistijnen, en Arabieren gekweld, die zijn huis plunderen, zijne zonen, en wijven wegnemen, 16. Daartoe wordt hij met ene ongeneeslijke krankheid geplaagd, daarvan hij sterft, 18. en wordt begraven zonder gewoonlijke eer, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -7027,6 +7049,7 @@
         },
         {
             "chapter": 22,
+            "summary": "Ahazia wordt koning in zijns vaders plaats, vers 1, enz. volgt de zonden van het huis Achabs, 3. bezoekt Joram den koning Israëls, die krank was, 6. wordt uit deze occasie omgebracht van Jehu, 8. Athalia gedood hebbende al het koninklijke zaad van het huis Juda, uitgenomen Joas, dien zijne moei Josabath verstoken had, trekt zich het regiment aan, 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -7299,6 +7322,7 @@
         },
         {
             "chapter": 23,
+            "summary": "Joas zeven jaren oud zijnde, wordt door beschikking van Jojada, koning, vers 1, enz. Athalia gedood, 12. Het verbond tussen den HEERE, en den koning met zijn volk wordt vernieuwd, 16. de afgoderij geweerd, 17. de kerkelijke orde hersteld, 18. en de koning met vreugde in zijn huis gebracht, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -7667,6 +7691,7 @@
         },
         {
             "chapter": 24,
+            "summary": "Joas is vroom, zo lang als Jojada leeft, vers 1, enz. trouwt twee wijven, 3. doet den tempel repareren, 4. Jojada sterft, 15. wordt zeer heerlijk begraven, 16. Joas wordt een afgodendienaar, 17. doet Zacharia den zoon van Jojada, omdat hij de afgoderij bestrafte, doden, 20. hij werd van de Syriërs beroofd, en geslagen, 23. van zijne knechten vermoord, 25. Zijn zoon Amazia wordt koning, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -8204,6 +8229,7 @@
         },
         {
             "chapter": 25,
+            "summary": "Amazia regeert in het eerste wel, vers 1, enz. wreekt zijns vaders dood, 3. hij rust zich ten strijde tegen Edom, niet alleen met zijn eigen volk, maar ook met gehuurde Israëlieten, 5. deze gehuurden dankt hij af, door den raad eens profeten, 7. met de zijnen overwint hij de Edomieten, 11. lijdt schade van de afgedankte Israëlieten, 13. vervalt tot afgoderij, 14. beroept vermetelijk den koning Israëls tot den strijd, 17. wordt van hem geslagen, 22. verdreven, en vermoord van zijn eigen volk, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -8640,6 +8666,7 @@
         },
         {
             "chapter": 26,
+            "summary": "Uzzia komt in zijns vaders Amazia plaats, vers 1, enz. regeert wel in de dagen van Zacharia, 4. krijgt grote overwinningen over zijne vijanden, 6. Voorziet de stad Jeruzalem, en zijn huis, 9. sterkt zijn rijk met krijgsvolk, wapenen, en kunstige oorlogswerken, 11. hij vergrijpt zich mits te willen roken voor den HEERE, 16. waarover hij met melaatsheid gestraft wordt, 19. hij sterft, en zijn zoon Jotham regeert, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -9047,6 +9074,7 @@
         },
         {
             "chapter": 27,
+            "summary": "Jotham regeert wel, vers 1, enz. laat velerlei gebouwen maken, 3. hij maakt de Ammonieten zich cijnsbaar, 5. hij volhardt in het goede, 6. sterft, en zijn zoon Achaz werd koning, 9.",
             "verses": [
                 {
                     "verse": 1,
@@ -9186,6 +9214,7 @@
         },
         {
             "chapter": 28,
+            "summary": "Achaz is een gruwelijk afgodendienaar, vers 1, enz. hij werd geslagen van de Syriërs, en van de Israëlieten, 5. De Israëlieten voeren met zich vele Joden gevangen weg, 8. dewelke zij door den raad des profeten Odeds, weder in hunne landpale brengen, 9. Achaz verzoekt hulp aan den Assyriër, 16. wordt bestreden van de Edomieten, en Filistijnen, 17. niet geholpen van den koning van Assyrië, 20. gaat voort in zijne goddeloosheid, 22. hij sterft, en zijn zoon Hizkia regeert, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -9677,6 +9706,7 @@
         },
         {
             "chapter": 29,
+            "summary": "Hizkia een godvruchtig koning, begeeft zich om den godsdienst te herstellen, vers 1, enz. vergadert daartoe de priesters, en Levieten, 4. denwelken hij tot dezen einde ene treffelijke vermaning doet, 5. die ze nakomen, 12. hetwelk zij den koning te kennen geven, 18. dewelke, om God te danken, vele offeranden offert, met lofzangen, 20. De gemeente voegt hare offeranden daarbij, 31. om deze te offeren, worden de priesteren geholpen van de Levieten, die naarstiger waren geweest, om zich te heiligen, dan de priesteren, 34.",
             "verses": [
                 {
                     "verse": 1,
@@ -10268,6 +10298,7 @@
         },
         {
             "chapter": 30,
+            "summary": "Hizkia vermaant gans Israël, om naar Jeruzalem te komen, en het Pasen des HEEREN te houden, vers 1, enz. de vermaning wordt van velen bespot, van anderen aangenomen, die te Jeruzalem komen, 10. alwaar zij de afgoderij verstoren, 14. en houden het paasfeest, 15. Hizkia bidt God voor degenen, die zich tevoren naar behoren, niet gereinigd hadden, 17. het feest wordt verlengd, 23. De priesteren, en Levieten zegenen het volk, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -10753,6 +10784,7 @@
         },
         {
             "chapter": 31,
+            "summary": "Hizkia doet alle afgodische werken afbreken, vers 1, enz. stelt de priesteren, en Levieten in hun ambt, 2. ook orde tot de onderhouding derzelve, 4. laat kameren maken, om hun inkomen daarin te verzamelen, en uit de Levieten personen tot ontvangers, en tresoriers stellen, 11. Hizkia blijft godvruchtig, en gezegend, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -11158,6 +11190,7 @@
         },
         {
             "chapter": 32,
+            "summary": "Alzo Sanherib de koning van Assyrië in Juda valt, sterkt Hizkia de stad van Jeruzalem, vers 1, enz. troost, en vermaant het volk, 7. Sanherib trotst Hizkia, en lastert God, 9. Hizkia, en Jesaja de profeet roepen den HEERE aan, 20. De Assyriërs worden door een engel verslagen, 21. Hizkia wordt krank, 24. genezen zijnde vertoornt hij God, doch met volgend berouw, 25. hij blijft gezegend, 27. vergrijpt zich, handelende met de gezanten van Babel, 31. hij sterft, en zijn zoon Manasse werd koning, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -11769,6 +11802,7 @@
         },
         {
             "chapter": 33,
+            "summary": "Manasse is een gruwelijk afgodendienaar, vers 1, enz. daarom dreigt, en straft hem God, dat hij gevankelijk naar Babel weggevoerd werd, 10. Daar bekeert hij zich, dat hij weder in zijn rijk gesteld wordt, 12. wat hij daarna gedaan heeft, 14. hij sterft, 20. zijn zoon Amon is een goddeloos koning na hem, 21. wordt vermoord van zijne knechten, 24. Josia zijn zoon komt in zijne plaats, 25.",
             "verses": [
                 {
                     "verse": 1,
@@ -12182,6 +12216,7 @@
         },
         {
             "chapter": 34,
+            "summary": "Josia is godvruchtig, vers 1, enz. roeit alle afgoderij uit, 4. repareert den tempel, 8. De overpriester Hilkia vindt het wetboek in den tempel, 14. De koning laat daarover den HEERE door de profetes Hulda vragen, 20. die profeteert dat het koninkrijk Juda te onder gaan zou, 23. maar niet in het leven van Josia, 26. die daarover de gemeente doet verzamelen, en het wetboek lezen, vernieuwende het verbond met God, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -12783,6 +12818,7 @@
         },
         {
             "chapter": 35,
+            "summary": "Josia den godsdienst in orde stellende, houdt het paasfeest met grote solemniteit, vers 1, enz. neemt een onnodigen strijd aan tegen Farao Necho, 20. daarin hij dodelijk gewond wordt, en sterft, 23. hij wordt zeer beklaagd, 24. het besluit zijner historie, 26.",
             "verses": [
                 {
                     "verse": 1,
@@ -13261,6 +13297,7 @@
         },
         {
             "chapter": 36,
+            "summary": "Joahaz wordt koning in zijns vaders plaats, vers 1, 2. wordt afgezet door den koning van Egypte, en daarhenen weggevoerd, 3. die in zijne plaats stelt zijnen broeder Eljakim, en noemt hem Jojakim, 4. dezelve is goddeloos, en wordt van Nebukadnezar gevankelijk naar Babel gevoerd, 5. Zijn zoon Jojachin volgt hem in zijn rijk, goddeloosheid, en gevangenis, 9. Zedekia, die hem succedeert, is dezelve gelijk, 11. Om dezer, en des volks zonden wordt Jeruzalem van de Chaldeeën verstoord, en de Joden gevankelijk weggevoerd naar Babel, 14. alwaar ze blijven tot op de regering van Cyrus, die ze verlossing, en vrijheid geeft, 22.",
             "verses": [
                 {
                     "verse": 1,

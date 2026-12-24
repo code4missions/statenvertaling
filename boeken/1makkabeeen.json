@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 80
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 Na den dood van Alexander de Grote, is zijn rijk onder zijne oversten verdeeld. 9 die allen koninklijke hoeden opzetteden. 11 Uit welke gesproten is Antiochus Epifanes. 14 Die te Jeruzalem de heidense wetten invoert. 21 de stad en den tempel berooft, 25 en vele mensen vermoordt. 26 waarover grote rouw en vreze is in Israël. 35 Bouwt ene burcht te Jeruzalem. 44 Dwingt de Joden hunne wetten te verlaten, 46 hetwelk velen onder hen doen, en velen weigeren, die of ontvluchten, of gedood worden. 58 Bouwt enen gruwel der verwoesting op het altaar. 60 Verbrandt de boeken der wet. 64 en doodt allen die hunne kinderen lieten besnijden.",
             "verses": [
                 {
                     "verse": 1,
@@ -353,6 +355,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 De priester Mattathias, met zijne vijf zonen, beweent den staat der Joden. 14 en maakt groten rouw daarover. 19 Weigert den koning te gehoorzamen. 23 en doorsteekt, uit ijver, enen Jood, die te Modin den afgoden offerande deed: als ook den afgezondene des konings. 28 waarover hij met zijne zonen vliedt naar het gebergte, en vele Joden naar de woestijn. 31 die aldaar belegerd, en niet willende vechten op den sabbat, allen doodgeslagen worden. 41 Mattathias gesterkt zijnde met Asideën, en met de ontvluchten, stelt zich te weer, en verslaat velen van de vijanden der Joden, en verbreekt hunne altaren. 49 En als hij sterven zou, vermaant hij zijne zonen vromelijk te strijden voor de wet Gods. 66 en Judas Makkabeüs, een van zijne zonen, tot krijgsoverste gesteld hebbende, sterft.",
             "verses": [
                 {
                     "verse": 1,
@@ -708,6 +711,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 De dapperheid en beroemdheid van Judas Makkabeüs. 5 Hij vervolgt en verdelgt overal de vijanden der Joden. 10 en verslaat Apollonius, overste van Samaria. 13 als ook Seron, overste van Syrië. 27 Waarover Antiochus vergramd zijnde, een grote krijgsmacht vergadert, die hij onder den overste Lysias tegen hem zendt naar het land Juda. 42 Makkabeüs en zijne broeders bereiden zich tot wederstand met vasten en bidden. 55 Bestellen hun leger. 58 en Judas vermaant zijn volk tot dapperheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -1013,6 +1017,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 Judas slaat met weinig volk een groot leger der vijanden, hetwelk beleid werd van den overste Gorgias. 15 Vervolgt de vluchtende vijanden. 18 plundert hun leger, en steekt het in brand. 24 en zingt den HEERE enen lofzang. 26 Lysias vergadert tegen het volgende jaar een ander machtig leger. 29 Waartegen Judas zich stelt met tienduizend mannen. 30 en den HEERE aangeroepen hebbende, valt op hen aan, en slaat ze op de vlucht. 37 Judas trekt met zijn leger naar Jeruzalem. 41 Bestrijdt de burcht. 43 Reinigt den tempel. 45 Neemt weg het altaar, dat de heidenen ontheiligd hadden. 47 en bouwt een nieuw. 50 Herstelt den godsdienst. 54 en wijdt den tempel in. 59 Ordineert dat alle jaren een feest ter gedachtenis van deze inwijding gehouden zal worden. 60 Sterkt Sion met muren en krijgsvolk.",
             "verses": [
                 {
                     "verse": 1,
@@ -1323,6 +1328,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 De heidenen spannen te zamen om de Joden te verdelgen. 3 en worden van Judas geslagen. 9 De Israëlieten zenden aan Judas, om hen te helpen tegen de heidenen die in Gilead waren vergaderd. 17 Judas zendt hun zijnen broeder Simon te hulp. 21 die hen verslaat. 24 Judas trekt met zijnen broeder Jonathan over de Jordaan, en verstaande van de Nabatheën, dat al de steden van Gileaditis ingenomen waren, keert weder, en neemt Bosorra in. 34 slaande Timotheüs, die de sterkte meende in te nemen. 37 Timotheüs een ander leger vergaderd hebbende, wordt nog eens van Judas geslagen, die de stad Karnaïm inneemt, 46 Judas neemt Efron stormenderhand in. 53 en komt in het land Juda. 56 Jozef en Azaria willende eer behalen, worden van Gorgias geslagen voor Jamnia. 67 gelijk ook enige priesters. 68 Judas keert weder van Azotus in het land Juda.",
             "verses": [
                 {
                     "verse": 1,
@@ -1668,6 +1674,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 Antiochus poogt de rijke stad en tempel van Elymaïs te plunderen. 4 hetwelk hem mislukt. 5 en verstaan hebbende dat zijn leger in het land Juda was geslagen, wordt ziek van droefenis. 10 Bekent met leedwezen het kwaad dat hij te Jeruzalem gedaan had, 16 en sterft. 17 Antiochus Eupator, zijn zoon, wordt in zijne plaats gesteld. 18 Judas belegert de burcht te Jeruzalem. 22 De belegerden zenden om hulp aan den koning. 28 die met een sterk leger komt voor Bethsura. 32 Judas trekt hem tegen. 34 De vijanden bereiden de olifanten ten strijde. 43 Eleazar Avaran steekt van onder een van de voornaamste olifanten, die op hem valt en hem doodt. 50 De koning neemt Bethsura in. 51 belegert het heiligdom. 55 en Lysias verstaande dat Filippus, de opvoeder des konings, het rijk wilde aan zich nemen, 58 maakt vrede met de Joden, dien de koning niet houdt. 63 en vertrekt naar Antiochië.",
             "verses": [
                 {
                     "verse": 1,
@@ -1988,6 +1995,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 Demetrius de zoon van Seleucus wordt koning van Syrië, en laat Antiochus en Lysias doden. 5 Alcimus om hogepriester te worden, beschuldigt bij hem Judas en zijne broeders. 8 Tegen dewelke de koning Bacchides zendt met een sterk leger, en maakt Alcimus tot hogepriester. 13 De Assideën maken vrede met hen, en worden tegen alle toezegging te zamen vermoord. 19 Bacchides trekt naar den koning. 21 Alcimus strijdt om het hogepriesterschap, en niet kunnende bestaan, trekt ook naar den koning, 26 die Nicanor zendt naar Jeruzalem, 29 welke Judas zoekt te bedriegen. 31 en dreigt den tempel te verbranden zo men hem Judas niet overlevert. 37 De priesters roepen tot den HEERE. 40 Judas slaat Nicanor en zijn ganse leger. 48 en wordt geordonneerd dat deze dag der victorie alle jaren zou gevierd worden.",
             "verses": [
                 {
                     "verse": 1,
@@ -2243,6 +2251,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 Judas van de macht en goede regering der Romeinen onderricht zijnde, 17 zendt Eupolemus en Jason om met hen een verbond te maken. 21 Die van den raad wel ontvangen worden. 23 De artikelen van het verbond. 31 En het schrijven der Romeinen aan Demetrius.",
             "verses": [
                 {
                     "verse": 1,
@@ -2408,6 +2417,7 @@
         },
         {
             "chapter": 9,
+            "summary": "1 Demetrius zendt Bacchides en Alcimus met nieuwe macht naar Judea. 5 Waartegen Judas zich stelt met drieduizend mannen, die meest allen weglopen. 8 De overgeblevenen raden Judas te vluchten. 10 Hetwelk hij weigert te doen. 13 en strijdt tegen de vijanden van 's morgens vroeg tot den avond. 18 en Judas wordt verslagen. 20 waarover de Joden groten rouw maken. 30 Jonathan zijn broeder wordt in zijn plaats gesteld. 35 Die zich wreekt over de kinderen Ambri, die zijnen broeder Johannes gevangen en gedood hadden. 43 Bacchides zoekt Jonathan te slaan, maar wordt van hem gedrongen achterwaarts te wijken. 50 Jonathan sterkt vele steden in Judea. 55 Alcimus wordt beroerd en sterft. 57 Bacchides trekt naar den koning. 58 Enige wetverbrekers halen hem wederom. 64 Hij belegert Bethbasi, en wordt van Simon geslagen. 70 en maakt vrede met Jonathan.",
             "verses": [
                 {
                     "verse": 1,
@@ -2778,6 +2788,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 Alexander de zoon van Antiochus Epifanes, neemt Ptolomaïs in. 2 Demetrius trekt tegen hem met grote macht. 3 en zoekt Jonathan aan zijn zijde te krijgen. 15 hetwelk ook doet Alexander. 17 Schrijft tot dien einde brieven aan Jonathan hem belovende het hogepriesterdom, hetwelk Jonathan aanneemt. 22 Demetrius daartegen schrijft aan de Joden, om hen aan zijn zijde te behouden, dezelve veel vrijheden en gaven belovende. 47 Doch de Joden vinden goed te houden met Alexander. 49 Deze twee koningen leveren malkander slag, in welken Demetrius blijft. 51 Alexander verzoekt ten huwelijk de dochter van Ptolomeüs koning van Egypte. 56 die hem gegeven wordt. 58 De bruiloft wordt gehouden te Ptolomaïs. 59 op welke ook Jonathan genood en heerlijk ontvangen wordt. 67 Onderdes zendt Demetrius, de zoon des verslagenen, een grote krijgsmacht onder zijnen overste Apollonius, die Jonathan uitdaagt. 75 welke Joppe inneemt, en Apollonius slaat bij Azotus, hetwelk Jonathan inneemt en verbrandt met den tempel van Dagon. 88 waarover Jonathan van Alexander zeer vereerd wordt.",
             "verses": [
                 {
                     "verse": 1,
@@ -3228,6 +3239,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 Ptolomeüs koning van Egypte komt met grote krijgsmacht in Syrië, onder het deksel van zijn zwager bij te staan, en neemt de zeesteden in. 9 Spant aan met Demetrius tegen zijn zwager, welken hij zijn dochter ontneemt, en geeft ze aan Demetrius. 13 Zet op de kroon van Azië. 15 Slaat Alexander, die naar Arabië vlucht, en Zabdiël slaat hem het hoofd af. 18 Ptolomeüs sterft kort daarna, en Demetrius wordt koning in zijn plaats. 20 Jonathan belegert de burcht. 24 Trekt naar den koning met geschenken, die hem verhoogt, en in het hogepriesterdom bevestigt. 30 De brief van Demetrius aan Jonathan en de Joden. 37 Demetrius dankt af het vreemde krijgsvolk, dat daarom op hem te onvreden is. 38 Een Tryfon brengt te voorschijn Antiochus den zoon van Alexander, om in zijns vaders plaats te regeren. 41 Demetrius zoekt hulp aan Jonathan, die hem drieduizend Joden zendt. 44 Die van Antiochië rebelleren tegen Demetrius, die op het hof vlucht, en de Joden verlossen hem, doodslaande honderdduizend mannen. 52 Demetrius is ondankbaar tegen de Joden. 53 Tryfon maakt den jongen Antiochus koning, en krijgt Jonathan aan zijn zijde. 59 die Askelon en Gaza inneemt. 64 gelijk ook zijn broeder Simon, Bethsura. 67 Jonathans volk wordt op de vlucht gedreven, doch weder bijeengebracht, slaat hunne vijanden.",
             "verses": [
                 {
                     "verse": 1,
@@ -3598,6 +3610,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 Jonathan vernieuwt het verbond met de Romeinen en Spartiaten. 5 Zijn brief aan de Spartiaten. 19 en derzelver brief eertijds aan den hogepriester Onias geschreven. 24 De krijgsmacht van Demetrius menende Jonathan te overvallen, vlucht uit vreze, 30 en wordt van Jonathan vervolgd. 33 Simon neemt Joppe in. 35 Jonathan bouwt sterkten in Judea, en sterkt Jeruzalem. 39 Tryfon willende zichzelven koning van Azië maken, vreest Jonathan. 43 en lokt hem met bedrog binnen Ptolomaïs. 48 alwaar hij hem besluit. 49 zendt zijn krijgsvolk naar Galilea, om Jonathans volk te slaan, maar richt niet uit.",
             "verses": [
                 {
                     "verse": 1,
@@ -3873,6 +3886,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 Simon komt in de plaats van zijn broeder Jonathan. 10 Sterkt de stad Jeruzalem, en neemt Joppe in. 12 Tryfon komt met een grote krijgsmacht in Judea. 15 Eist duizend talenten om Jonathan los te laten, en de twee zonen van Jonathan tot gijzelaars. 17 Die hem Simon zendt. 23 Evenwel doodt Tryfon Jonathan. 25 wiens beenderen Simon heerlijk begraaft te Modin. 31 Tryfon doodt den jongen koning Antiochus, en maakt zichzelven koning van Azië. 33 Simon bouwt de sterkten in Judea op, en zendt aan den koning Demetrius. 36 die aan hem schrijft, en den Joden vele vrijheden belooft. 43 Simon neemt de stad Gaza in, en reinigt ze van alle afgoderij. 49 en die van de burcht geven zich aan hem over. 53 alwaar hij gaat wonen. 54 en hij stelt zijnen zoon Johannes tot een veldoverste.",
             "verses": [
                 {
                     "verse": 1,
@@ -4148,6 +4162,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 De koning Demetrius trekkende tegen Tryfon, wordt gevangen van den koning van Medië. 4 Grote rust in Judea onder de regering van Simon. 10 Die alles wel voorziet. 16 De Romeinen en Spartiaten vernieuwen het verbond met de Joden. 20 De brieven der Spartiaten aan Simon. 24 Numenius wordt naar Rome gezonden met geschenken. 26 Een gedachtenis van al de weldaden van Simon en zijner broederen aan de Joden bewezen, wordt opgericht op den berg Sion, in koperen platen, en in de schatkist bewaard.",
             "verses": [
                 {
                     "verse": 1,
@@ -4398,6 +4413,7 @@
         },
         {
             "chapter": 15,
+            "summary": "1 Antiochus de zoon van Demetrius schrijft aan Simon enen vriendelijken brief. 5 Waarin hij den Joden bevestigt al de vrijheden hun van de voorgaande koningen toegestaan, en belooft daarbij nog andere meer. 10 Trekt tegen Tryfon, die voor hem vlucht, en in de stad Dora belegerd wordt. 16 De Romeinen schrijven aan verscheidene koningen en landen voor de Joden, dat niemand hen zou beschadigen, als zijnde hunne bondgenoten. 26 Simon zendt volk en geld aan Antiochus, hetwelk hij niet wil ontvangen. 28 maar zendt Athenobius aan Simon, om Joppe en Gadara weder te eisen, of vijfhonderd talenten daarvoor. 33 hetwelk Simon weigert. 36 waarover de koning vergramd zijnde, Cendebeüs met krijgsvolk zendt naar Judea, om de Joden te beoorlogen.",
             "verses": [
                 {
                     "verse": 1,
@@ -4608,6 +4624,7 @@
         },
         {
             "chapter": 16,
+            "summary": "1 Simon zendt zijne twee oudste zonen Judas en Johannes tegen Cendebeüs. 5 die hem in het vlakke veld aantastende in de vlucht slaan. 9 Judas wordt gekwetst, en Johannes vervolgt de vijanden. 11 Ptolomeüs, overste van Jericho, de schoonzoon van Simon, noodt zijn schoonvader te gast op het kasteel Dok, 17 en vermoordt hem met twee van zijne zonen. 18 en schrijft aan den koning om hulp. 19 Zendt naar Gazara om ook Johannes om te brengen: desgelijks om Jeruzalem in te nemen. 21 Johannes gewaarschuwd zijnde, doodt degenen die gezonden waren om hem te doden. 23 en wordt hogepriester in zijns vaders plaats.",
             "verses": [
                 {
                     "verse": 1,

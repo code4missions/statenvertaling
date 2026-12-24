@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 73
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 Baruch schrijft een boek in Babylonië. 3 en leest het voor den koning Jechonia, en voor het volk. 5 welk hetzelve horende weent, en vast. 6 De Joden zenden geld naar Jeruzalem, 10 om te offeren. 11 Vermanen hen te bidden voor Nebukadnezar. 14 en dit boek te lezen, 15 en hunne zonden te belijden.",
             "verses": [
                 {
                     "verse": 1,
@@ -123,6 +125,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 De Joden in Babylonië belijden dat zij om hunner zonden wil weggevoerd zijn. 11 en bidden om genade. 31 steunende op de beloften Gods, en op zijn verbond met de voorvaderen opgericht.",
             "verses": [
                 {
                     "verse": 1,
@@ -303,6 +306,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 Vervolg van het gebed, en van de belijdenis der Joden, begrepen in het boek bij Baruch geschreven, en naar Jeruzalem gezonden. 14 Dat de wijsheid niet is te vinden bij de heidenen. 24 maar dat ze God geopenbaard heeft aan de Israëlieten.",
             "verses": [
                 {
                     "verse": 1,
@@ -493,6 +497,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 Dat deze wijsheid begrepen is in het boek der geboden Gods. 2 Tot welker kennis en onderhouding de Israëlieten worden vermaand. 7 En wordt aangewezen dat zij bij gebrek van dien van God gestraft worden. 21 Doch worden getroost, zo zij zich bekeren en God aanroepen, dat zij van hunne vijanden zullen verlost worden. 31 En dat dezelve zullen gestraft worden.",
             "verses": [
                 {
                     "verse": 1,
@@ -683,6 +688,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 Vervolg van de vertroosting, met een vermaning om zich te verheugen over hunne aanstaande verlossing. 6 die God met heerlijkheid zal teweegbrengen.",
             "verses": [
                 {
                     "verse": 1,
@@ -733,6 +739,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 Dat de Israëlieten naar Babylon gevankelijk zijn weggevoerd om hunner zonden wil. 2 Doch dat zij daarna wederom zullen verlost worden. 3 De afgodendienst der Babyloniërs, en de nietigheid hunner afgoden wordt in het brede beschreven. 63 en de Israëlieten vermaand hen voor geen goden te houden, noch te dienen.",
             "verses": [
                 {
                     "verse": 1,

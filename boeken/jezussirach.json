@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 72
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 De wijsheid is uit God. 10 De vruchten der vreze Gods. 13 De wijsheid, en de vreze Gods zijn altijd te zamen. 21 zij bedwingen den toorn des mans. 25 De wijsheid is godsdienstig. 28 en is een vijand van alle geveinsdheid en opgeblazenheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -173,6 +175,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 Vermaant de kinderen Gods tot geduldigheid. 6 Desgelijks tot geloof, en hoop op zijne barmhartigheid. 14 Spreekt het wee over den slappen, en onverduldigen. 18 en vermaant de godvrezenden tot onderhouding van zijne geboden.",
             "verses": [
                 {
                     "verse": 1,
@@ -293,6 +296,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 Vermaant de kinderen hunne vaders, en moeders te eren. 13 ook zelfs in hunnen ouderdom als hun het verstand begeeft. 19 Vermaant tot zachtmoedigheid, en nederigheid. 22 Item tot matigheid in het onderzoeken en onderwinden van zware zaken. 31 en eindelijk tot goeddadigheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -458,6 +462,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 Gaat voort in de vermaningen tot goeddadigheid. 12 Verhaalt de vruchten der wijsheid, voor degenen die standvastig zijn, en hoe zij dezelve beproeft. 24 Meldt van tweeërlei beschaamdheid, waarvan de ene geprezen, doch de andere bestraft wordt. 33 Vermaant tot kloekmoedigheid in het voorstaan der waarheid. 35 En vermaant den huisvader tot goedertierenheid tegen zijne huisgenoten.",
             "verses": [
                 {
                     "verse": 1,
@@ -643,6 +648,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 Waarschuwt tegen het vertrouwen op den rijkdom. 4 En tegen de zorgeloosheid in het zondigen op Gods barmhartigheid. 11 En vermaant tot oprechtigheid, en tot voorzichtigheid in het gebruik zijner tong.",
             "verses": [
                 {
                     "verse": 1,
@@ -738,6 +744,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 Vermaant weder tot oprechtigheid, en tot een matig gevoelen van zichzelven. 5 De vrucht der welsprekendheid. 7 waaraan een recht vriend, en een geveinsd vriend kan bekend worden. 18 Hoe de wijsheid moet gezocht worden, en wat vruchten zij voortbrengt. 33 En hoe zij kan verkregen worden.",
             "verses": [
                 {
                     "verse": 1,
@@ -928,6 +935,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 Vermaningen tegen ongerechtigheid. 4 tegen eergierigheid. 7 eigendunkenheid. 10 onbarmhartigheid. 12 leugen. 14 veel geklap. 15 en tegen verachting van den landbouw. 17 vermaningen tot nederigheid. 18 Tot onderhouding van oude vriendschap. 19 Van ene goede huisvrouw. 20 Van een trouw dienstknecht. 22 Tot opzicht over zijn vee. 23 Over zijne kinderen. 27 Tot ering van vader en moeder. 29 Van God en zijne priesters. 34 Tot hulp van armen, treurigen, en kranken. 38 en tot gedachtenis van zijn uiterste.",
             "verses": [
                 {
                     "verse": 1,
@@ -1123,6 +1131,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 Waarschuwingen van niet te strijden tegen een machtige. 4 En die niet veel geklaps heeft. 6 Van niet te verachten iemand die aflaat van zonden, of een oude. 8 Van niet te verblijden over den dood zijns vijands. 9 Of te verwerpen de woorden eens wijzen. 13 Noch iemand te verwekken tot toorn. 15 Zich te wachten voor lenen, borg blijven, en te richten. 18 Verhaalt het gezelschap daar men zich moet van onthouden.",
             "verses": [
                 {
                     "verse": 1,
@@ -1238,6 +1247,7 @@
         },
         {
             "chapter": 9,
+            "summary": "1 Hoe een man zich moet dragen tegen zijn wijf, 3 en vlieden alle aanleiding tot hoererij. 12 Dat men oude vrienden zal zoeken te behouden, 14 en den zondaar zijne eer niet benijden. 15 doch geen gemeenschap hebben aan zijn doen. 19 Wat voor gezelschap en raad men moet zoeken.",
             "verses": [
                 {
                     "verse": 1,
@@ -1353,6 +1363,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 De eigenschap van een goed rechter en koning. 7 De vrucht van hovaardigheid, ongerechtigheid en gierigheid. 22 De lof van de ware vreze Gods. 29 Alsook van naarstigheid, zachtmoedigheid en wetenschap.",
             "verses": [
                 {
                     "verse": 1,
@@ -1528,6 +1539,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 De wijsheid verheft de nederigen, meer dan schoonheid, en heerlijke klederen. 7 Wanneer men berispen, antwoorden, of twisten mag. 11 Voorspoed en tegenspoed komt van den Heere, 15 gelijk ook wijsheid en wetenschap. 17 Onderscheid van ongestadigen en rechten rijkdom, 27 hetwelk zich inzonderheid openbaart aan het einde des levens. 30 Wien men in zijn huis moet ontvangen, of niet ontvangen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1708,6 +1720,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 Tegen wien men moet weldadig zijn. 7 Waaraan vrienden en vijanden gekend worden. 9 Dat men geen vijanden mag betrouwen. 13 En zichzelven moet wachten van het gezelschap der onvromen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1803,6 +1816,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 Waarschuwingen tegen verscheiden gezelschap, dat men moet vlieden. 17 Vermaningen tot de liefde Gods, en dergenen die God vrezen. 21 de arme wordt van den rijke verdrukt. 24 de rijke wordt geacht, doch de arme veracht. 30 Het aangezicht volgt de gestaltenis des harten.",
             "verses": [
                 {
                     "verse": 1,
@@ -1963,6 +1977,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 Prijs des mensen die oprecht is van harte, en op God hoopt. 3 Misprijzing eens mensen die gierig is, en afgunstig ook over zichzelven. 11 Vermaningen tot goeddadigheid terwijl men leeft. 21 en tot betrachting van wijsheid, eerlijkheid, en heiligheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -2098,6 +2113,7 @@
         },
         {
             "chapter": 15,
+            "summary": "1 De treffelijke vruchten der wijsheid in degenen die ze naspeuren. 13 God is geen oorzaak der zonde, maar de mens zelf, door zijnen kwaden wil. 16 En God is een wreker en straffer derzelve.",
             "verses": [
                 {
                     "verse": 1,
@@ -2203,6 +2219,7 @@
         },
         {
             "chapter": 16,
+            "summary": "1 Dat men niet om vele, maar om vrome kinderen moet wensen. 7 Hij bewijst met verscheiden exempelen, dat God de ongehoorzamen straft. 15 en dat alle dingen voor hem openbaar zijn, gemerkt alles van hem hangt, en door hem bestaat.",
             "verses": [
                 {
                     "verse": 1,
@@ -2358,6 +2375,7 @@
         },
         {
             "chapter": 17,
+            "summary": "1 Hoe God den mens heeft geschapen, en veel waardigheden boven andere schepselen gegeven, 14 In de verdeling der volken heeft hij elk volk zijnen overste gegeven, maar Israël voor zichzelven behouden. 16 Waarom hij ook bijzonderlijk op hen let, om hunne zonden te straffen, en hunne bekering aan te nemen. 19 Vermaant hen derhalve om wederom tot God te keren.",
             "verses": [
                 {
                     "verse": 1,
@@ -2503,6 +2521,7 @@
         },
         {
             "chapter": 18,
+            "summary": "1 Onderwijzing aangaande de macht en barmhartigheid Gods. 7 De broosheid des mensen. 15 Zachtmoedigheid en vriendelijkheid. 19 Heiligheid met voorzichtigheid. 30 Matigheid en nuchterheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -2673,6 +2692,7 @@
         },
         {
             "chapter": 19,
+            "summary": "1 Waarschuwingen tegen dronkenschap en hoererij. 6 Tegen klappernij. 13 Hoe men zijnen naaste moet vermanen. 18 Lof der vreze Gods. 19 en van een voorzichtig, en rechtvaardig oordeel. 23 Waaraan men een dubbel mens kan kennen.",
             "verses": [
                 {
                     "verse": 1,
@@ -2823,6 +2843,7 @@
         },
         {
             "chapter": 20,
+            "summary": "1 Wanneer men spreken en zwijgen moet. 8 Van het geven der geschenken. 19 Van de aangenaamheid of onaangenaamheid der redenen. 25 Van leugentaal. 30 Van het gebruiken der wijsheid op zijnen tijd.",
             "verses": [
                 {
                     "verse": 1,
@@ -2983,6 +3004,7 @@
         },
         {
             "chapter": 21,
+            "summary": "1 Dat men niet moet voortgaan in het zondigen. 8 Noch hoog spreken. 9 Noch van andermans geld huizen bouwen. 10 Noch kwaad gezelschap zoeken. 12 Maar God vrezen. 14 Onderscheid van een wijs en dwaas man.",
             "verses": [
                 {
                     "verse": 1,
@@ -3143,6 +3165,7 @@
         },
         {
             "chapter": 22,
+            "summary": "1 Van de luiheid. 3 Wat kinderen hunnen ouderen eer of oneer aandoen. 8 Van dwazen. 19 Van verstandigen. 24 Wat de vriendschap kan verdragen. 27 en wat zij vereist.",
             "verses": [
                 {
                     "verse": 1,
@@ -3303,6 +3326,7 @@
         },
         {
             "chapter": 23,
+            "summary": "1 Gebed tot God, dat hij ons beware van zondigen. 7 Vermaningen tegen hoogmoed, 9 tegen eedzweren, 16 van zijne ouders niet te vergeten, 18 tegen gramschap, 21 hoererij en overspel, 34 tot de vreze Gods.",
             "verses": [
                 {
                     "verse": 1,
@@ -3483,6 +3507,7 @@
         },
         {
             "chapter": 24,
+            "summary": "1 De roem der wijsheid. 9 Die hare woonplaats in Israël heeft genomen. 26 Vermaningen om haar te zoeken, waar die is te vinden, en welke hare vruchten zijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -3678,6 +3703,7 @@
         },
         {
             "chapter": 25,
+            "summary": "1 Lof der eendrachtigheid. 5 En eens eerlijken ouderdoms. 9 Verhaal van tien dingen, in welke het geluk des mensen bestaat. 17 De meeste plaag is de wraak van enen vijand. 20 En de boosheid van een onverstandig wijf. 30 Die men moet in huis houden, of enen scheidbrief geven.",
             "verses": [
                 {
                     "verse": 1,
@@ -3838,6 +3864,7 @@
         },
         {
             "chapter": 26,
+            "summary": "1 De lof van een goede en eerbare vrouw. 6 Met tegenstelling van een kwade, en ontuchtige. 14 De troost die een goede en eerbare vrouw haren man toebrengt, met tegenstelling van het verdriet dat hem overkomt door een kwade en ontuchtige. 30 Ongevallen in een krijgsman, in een verstandig man, in een die tot zonde vervalt, in een koopman, en in een waard.",
             "verses": [
                 {
                     "verse": 1,
@@ -4008,6 +4035,7 @@
         },
         {
             "chapter": 27,
+            "summary": "1 De gebreken tussen kopers en verkopers. 4 Hoe een mens aan zijne woorden beproefd, en bekend wordt. 12 Bij wien men zich houden, en van wien men zich wachten moet. 16 Heimelijke zaken der vrienden moet men niet openbaar maken. 23 Waaraan een geveinsd vriend kan gekend worden. 26 Wie kwaad doet, dien zal ook het kwade bejegenen.",
             "verses": [
                 {
                     "verse": 1,
@@ -4163,6 +4191,7 @@
         },
         {
             "chapter": 28,
+            "summary": "1 Vergeeft uwen naaste, opdat ook u van God uwe zonden vergeven worden. 9 Onthoudt u van strijd en gekijf. 14 En van oorblazers, en dubbele tongen, waarvan de droeve vruchten worden beschreven. 25 Doch hiervan worden de godvrezenden bewaard. 28 Gelijk zij hunne tongen ook zelf bewaren.",
             "verses": [
                 {
                     "verse": 1,
@@ -4318,6 +4347,7 @@
         },
         {
             "chapter": 29,
+            "summary": "1 Dat men zijnen naaste moet lenen in den tijd der behoefte. 4 en gaarne wedergeven hetgeen geleend is. 10 Als men aalmoes aan den arme doet, God zal zulks vergelden. 17 Men moet ook borg blijven, doch met voorzichtigheid. 25 Het leven des mensen kan met weinig worden onderhouden, doch men moet zich voorzien van een eigen woning.",
             "verses": [
                 {
                     "verse": 1,
@@ -4483,6 +4513,7 @@
         },
         {
             "chapter": 30,
+            "summary": "1 Hoe, en wanneer men zijne kinderen moet leren, en tuchtigen. 14 Lof der gezondheid. 16 en der vrolijkheid des harten.",
             "verses": [
                 {
                     "verse": 1,
@@ -4618,6 +4649,7 @@
         },
         {
             "chapter": 31,
+            "summary": "1 De bekommeringen, en ongemakken der rijkdommen. 8 Het recht gebruik derzelve. 12 Hoe men zich moet dragen aan een overvloedige tafel. 28 en in het drinken des wijns.",
             "verses": [
                 {
                     "verse": 1,
@@ -4803,6 +4835,7 @@
         },
         {
             "chapter": 32,
+            "summary": "1 Hoe een oud en aanzienlijk man zich moet houden in het spreken aan een tafel. 8 Hoe een jongeling in het stilzwijgen, 12 en intijds naar huis te gaan. 15 Een vroom man heeft de onderwijzing lief, 18 maar een goddeloze haat dezelve. 20 In al ons doen moeten wij op Gods gebod, en goeden raad letten. 23 en den HEERE betrouwen.",
             "verses": [
                 {
                     "verse": 1,
@@ -4928,6 +4961,7 @@
         },
         {
             "chapter": 33,
+            "summary": "1 Een godvrezend man heeft de wet Gods lief. 4 Men moet niet antwoorden dan welbedacht. 7 Hoewel alle dagen, en alle mensen van nature gelijk zijn, nochtans heeft God den een boven den ander begaafd en verheven. 18 De ouders moeten zich niet geven onder de macht hunner kinderen, noch hunne middelen in hun leven dezelve overgeven. 24 Hoe een heer zich moet dragen tegen zijne dienstknechten.",
             "verses": [
                 {
                     "verse": 1,
@@ -5088,6 +5122,7 @@
         },
         {
             "chapter": 34,
+            "summary": "1 Men moet op geen dromen te werk gaan. 9 Wat de ervarenheid den mens toebrengt. 13 Die den HEERE vreest wordt van hem tegen alle ongevallen beschermd. 19 Die van onrechtvaardig goed offert, en den arme het zijne onthoudt, mishagen Gode. 25 Gelijk het ook niet helpt dat men vast over een zonde, daar men wederom toe keert.",
             "verses": [
                 {
                     "verse": 1,
@@ -5233,6 +5268,7 @@
         },
         {
             "chapter": 35,
+            "summary": "1 Welker offeranden Gode aangenaam zijn. 14 God is een wreker der armen, der wezen, en der weduwen. 17 God hoort het gebed der vromen en nederigen, 19 maar doet wraak over de onrechtvaardigen, en onbarmhartigen.",
             "verses": [
                 {
                     "verse": 1,
@@ -5353,6 +5389,7 @@
         },
         {
             "chapter": 36,
+            "summary": "1 Een gebed tot God voor het volk Israëls, tegen degenen die ze verdrukten. 20 Men moet de rede beproeven die gesproken wordt. 23 Het geluk dat een fraaie, zachtmoedige, en goede vrouw den man toebrengt.",
             "verses": [
                 {
                     "verse": 1,
@@ -5498,6 +5535,7 @@
         },
         {
             "chapter": 37,
+            "summary": "1 Van rechte en geveinsde vriendschap. 17 Met wien men zich moet beraden, en niet beraden. 18 Het aanschijn toont de dingen die in het hart zijn. 20 Sommigen zijn wijs voor anderen, sommigen alleen voor zichzelven, en sommigen voor beiden. 30 Vermaningen tot matigheid in het gebruik van spijs.",
             "verses": [
                 {
                     "verse": 1,
@@ -5663,6 +5701,7 @@
         },
         {
             "chapter": 38,
+            "summary": "1 Lof des medicijnmeesters, en dat men de medicijn moet gebruiken, maar God bidden om zijnen zegen over dezelve. 16 Men moet rouwig zijn over de doden, 21 doch met mate. 25 De wijsheid wordt verkregen door naarstige betrachting, en onderzoeking van Gods wet, gelijk de ervarenheid in alle andere kunsten, door het vlijtig oefenen derzelve.",
             "verses": [
                 {
                     "verse": 1,
@@ -5873,6 +5912,7 @@
         },
         {
             "chapter": 39,
+            "summary": "1 Door wat wegen de wijsheid verkregen wordt. 10 en welke de loffelijke vruchten derzelve zijn. 16 Vermaningen tot alle vromen, van God in alle zijne werken te prijzen. 27 Met een dreigement tot de goddelozen, dat de werken en schepselen Gods hun tot straf zullen gedijen.",
             "verses": [
                 {
                     "verse": 1,
@@ -6078,6 +6118,7 @@
         },
         {
             "chapter": 40,
+            "summary": "1 Aller mensen leven is vol onrust. 8 doch over de goddelozen en hunne nakomelingen vallen zwaarder plagen. 16 Door wat zaken het leven verzoet en vermaakt wordt. 26 doch de vreze des HEEREN gaat alle vermakingen te boven. 28 Verachtelijkheid van het leven des bedelaars.",
             "verses": [
                 {
                     "verse": 1,
@@ -6238,6 +6279,7 @@
         },
         {
             "chapter": 41,
+            "summary": "1 Voor wien de dood bitter, en voor wien die aangenaam is. 8 Wat plagen den kinderen der goddelozen overkomen. 15 Derhalve moet men zorgen, om enen goeden naam, en om wijsheid te verkrijgen. 20 Over wat zaken men zich bij alle soorten van mensen moet schamen.",
             "verses": [
                 {
                     "verse": 1,
@@ -6393,6 +6435,7 @@
         },
         {
             "chapter": 42,
+            "summary": "1 Over wat zaken men zich niet moet bij iemand schamen. 11 De zorg van een vader voor zijn dochter. 15 En het gevaar eens mans voor het gezelschap der vrouwen. 18 God is wonderbaar in het besturen van alle zijne werken.",
             "verses": [
                 {
                     "verse": 1,
@@ -6553,6 +6596,7 @@
         },
         {
             "chapter": 43,
+            "summary": "1 De wonderlijke werking van zon, 6 maan, 10 sterren, 12 regenboog, 14 bliksem, en hagel, 18 wind, en sneeuw, 21 rijm, en ijs, 24 nevel, en dauw, 25 zee, en hare gedierten. 29 Doch God zelf is heerlijk en wonderlijk boven al deze, 31 en volgens dien onbegrijpelijk.",
             "verses": [
                 {
                     "verse": 1,
@@ -6738,6 +6782,7 @@
         },
         {
             "chapter": 44,
+            "summary": "1 Lof van de eerste oudvaderen, door welke God grote dingen heeft gedaan, 11 en welker zaad hij heeft gezegend. 17 Van Henoch, 18 Noach, 20 Abraham met welken hij zijn verbond eerst heeft opgericht. 24 Van Izak en Jakob, uit welken de twaalf stammen zijn gesproten.",
             "verses": [
                 {
                     "verse": 1,
@@ -6873,6 +6918,7 @@
         },
         {
             "chapter": 45,
+            "summary": "1 De lof van Mozes, 7 en van Aäron zijn broeder. 9 wiens priesterlijke kleding, sieraad, en ambt wordt beschreven, 22 met den ondergang van Dathan en Abiram. 25 mitsgaders de erve die God aan Aäron in Israël heeft gegeven. 28 De lof van Pinehas en zijnen ijver. 30 met Gods zegen over hem, en zijne nakomelingen.",
             "verses": [
                 {
                     "verse": 1,
@@ -7038,6 +7084,7 @@
         },
         {
             "chapter": 46,
+            "summary": "1 De lof van Jozua, hoe God voor hem heeft gestreden. 9 En hij alleen met Kaleb behouden in het beloofde land is gekomen. 13 De lof van de andere vrome richteren. 15 En met name van Samuël en deszelfs daden ook na zijnen dood.",
             "verses": [
                 {
                     "verse": 1,
@@ -7153,6 +7200,7 @@
         },
         {
             "chapter": 47,
+            "summary": "1 Het exempel van Nathan. 2 De lof van David in het overwinnen van den leeuw en beer, van den reus Goliath, en van de vijanden Israëls. 9 Zijne lofzangen, en andere instellingen. 13 Tot bevestiging van het koninkrijk in zijn geslacht. 14 De lof van Salomo, zijn rijkdom, en val, met Gods barmhartigheid over hem. 26 De dwaasheid van Rehabeam. 27 en de afval van Jerobeam.",
             "verses": [
                 {
                     "verse": 1,
@@ -7298,6 +7346,7 @@
         },
         {
             "chapter": 48,
+            "summary": "1 De lof van Elia, zijne mirakelen, en andere daden. 13 De beroeping van Elisa, en zijne standvastigheid, met zijne werken ook na zijnen dood. 16 De onbekeerlijkheid des volks Israëls. 19 De lof van Hizkia, en de wonderlijke verlossing der stad Jeruzalem, van de macht van Sanherib. 25 De mirakelen, en profetieën van Jesaja.",
             "verses": [
                 {
                     "verse": 1,
@@ -7443,6 +7492,7 @@
         },
         {
             "chapter": 49,
+            "summary": "De lof van Josia, en de verwoesting van Jeruzalem na hem. 8 De lof van Jeremia. 10 van Ezechiël, 12 en der twaalf profeten. 13 De lof van Zerubbabel, en van Jozua den zoon van Jozadak, door welker de tempel is herbouwd. 15 De lof van Nehemia die de muren van Jeruzalem wederom heeft opgericht. 16 Doch boven allen wordt verheven, Henoch, Jozef, Sem, Seth, en Adam.",
             "verses": [
                 {
                     "verse": 1,
@@ -7543,6 +7593,7 @@
         },
         {
             "chapter": 50,
+            "summary": "1 De lof van Simon den zoon van Onias, die den tempel heeft vermeerderd, 5 en de stad Jeruzalem gesterkt. 11 Die in zijn hogepriesterambt den godsdienst zeer heerlijk heeft bediend. 17 Welken de priesters, het gemene volk, en de zangers zijn gevolgd, 21 totdat hij hen met den zegen heeft verlaten. 23 Een vermaning tot het volk van God te danken, en te bidden om zijnen vorderen zegen. 27 De auteur beschrijft zichzelven, en zijne wijsheid, en vermaant een ieder zich daarin te oefenen.",
             "verses": [
                 {
                     "verse": 1,
@@ -7698,6 +7749,7 @@
         },
         {
             "chapter": 51,
+            "summary": "1 Een dankzegging des auteurs over de genade die hem God gedaan heeft, dat hij hem heeft verlost van vele vijanden, en uit vele zwarigheden. 17 Een verhaal hoe hij van jongs op de wijsheid heeft gezocht en verkregen. 31 Met een vermaning aan anderen, dat zij dezelve ook met alle vlijt zoeken, en natrachten moeten.",
             "verses": [
                 {
                     "verse": 1,

@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 70
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 Arfaxad koning der Meden versterkt de stad Ecbatana. 6 Nabuchodonosor koning van Assyrië neemt oorlog aan tegen hem. 7 Zendt om bijstand aan al zijne landen. 12 en wordt gram over degenen die weigerig waren. 14 Verwoest Ecbatana. 15 Verslaat Arfaxad. 16 en komt weder te Ninevé.",
             "verses": [
                 {
                     "verse": 1,
@@ -93,6 +95,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 Nabuchodonosor neemt voor wraak te doen over de landen die hem bijstand geweigerd hadden. 4 Stelt tot een veldoverste Holofernes. 6 Dien hij belast niemand van dezelve te sparen. 7 Zijne grote toerusting ten oorlog. 13 De plaatsen die hij ingenomen en verwoest heeft.",
             "verses": [
                 {
                     "verse": 1,
@@ -188,6 +191,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 De landen aan de zee gelegen verzoeken vrede. 7 dien Holofernes hun verleent. 10 Doch hij vernielt al hunne goden, opdat zij Nabuchodonosor alleen als God zouden dienen. 13 Hij nadert met zijn leger het Joodse land.",
             "verses": [
                 {
                     "verse": 1,
@@ -263,6 +267,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 De Joden zijn zeer bevreesd voor Holofernes. 4 sterken hunne plaatsen, en nemen de hoge bergen in. 6 Dien van Bethulië, zijnde de ingang in Judea, wordt bevolen die plaats te bewaren. 8 De kinderen Israëls begeven zich tot vasten, bidden, en den Heere te offeren.",
             "verses": [
                 {
                     "verse": 1,
@@ -353,6 +358,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 Holofernes vraagt wat volk de Joden waren, die zich tegen hem durfden stellen. 5 Achior verhaalt hem wat zij voor een volk waren. 8 en wat God voor hen gedaan had. 23 en raadt hem tegen hen niet te oorlogen, zo zij niet zwaarlijk tegen God gezondigd hadden. 25 hetwelk allen die het hoorden zeer mishaagde.",
             "verses": [
                 {
                     "verse": 1,
@@ -493,6 +499,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 Holofernes veracht God. 5 dreigt Achior, en laat hem wegbrengen naar Bethulië. 10 Die van Bethulië ontvangen hem. 13 En verstaan uit hem de dreigementen van Holofernes. 14 waarom zij zich begeven tot den gebede. 16 en vertroosten Achior.",
             "verses": [
                 {
                     "verse": 1,
@@ -588,6 +595,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 Holofernes belegert Bethulië met ene grote macht. 7 En stopt de waterfonteinen. 8 De Moabieten raden hem de stad niet te bestormen, maar met dorst te dwingen. 13 De Israëlieten roepen tot God, worden kleinmoedig en krachteloos, en murmureren tegen den overste Ozias. 19 die hen vermaant nog vijf dagen te willen standvastig blijven, en belooft alsdan de stad over te geven, zo God hen onderdes niet verlost.",
             "verses": [
                 {
                     "verse": 1,
@@ -693,6 +701,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 Judith ene rijke, schone, en godzalige weduwe, bestraft Ozias over deze belofte. 21 Vermaant op God te betrouwen. 25 Ozias ontschuldigt zijne belofte. 27 Judith belooft een zonderling werk te zullen doen tot verlossing der stad.",
             "verses": [
                 {
                     "verse": 1,
@@ -848,6 +857,7 @@
         },
         {
             "chapter": 9,
+            "summary": "1 Judith verootmoedigt zich, en bidt God dat hij haar voorgenomen werk wil zegenen tegen de vijanden zijns volks.",
             "verses": [
                 {
                     "verse": 1,
@@ -948,6 +958,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 Judith zich versierd hebbende, gaat met hare maagd naar de poort. 8 daar de oversten der stad haar den zegen Gods toewensen. 9 Zij gaat voorts ter poort uit, 11 en komt bij de wacht der Assyriërs. 15 die haar geleidt tot in de tent van Holofernes.",
             "verses": [
                 {
                     "verse": 1,
@@ -1048,6 +1059,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 Holofernes ontvangt Judith vriendelijk. 3 en vraagt naar de oorzaak harer komst. 4 Zij zegt dat zij gekomen is om hem bekend te maken, hoe en wanneer hij de stad zal kunnen vermeesteren. 18 Holofernes heeft een groot behagen in hare schoonheid en wijsheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -1158,6 +1170,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 Judith weigert te eten van de spijs van Holofernes. 6 Verzoekt te mogen uitgaan om te bidden. 7 blijft drie dagen in het leger. 10 Holofernes noodt haar door Bagoas bij hem te komen op zijnen maaltijd, en met hem vrolijk te zijn. 13 hetwelk Judith, zich versierd hebbende, doet. 17 en wordt van Holofernes zeer getoefd.",
             "verses": [
                 {
                     "verse": 1,
@@ -1263,6 +1276,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 Judith wordt in de tent alleen gelaten bij Holofernes, die zeer dronken zijnde op het bed in slaap gevallen was. 5 Judith dit ziende bad God dat hij haar sterkte wilde geven. 9 en sloeg hem het hoofd af terwijl hij sliep. 11 hetwelk zij medeneemt, en komt weder te Bethulië. 21 Die van Bethulië dit horende en het hoofd ziende ontzetten zich, en loven God. 23 En Ozias prijst en zegent Judith.",
             "verses": [
                 {
                     "verse": 1,
@@ -1398,6 +1412,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 Judith raadt dat zij het hoofd van Holofernes van de stadsmuren zullen uitsteken, en daarop uitvallen. 6 Achior van Judith verstaan hebbende wat zij gedaan had, wordt bekeerd en besneden. 8 De Israëlieten vallen uit op de Assyriërs. 10 die willende Holofernes opwekken, hem dood vinden in zijne tent. 14 en daarover groot misbaar maken.",
             "verses": [
                 {
                     "verse": 1,
@@ -1488,6 +1503,7 @@
         },
         {
             "chapter": 15,
+            "summary": "1 De Assyriërs lopen weg en vluchten. 3 en worden van de Israëlieten overal vervolgd. 9 De hogepriester komt van Jeruzalem om Judith te zien en te zegenen. 13 Holofernes' huisraad wordt aan Judith gegeven. 14 En de Israëlitische vrouwen kronen haar met kransen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1568,6 +1584,7 @@
         },
         {
             "chapter": 16,
+            "summary": "1 Judith zingt den Heere een lofzang. 23 en al den huisraad van Holofernes heiligt zij den Heere in zijnen tempel. 24 Het volk is vrolijk te Jeruzalem drie maanden lang. 26 Judith leeft in grote ere te Bethulië, alwaar zij sterft 105 jaren oud zijnde. 28 en gans Israël beweent ze.",
             "verses": [
                 {
                     "verse": 1,

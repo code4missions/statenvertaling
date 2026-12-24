@@ -5,9 +5,11 @@
         "testament": "NT",
         "order": 58
     },
+    "intro": "Deze zendbrief is zeer een treffelijk schrift des Nieuwen Testaments, waarin de uitnemendheid van den persoon en van de ambten van Jezus Christus onzes Zaligmakers met een orde den apostel Paulus in meest al zijne brieven gebruikelijk, en met een zeer Goddelijken stijl wordt beschreven, tot aan het 19 vers van het 10 kap. Van waar voort tot het einde des briefs verscheiden vermaningen worden voorgesteld, dienende tot versterking in het geloof, en in den Christelijken wandel. Wat den persoon van Christus aangaat, daarvan handelt hij in de twee eerste kapittelen. In het eerste kap. bewijst hij zijne waarachtige en eeuwige Godheid, met ene verklaring van zijne uitnemendheid boven alle engelen. In het 2 kap. bewijst hij zijne ware menselijke natuur, die hij uit den zade Abrahams heeft aangenomen tot onzer verlossing. In het 3 en 4 kap. spreekt hij van zijn profetisch ambt, en verheft dat ver boven het ambt des profeten Mozes, en bewijst dat zijne leer waardiger en krachtiger is, en derhalve nog met meerder zorgvuldigheid moet worden waargenomen. In het 5 kap. begint hij te spreken van Christus' beroeping tot het priesterlijk ambt, en nadat hij een tussenrede gebruikt had van het 11 vers af des 5 kap. tot aan het einde des 6 kap. dienende om hen tot aandacht en zorgvuldigheid in het vasthouden van deze leer te verwekken, zo komt hij in het 7 kap. en verklaart de eigenschap van het koninklijk en priesterlijk ambt van Christus, door ene gedurige vergelijking van Melchizedek en zijne ambten, tot het einde des kap. In het 8 kap. stelt hij de voortreffelijkheid van het priesterlijk ambt van Christus voor ogen, door de vergelijking van het Oude Verbond met de voortreffelijkheid des Nieuwen Verbonds: en eindelijk van het begin des 9 kap. tot het 19 vers van het 10 kap. verklaart hij de eigenschappen en uitnemendheid van het priesterlijk ambt van Christus door ene vergelijking met het ambt der priesteren des Ouden Testaments, en inzonderheid met het ambt des hogepriesters, zo in zijne andere bedieningen, als in zijn jaarlijksen ingang in het Heilige der heiligen: en besluit daarmede de handelingen van het eerste deel des zendbriefs. In het 19 vers van het 10 kap. komt hij tot het tweede deel des briefs, en vermaant hen in het gemeen tot gehoorzaamheid en standvastigheid in deze voorgestelde leer, niettegenstaande hunne verdrukkingen, en zijne banden. Daarna handelt hij van het geloof en de eigenschappen des geloofs door het geheel 11 kap. en van de eigenschappen der Christelijke hoop en lijdzaamheid in het 12 kap. en van verscheidene plichten der liefde tot het 20 vers van het 13 kap. en van daar tot het einde toe, besluit hij den brief met een ernstig gebed tot God voor hen, met ene korte vermaning en verhaal van Timotheüs' verlossing, en met de gewoonlijke groet.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 De apostel betuigt, dat God wel eertijds door de profeten tot den vaderen heeft gesproken, maar nu tot ons door zijnen Zoon. 2 Wiens Godheid, majesteit, en ambt hij kortelijk beschrijft. 4 Bewijst daarna uit verscheidene plaatsen des Ouden Testaments, dat des Zoons heerlijkheid verre gaat boven de heerlijkheid der engelen. 8 Dat hij een Goddelijken en eeuwigen troon heeft, en dat hij gezalfd is boven alle zijne medegenoten. 10 Bewijst vorder dat hemel en aarde door hem is geschapen, en een einde zal hebben, maar dat hij noch begin heeft noch einde. 13 en dat hij alleen zit ter rechterhand zijns Vaders. 14 maar dat alle engelen dienstbarige geesten zijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -362,6 +364,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 Uit de leer van de voortreffelijkheid des persoons van Christus, in het voorgaande kapittel voorgesteld, trekt de apostel hier ene waarschuwing, dat wij dan zorgvuldig moeten zijn om op zijn woord wel acht te nemen. 5 Gaat daarna voort, en bewijst eerst de nederigheid en daarna de waardigheid der mensheid van Christus met ene plaats uit den achtsten psalm. 8 en past die op Christus. 11 Bewijst uit nog andere plaatsen des Ouden Testaments, dat hij ener zelfde natuur en beweging met ons deelachtig is. 16 en niet met den engelen. 17 en dat tot dien einde, opdat hij een getrouw en barmhartig Hogepriester voor ons zou zijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -815,6 +818,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 De apostel gaat voort tot de ambten van Christus, inzonderheid zijn profetisch en priesterlijk ambt, tussenbeiden ook sprekende van zijn koninklijk ambt: en begint van zijn profetisch ambt, lerende dat zij zijn woord moeten gehoorzaam zijn. 2 Vergelijkt Christus met Mozes, en verklaart dat hij zoveel groter dan Mozes is, als de bouwer des huizes meerder is dan het huis. 5 en als de zoon des huizes meerder is als de dienaar. 7 Versterkt zijne vermaning met ene gelijke vermaning Davids tot den Israëlieten uit den 95 psalm. 12 en waarschuwt de Hebreeën, dat zij hunne harten ook niet verharden. 14 maar in het geloof standvastig blijven. 15 Legt de aangetogene plaats des psalms uit, en past ze op de Hebreeën. 17 en waarschuwt dezelve, dat zij het exempel hunner ongehoorzaamheid niet volgen, zo zij derzelver straf niet willen deelachtig zijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -1204,6 +1208,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 De apostel gaat voort in de vermaning tot de gehoorzaamheid des Evangelies, en waarschuwt hen met het voorgaande exempel der Israëlieten, die om hunne ongelovigheid tot de rust Gods niet zijn ingegaan. 4 Bewijst dat de plaats in den vijf en negentigsten psalm niet verstaan kan worden van de rust des zevenden daags. 6 noch van de rust in het land Kanaän. 9 maar van ene andere rust, die door de voorgaande werd betekend. 12 Versterkt zijne vermaning met de beschrijving der doordringende kracht van Gods woord. 13 en van Christus' alwetendheid. 14 en overmits Christus is de Zoon Gods, en een groot en getrouw Hogepriester, 16 zo vermaant hij hen dat zij met een vast betrouwen hunnen toevlucht tot hem zouden nemen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1585,6 +1590,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 De apostel het profetisch ambt van Jezus Christus verklaard hebbende, gaat voort in het verklaren van zijn priesterambt, en verhaalt de eigenschappen, die in een hogepriester nodig zijn. 4 gelijk die ook daartoe wettelijk moet zijn beroepen. 5 Betuigt dat Christus van zijnen Vader, naar de ordening van Melchizedek, daartoe beroepen is. 7 en dat hij in de dagen zijns vleses gebeden en smekingen heeft geofferd. 9 en alzo ene oorzaak onzer zaligheid, en een Hogepriester is geworden. 11 Van welke verborgenheid van Melchizedek, alzo hij breder zou handelen, zo verwekt hij hunne harten daartoe op. 12 overmits velen van hen nog onervaren waren, en meer, gelijk de kinderen, melk, dan vaste spijs, als volwassenen, van node hadden.",
             "verses": [
                 {
                     "verse": 1,
@@ -1894,6 +1900,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 De apostel betuigt dat hij tot de volmaaktheid wil voortgaan, en nu niet handelen van de eerste beginselen der Christelijke leer, welker hoofdpunten hij kortelijk verhaalt. 3 maar dat hij evenwel bij andere gelegenheid ook zulks doen wil. 4 dewijl het onmogelijk is dat degenen die daarvan vervallen, nadat zij de gaven des Geestes gesmaakt hebben, wederom zouden vernieuwd worden tot bekering. 7 Verklaart zulks door ene gelijkenis van vruchtbare en onvruchtbare aarde. 9 Betuigt dat hij uit de vruchten hunner liefde beter van hen gevoelt. 11 maar dat hij dit zegt om hen tot naarstigheid te verwekken, en tot vaster hoop op Gods beloften. 13 dewijl God dezelve niet alleen met woorden heeft gegeven, maar ook met ede aan Abraham en zijn zaad bevestigd. 16 welke eed een einde is van alle tegenspreken onder de mensen, veel meer dan bij God die niet kan liegen. 19 Waarom wij onze hoop, als een anker der ziel, moeten vastmaken in den hemel. 20 Daar Christus onze Hogepriester voor ons is ingegaan.",
             "verses": [
                 {
                     "verse": 1,
@@ -2304,6 +2311,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 De apostel verhaalt eerst de historie van Melchizedek. 2 met nog enige andere eigenschappen daarin hij den Zoon Gods gelijk was. 4 Verheft hem boven Abraham, omdat Abraham, en volgens dien ook Levi, hem tiende heeft gegeven, en dat hij Abraham heeft gezegend. 11 Bewijst dat de volkomenheid niet was in het priesterdom Levi, dewijl naar de voorzegging Davids, een ander priester naar de ordening Melchizedeks moest opstaan. 14 Namelijk, onze Heere, die niet is uit den stam Levi, maar uit den stam Juda. 16 wiens wet niet zwak noch veranderlijk zou zijn, maar onveranderlijk en volmaakt. 20 wiens priesterdom daarom ook met ede is bevestigd. 23 en altijd duurt, omdat hij altijd leeft. 25 en daarom ook de zijnen volkomenlijk kan zalig maken. 26 uit welk alles hij besluit de heerlijkheid en waardigheid onzes Hogepriesters. 27 en de volmaaktheid zijner offerande eenmaal geschied.",
             "verses": [
                 {
                     "verse": 1,
@@ -2831,6 +2839,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 De apostel verhaalt, uit hetgeen nu bewezen is wat wij voor een uitnemenden Hogepriester hebben. 3 en wat hij ook voor ene offerande hebben moest. 4 Bewijst dat zijne bediening niet moest zijn als der andere priesteren, die het voorbeeld dienden hier op aarde, maar dat dezelve moest zijn in den hemel naar de hemelse afbeelding. 6 Komt daarna tot de beschrijving van de uitnemendheid des Nieuwen Verbonds, waarvan hij Middelaar is. 8 en verhaalt uit Jer. kap. 31. de instelling en beloften van hetzelve. 13 en besluit hieruit dat het Oude is te niet gedaan.",
             "verses": [
                 {
                     "verse": 1,
@@ -3134,6 +3143,7 @@
         },
         {
             "chapter": 9,
+            "summary": "1 De apostel, om vorder aan te wijzen de voortreffelijkheid des priesterdoms van Christus boven het Levitische, beschrijft de gestalte van den uiterlijken tabernakel en van hetgeen daarin was. 6 mitsgaders den dienst der priesteren in denzelven. 8 Verklaart dat deze alleen schaduwen en voorbeelden waren, gelijk ook de reinigmakingen die daarin geschiedden. 11 maar dat Christus door zijne offerande en ingang in het ware heiligdom dit alles vervuld heeft, en ene eeuwige verlossing heeft teweeggebracht. 15 Betuigt dat door zijn dood het Nieuwe Testament is bevestigd. 16 gelijk de dood des testamentmakers alle testamenten bevestigt. 18 Dat daarom ook in het Oude Testament alles met bloed werd besprengd, en dat zonder bloedstorting geen vergeving geschiedde. 23 Maar dat de hemelse dingen door betere offeranden moesten worden gereinigd. 24 Dat Christus derhalve in den hemel is ingegaan, om aldaar voor ons bij God te verschijnen. 26 Nadat hij zichzelven op aarde eenmaal had opgeofferd. 27 en dat hij wederom uit den hemel zal komen om die te verlossen die op hem wachten.",
             "verses": [
                 {
                     "verse": 1,
@@ -3807,6 +3817,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 De apostel verklaart dat de wet maar ene schaduw had der toekomende goederen, en door hare veelvuldige en jaarlijkse offeranden niets heeft kunnen volmaken. 5 en dat daarom David in den veertigsten psalm betuigt, dat Christus in de wereld zou komen om den wil Gods te doen. 10 en ons door de enige offerande zijns lichaams in der eeuwigheid te volmaken. 15 Hetzelve bewijst hij wederom uit den inhoud des nieuwen verbonds, Jerem. kap. 31. in hetwelk de volkomen wegneming der zonden wordt beloofd. 18 en besluit derhalve dat geen offerande voor de zonden meer is van node. 19 Hij komt daarna tot het andere deel des briefs, namelijk, tot de vermaningen van hunnen schuldigen plicht: en vooreerst vermaant hij de Hebreeën, om met een vrijmoedig geloof tot God te gaan door den weg, die ons Christus heeft ingewijd. 23 Daarna vermaant hij hen tot standvastigheid in de belijdenis dezer hoop, en tot onwankelbare liefde. 25 en tot onderhouding hunner bijeenkomsten. 26 Stelt hun tot dien einde voor ogen, op de ene zijde het schrikkelijk oordeel Gods, dat de afvalligen hebben te verwachten. 32 en op de andere zijde hunne voorgaande lijdzaamheid en medelijden met de verdrukten, ook zelfs over zijne banden. 36 mitsgaders de beloften die de volstandigen zullen wegdragen. 37 hetwelk beide hij bewijst met ene plaats uit Habak. kap. 2. vers 4. die hij verhaalt en toeëigent.",
             "verses": [
                 {
                     "verse": 1,
@@ -4533,6 +4544,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 Om de Hebreeën te beter tot standvastigheid in het geloof te bewegen, beschrijft hij hun het geloof, met zijne eigenschappen en werkingen. 4 en brengt tot dien einde voort de exempelen van het geloof der oudvaderen des Ouden Testaments, en vooreerst van Abel. 5 en van Henoch. 7 en van Noach. 8 daarna van Abraham. 11 en van Sara. 13 die met hun zaad de beloften des lands Kanaän wel hebben ontvangen, maar de volbrenging van die, niet op de aarde, maar in den hemel hebben verkregen. 17 Vorders verhaalt hij het exempel van het geloof Abrahams in het offeren van zijnen zoon Izak. 20 en Izaks in het zegenen van zijnen zoon Jakob. 21 en Jakobs in het zegenen van de zonen Jozefs. 22 en Jozefs op zijn sterfbed. 23 Daarna van de ouders van Mozes. 24 en van Mozes zelven in het verachten van zijne eer en gemak in het hof van Farao. 27 en in het scheiden uit Egypte, houden van het pascha, en doorgaan door de Rode Zee. 30 Daarna van Jozua en van Rachab in het innemen van Jericho. 32 mitsgaders van de richters en koningen, die door het geloof grote dingen verricht hebben. 35 Daarna van enige vrouwen, die grote zwarigheden daardoor hebben uitgestaan. 36 gelijk ook verscheidene andere profeten en martelaren. 39 Besluit dat deze allen gestorven zijn in het geloof, hoewel zij de beloofde zaak zonder ons niet hebben verkregen.",
             "verses": [
                 {
                     "verse": 1,
@@ -5508,6 +5520,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 Uit de exempelen van het voorgaande kapittel vermaant de apostel de Hebreeën tot volstandigheid in de Christelijke hoop, en tot lijdzaamheid in de verdrukkingen. 2 Stelt hun tot dien einde Christus' exempel voor, die door lijden in zijne heerlijkheid is ingegaan. 5 ook het exempel van alle ware kinderen, die zonder kastijding hunner vaderen niet zijn. 9 Wijst hun aan de vruchten van de kastijdingen. 12 Vermaant hen daarna tot verwakkering in hunne slappigheid. 14 mitsgaders tot vrede en heiligheid. 15 Waarschuwt hen tegen afval, en tegen hoererij, en onheiligheid, met het exempel van Ezau. 18 Stelt hun tot dien einde ook voor ogen de waardigheid der vergadering in hemel en op aarde, daartoe zij gekomen zijn, met ene tegenstelling van de vreselijkheid van alle dingen in het geven der wet. 25 Waarschuwt hen wederom voor afval, met ene plaats uit Hagg. 2.7. genomen. 28 en vermaant hen tot vasthouden aan Gods genade, met ene voorstelling der straf, die den afvalligen zal overkomen.",
             "verses": [
                 {
                     "verse": 1,
@@ -6232,6 +6245,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 De apostel vermaant hen tot broederlijke liefde. 2 tot herbergzaamheid. 3 tot gedenken der gevangenen. 4 verklaart dat het huwelijk eerlijk is onder allen. 5 Waarschuwt hen voor geldgierigheid, en vermaant ze tot vergenoeging, 7 en stelt hun voor het exempel hunner voorgangeren. 9 Waarschuwt hen ook voor vreemde leringen, en in het bijzonder van het onderscheid der spijzen. 10 Stelt hun tot dien einde voor ogen een voorbeeld in de offeranden der verzoening, daar niemand mocht van eten. 15 Vermaant hen tot offeranden der dankbaarheid, inzonderheid tot belijdenis des naams Gods, en tot weldadigheid. 17 en tot gehoorzaamheid tegen hunne voorgangeren. 18 Vermaant hen God voor hem te bidden tot zijner ontslaging. 20 En bidt God, dat hij hen volmake in alle goede werken. 22 Besluit den brief met ene nieuwe vermaning. 23 en belooft dat hij hen haast weder zal zien met Timotheüs, en stelt enige groetenissen over en weder.",
             "verses": [
                 {
                     "verse": 1,

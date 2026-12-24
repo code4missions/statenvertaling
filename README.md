@@ -23,11 +23,15 @@ overgenomen:
   druk van 1657 gelegd.
 - **De kanttekeningen.** De kanttekeningen zijn vergeleken met de druk van 1657. Ruim 1.800
   kanttekeningen zijn hersteld waar een woord, een getal, een verwijzing of een grondwoord
-  afweek van de druk.
+  afweek van de druk, en 263 kanttekeningen die in de gangbare tekst ontbraken, zijn naar die
+  druk aangevuld.
+- **De inhoudsopgaven en boekinleidingen.** De inhoudsopgave boven elk hoofdstuk en de
+  inleiding vóór elk boek zijn die van de Statenvertalers, naar de druk van 1657: hun woorden
+  en zinsbouw, in de spelling van de gangbare tekst. Kennelijke zetfouten van de druk zijn
+  hersteld.
 
 Het herstel staat in de bewoording en de spelling van de gangbare tekst zelf. Niet alles is
-nagelopen: hoofdletters en leestekens zijn alleen hersteld waar zij de betekenis raken, en een
-aantal kanttekeningen heeft in deze uitgave geen tekst. Hoe de toetsing is gedaan, en wat wij
+nagelopen: hoofdletters en leestekens zijn alleen hersteld waar zij de betekenis raken. Hoe de toetsing is gedaan, en wat wij
 niet hebben gedaan, staat op
 [De Statenvertaling en haar uitgaven](https://openvertaling.nl/views/statenvertaling/statenvertaling.view.html).
 
@@ -46,7 +50,8 @@ is niet verplicht.
 ```
 versie.json           het versienummer van deze export, met aantallen
 boeken.json           de 82 boeken in volgorde, met aantal hoofdstukken en verzen
-boeken/<slug>.json    één bestand per boek: de verzen met hun kanttekeningen
+boeken/<slug>.json    één bestand per boek: de boekinleiding, en per hoofdstuk de inhoudsopgave
+                      en de verzen met hun kanttekeningen
 ```
 
 De `slug` is de naam van het boek in kleine letters zonder spaties: `genesis`, `1samuel`,
@@ -61,9 +66,11 @@ verzen en kanttekeningen. Het versienummer gaat omhoog als de tekst wijzigt.
 ```json
 {
     "book": { "slug": "johannes", "name": "Johannes", "testament": "NT", "order": 59 },
+    "intro": "Dit Evangelie is mede van denzelfden inhoud met de voorgaande: …",
     "chapters": [
         {
             "chapter": 3,
+            "summary": "1 Christus onderwijst Nicodemus van de noodzakelijkheid en manier der wedergeboorte. …",
             "verses": [
                 {
                     "verse": 16,
@@ -79,6 +86,10 @@ verzen en kanttekeningen. Het versienummer gaat omhoog als de tekst wijzigt.
 }
 ```
 
+- `intro` is de boekinleiding van de Statenvertalers; de alinea's zijn gescheiden door een lege
+  regel. `null` bij de apocriefe boeken, die in de druk geen eigen inleiding hebben.
+- `summary` is de inhoudsopgave boven het hoofdstuk; de getallen erin verwijzen naar de verzen.
+  `null` bij zes boeken van één hoofdstuk, waar de druk er geen bij het hoofdstuk heeft.
 - `text` is het vers in de gangbare tekst.
 - `notes` zijn de kanttekeningen bij het vers, in de volgorde van de tekst. `marker` is het
   teken in de kantlijn: een cijfer bij een uitleg (`kind`: `explanatory`), een letter bij een

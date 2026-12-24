@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 71
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 De rechters moeten den Heere zoeken. 2 God geeft zijne wijsheid niet den huichelaren, noch den lasteraars. 6 welker hart hij kent, en woorden hij hoort. 12 God heeft den dood niet gemaakt: maar wij zelven brengen den dood en het verderf over ons, door onze zonden en ongerechtigheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -93,6 +95,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 De goddelozen als zij aanmerken de kortheid, broosheid, en ellendigheid dezes levens, 6 begeven zich om hetzelve door te brengen in allerlei wellustigheid. 10 En om de vromen te onderdrukken, 13 dewijl die zichzelven houden voor kinderen Gods, en der goddelozen kwaad leven misprijzen en bestraffen. 21 Wat hen zo verblindt, 23 en vanwaar datzelve gekomen is.",
             "verses": [
                 {
                     "verse": 1,
@@ -218,6 +221,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 De godzaligen zijn gelukzalig in hun sterven. 2 en ook in hunne bezoekingen. 10 Doch de goddelozen zullen hunne straffen hebben. 15 voornamelijk de overspelers, die met hun zaad zullen vergaan.",
             "verses": [
                 {
                     "verse": 1,
@@ -318,6 +322,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 Deugd is beter als vele nakomelingen, en zij wordt gekroond. 3 De onechte kinderen zullen niet bedijen, 6 maar hunne ouders beschamen. 8 Welke de rechte ouderdom is, dien men moet eren. 16 De vromen stervende veroordelen de levende goddelozen. 19 Welker einde ellendig is.",
             "verses": [
                 {
                     "verse": 1,
@@ -423,6 +428,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 De vromen zullen staan voor God met vrijmoedigheid, 2 en de goddelozen met schrik en vreze. 3 en zullen hunne dwaasheid beklagen. 8 en bekennen dat al hunne pracht en goed hun niet geholpen heeft. 15 De hoop der goddelozen is ijdel. 16 God wil de godzaligen belonen. 18 en tegen de goddelozen al zijne creaturen wapenen, om hen te verderven.",
             "verses": [
                 {
                     "verse": 1,
@@ -548,6 +554,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 De onrechtvaardige koningen en rechters zullen van God gestraft worden. 6 zonder aanzien van personen. 9 Koningen en rechters moeten naar wijsheid staan. 14 die zich laat vinden van allen die haar met ernst zoeken. 24 Een wijs koning is des volks steunsel.",
             "verses": [
                 {
                     "verse": 1,
@@ -678,6 +685,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 Alle mensen hebben enerlei ingang in dit leven, 6 en ook enerlei uitgang. 8 De wijsheid is kostelijker te houden als andere dingen, die hoog geacht worden. 14 en is een grote schat. 22 al de lof der wijsheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -833,6 +841,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 De wijsheid bestiert alle dingen, 4 leert de wetenschap Gods, 8 en ervarenheid veler dingen. 10 wat nuttigheid en eer iemand heeft, die met wijsheid begaafd is. 21 welke niet kan verkregen worden, dan van God.",
             "verses": [
                 {
                     "verse": 1,
@@ -943,6 +952,7 @@
         },
         {
             "chapter": 9,
+            "summary": "1 Een gebed des auteurs, onder den naam van Salomo, tot God, om wijsheid. 6 zonder welke de beste man niet geacht is. 11 toont hoe nodig en dienstig dezelve is voor hem. 18 en voor alle mensen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1043,6 +1053,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 Wat vruchten de wijsheid toegebracht heeft aan Adam, 4 Noach, Abraham, 6 Lot, als de vijf steden omgekeerd werden. 10 aan Jakob, 13 Jozef, 16 en de Israëlieten. 21 en dat zij den mond der stommen opent.",
             "verses": [
                 {
                     "verse": 1,
@@ -1153,6 +1164,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 Wat zaken de Israëlieten uitgericht hebben door het beleid der wijsheid. 16 dat God de Egyptenaars gestraft heeft door de beesten, die zij aanbaden. 21 Dat God alles geschikt heeft met maat, getal, en gewicht. 22 Dat God door zijne macht alles kon verdelgen. 24 maar dat hij barmhartig is tegen allen: en niet haat dat hij gemaakt heeft.",
             "verses": [
                 {
                     "verse": 1,
@@ -1293,6 +1305,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 Dat God de zondaars allengskens straft. 3 gelijk hij ook gedaan heeft de oude inwoners des lands Kanaän, die hij om hunne toverij, en offeranden hunner kinderen verdelgd heeft door de Israëlieten. 12 Dat niemand God daarover kan bestraffen. 20 Dat God, zo hij de goddelozen somtijds spaart, veel meer de godzaligen zal sparen. 24 Dat degenen die van God afwijken in veel dwalingen vervallen. 26 en dat de hardnekkigen van God zullen gestraft worden.",
             "verses": [
                 {
                     "verse": 1,
@@ -1433,6 +1446,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 Dat alle mensen van nature ijdel zijn, en God niet kennen. 2 en de schepselen Gods tot afgoderij misbruiken, en den Schepper niet dienen. 10 Dat de afgodendienaars blind en ellendig zijn als zij aanbidden het werk van mensenhanden. 17 en dingen die geen leven hebben.",
             "verses": [
                 {
                     "verse": 1,
@@ -1533,6 +1547,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 Dwaasheid der afgodendienaars, die meer op een verrot hout, als op een goed schip vertrouwen. 3 of op God, die het schip regeert, en ons ter zee bewaart. 8 Dat zij vervloekt en van God gehaat zijn, zo de makers, als de dienaars der afgoden. 14 Het begin en oorsprong des afgodendienstes. 23 en de vrucht deszelven. 30 Dat God straffen zal degenen die valselijk zweren bij de afgoden.",
             "verses": [
                 {
                     "verse": 1,
@@ -1693,6 +1708,7 @@
         },
         {
             "chapter": 15,
+            "summary": "1 Dat wij den goeden en getrouwen God moeten recht kennen. 4 De dwaasheid des makers van afgoden. 14 en de uitzinnigheid der vijanden van Gods volk. 15 Dat de afgoden geen leven hebben. 17 en dat de afgodendienaars zelven uitnemender zijn, dan de afgoden die zij dienen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1793,6 +1809,7 @@
         },
         {
             "chapter": 16,
+            "summary": "1 Dat God de afgodendienaars straft door de beesten die zij aanbaden. 2 doch zijn volk heeft gegeven ene spijs van een nieuwen smaak 5 en als zij van de slangen gebeten waren, hen heeft genezen door zijn woord. 13 Dat God macht heeft des levens en des doods, en dat men zijne hand niet kan ontvlieden. 24 Dat de schepselen Gods hem dienen om de bozen te straffen, en om zijn volk goed te doen. 29 De hoop der ondankbaren zal verdwijnen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1943,6 +1960,7 @@
         },
         {
             "chapter": 17,
+            "summary": "1 Gelijk de Egyptenaren gestraft zijn met duisternis. 4 die hen zeer verschrikte, en door geen vuur kon verlicht worden. 11 Dat alzo ene kwade consciëntie zichzelve veroordeelt door hare eigen getuigenis. 14 En den mens geen rust laat.",
             "verses": [
                 {
                     "verse": 1,
@@ -2053,6 +2071,7 @@
         },
         {
             "chapter": 18,
+            "summary": "1 Gelijk God zijn volk klaarheid verleende, en door de vuurkolom geleidde, 4 als hij de Egyptenaren, naar hunne verdiensten, in duisternis liet zitten, 7 dat alzo de vromen getroost, en de goddelozen gestraft worden, 11 gelijk de Egyptenaren gestraft zijn door het doden hunner eerstgeborenen, 17 en door grote verschrikkingen. 20 Dat God wel somtijds zijn eigen volk plaagt, maar dat de plaag ophoudt, zo haast zij zich bekeren.",
             "verses": [
                 {
                     "verse": 1,
@@ -2183,6 +2202,7 @@
         },
         {
             "chapter": 19,
+            "summary": "1 Dat God zonder barmhartigheid de goddelozen zal straffen, gelijk hij de Egyptenaren gedaan heeft, omdat zij zijn volk zo wredelijk vervolgden. 6 Dat hij ook den vromen altijd zal goeddoen, gelijk hij den Israëlieten aan de Rode Zee, en in de woestijn gedaan heeft. 18 En daartoe wonderbaarlijk zijne schepselen gebruikt heeft.",
             "verses": [
                 {
                     "verse": 1,

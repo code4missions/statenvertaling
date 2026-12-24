@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 11
     },
+    "intro": "In dit boek, en het volgende, is beschreven de historie der koningen die het volk Gods geregeerd hebben van David af, tot op de Babylonische gevangenis. Daarom worden zij genoemd het eerste en tweede boek der Koningen. Het eerste wordt aangevangen met het verhaal van de krankheid, en het overlijden des konings Davids: waarop gevolgd is de regering zijns zoons Salomo, dewelke nadat hij van zijnen vader goede vermaning, om zijn leven wel te schikken, en wijze orde, om zijn rijk te bevestigen, ontvangen had, en van God vereerd was met zijne aanspraak: ook gezegend werd in zijnen persoon, met wijsheid, rijkdom, eer; en in zijn land, met vrede, trafiek, en overvloed van alle dingen. Orde in zijn hof, en huis gesteld hebbende, bouwt en heiligt hij den HEERE een tempel, maakt daarbeneven enige koninklijke gestichten. Hij wordt zo vermaard, dat hij statelijk bezocht, en vereerd wordt van de koningin van Scheba, en van de omliggende volkeren, met aanbieding van vriendschap, en met geschenken. Doch daarna door het nemen van vele heidense vrouwen tot afgoderij vervallen zijnde, vertoornt hij God, die hem vijanden verwekt, en door zijnen profeet Ahia laat aanzeggen, de verscheuring zijns rijks. Deze nu is geschied, als zijn zoon Rehabeam door onwijzen raad, tien stammen van zich vervreemd heeft; die Jerobeam den zoon Nebats tot hunnen koning aangenomen hebben. Rehabeam heeft niet dan Juda behouden met een deel van Benjamin. Hem wordt ook van God verboden de afgevallen stammen door geweld van wapenen, gelijk hij voorhad, weder aan zich te brengen. Om zijne, en des volks zonden wordt door Sisak den koning van Egypte de tempel Jeruzalems beroofd. Zijn zoon Abiam volgt hem na in zijn rijk, en in zijne zonden: maar Asa, en Josafat godvruchtig zijnde, reformeerden den godsdienst. Wat aangaat de koningen, die na de verdeling der stammen, over Israël geregeerd hebben, van dewelke in dit eerste boek gesproken wordt; die zijn allen afgodendienaars geweest, die de ware religie door afgodische gruwelen verdorven hebben. Want Jerobeam, boven het oprichten van twee gulden kalveren, heeft bijna den gansen godsdienst veranderd, en naar zijne fantasie priesteren ingesteld: waardoor hij de tien stammen van de ware religie, en van de rechte godzaligheid heeft afgekeerd. Zijne navolgers hielden zijne voetstappen; maar Achab inzonderheid. Want beneven de afgoderij, daarin hij de voorgaande koningen te boven ging, heeft hij tegen de ware gelovigen, die nog in zijn rijk overgebleven waren, grote tirannie bedreven. Uit zulke oorzaken is de scepter Israëls niet in een geslacht gebleven, gelijk wel in Juda, maar door schrikkelijke beroerten, en wrede bloedstortingen nu en dan tot anderen vervoerd. Hoewel nu de vermaningen der profeten Ahia, Semaja, Iddo, Azaria, Jehu, Hanani, Elia, en Micha van God uitgezonden, om die afvallige Israëlieten tot bekering te roepen, niet ontbraken, zo zijn zij nochtans omtrent de meeste menigte vruchteloos geweest, zelfs ook als zij door uitnemende mirakelen bekrachtigd waren. In Juda was de waarheid der leer, en de zuiverheid van den godsdienst vaster ingeworteld; overmits de vrome koningen met de profeten daaraan de hand gehouden, en het vervallene weder met zonderlingen ijver opgericht hebben. Overzulks hebben wij in dit boek, alsook in het volgende, een zeer schoon tafereel, waarin ons levendig afgeschilderd is de veranderlijke conditie, die de zichtbare kerk in deze wereld onderworpen is, en de onveranderlijke trouw, die God aan zijn uitverkoren overblijfsel, meest voor der mensen ogen onzichtbaar, nooit opgehouden heeft te bewijzen. Dit boek begrijpt de geschiedenissen van honderd en achttien jaren: waarvan veertig behoren tot de regering van Salomo, en acht en zeventig tot de regering der volgende koningen van Juda, en Israël; welverstaande welker historie in dit boek beschreven wordt.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "David wordt oud, en gediend van Abisag, vers 1, enz. Zijn zoon Adonia staat naar het koninkrijk, 5. Zulks wordt verhinderd van Bathseba door den raad des profeten Nathan, 11. David vernieuwt zijne belofte, van het koninkrijk zijn zoon Salomo na te laten, 28. die tot koning gezalfd wordt, 32. het gerucht daarvan komt tot kennis van Adonia en zijne aanhangers, die hem verlaten, 41. Adonia vreest Salomo, die hem zijne misdaad vergeeft, en zo naar huis zendt, 50.",
             "verses": [
                 {
                     "verse": 1,
@@ -697,6 +699,7 @@
         },
         {
             "chapter": 2,
+            "summary": "David liggende op zijn sterfbed, vermaant Salomo tot een godvruchtig leven, en tot kloeke regering, vers 1, enz. Hij belast hem Joab te straffen, om zijne moorden, 5. Barzillai zijne weldadigheid te vergelden, 7. en Simeï te straffen, 8. David sterft, 10. Salomo regeert, 12. Adonia verzoekt Abisag, 13. wordt afgeslagen, en gedood, 22. Abjathar afgezet, 26. Joab gedood, 29. en Simeï, 36.",
             "verses": [
                 {
                     "verse": 1,
@@ -1405,6 +1408,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Salomo's huwelijk met de dochter van Farao, vers 1, enz. zijn godsdienst, 2. de HEERE verschijnt hem in een droom, dien hij bidt om wijsheid, 5. Hij verkrijgt ze, met rijkdom, en eer, 10. en bewijst zijne wijsheid door het oordeel gegeven over twee vrouwen, die om een kind twistten, 16.",
             "verses": [
                 {
                     "verse": 1,
@@ -1801,6 +1805,7 @@
         },
         {
             "chapter": 4,
+            "summary": "De voornaamste vorsten, en ambtlieden van Salomo, vers 1, enz. zijns koninkrijks grootheid, 20, 24. Zijne dagelijkse spijziging voor zijn hof, 22. zijne paardenstallen, 26. zijne grote wijsheid, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -2334,6 +2339,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Hiram maakt vriendschap met Salomo, vers 1, enz. die aan hem verzoekt materialen tot de bouwing des tempels, 2, enz. Hiram God dankende voor zulk een navolger Davids, zendt ze hem toe, met orde over de conditiën, 7. Het getal der arbeiders, en werklieden aan den tempel, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -2630,6 +2636,7 @@
         },
         {
             "chapter": 6,
+            "summary": "De tijd der bouwing van Salomo's tempel, vers 1, enz. de vorm en grootte daarvan, 2. de vensteren, kameren, en materialen, 4. de belofte die God over den tempel uitspreekt, 11. de beschieting der wanden, en des vloers, 14. de aanspraakplaats, 16. de cherubim, 23. verscheiden sieraad, 28. deuren, 31. het binnenvoorhof, 36. de tijd hoe lang de bouwing des tempels geduurd heeft, 37.",
             "verses": [
                 {
                     "verse": 1,
@@ -3239,6 +3246,7 @@
         },
         {
             "chapter": 7,
+            "summary": "De bouwing van Salomo's huis, vers 1, enz. Van het huis Libanons, 2. Van het voorhuis der pilaren, 6. van het voorhuis des gerichts, 7. van het huis der dochter Farao's, 8. van Hiram, de kunstige werkmeester, 13. van de twee koperen pilaren, 15. de gegoten zee, 23. de tien koperen stellingen, 27. de tien koperen wasvaten, 38. kortelijk, alle werk, gereedschap, en vaten, koperen, en gouden, 40. de geheiligde dingen worden in den tempel gebracht, 51.",
             "verses": [
                 {
                     "verse": 1,
@@ -4177,6 +4185,7 @@
         },
         {
             "chapter": 8,
+            "summary": "Salomo vergadert de voornaamste der Israëlieten, om den tempel te wijden, vers 1, enz. De ark des verbonds met het heilige gereedschap wordt daarin gebracht, 4. De HEERE geeft een teken zijner tegenwoordigheid, 10. Salomo zegent de gemeente, en dankt God, 14, 54. hij doet een schoon gebed tot God, 22. hij offert met de gemeente, 62. zij houden het loofhuttenfeest, 65.",
             "verses": [
                 {
                     "verse": 1,
@@ -5224,6 +5233,7 @@
         },
         {
             "chapter": 9,
+            "summary": "God verschijnt Salomo andermaal, vers 1, enz. Salomo schenkt den koning Hiram enige steden voor zijne diensten, 10. Een verhaal van de gestichten, en sterkten die Salomo gebouwd heeft, 15. van het onderscheid zijner onderzaten, 20. van zijne jaarlijkse offeranden, 25. van zijne scheepsvloot naar Ofir, 26.",
             "verses": [
                 {
                     "verse": 1,
@@ -5715,6 +5725,7 @@
         },
         {
             "chapter": 10,
+            "summary": "De koningin van Scheba komt tot Jeruzalem, vers 1, enz. zij verwondert zich over Salomo's wijsheid, en heerlijkheid, 3. dankt God, 9. geeft Salomo geschenken, 10. Salomo's rijkdom, 11. rondassen, en schilden, 16. ivoren troon, 18. vaten, 21. geschenken die hij ontvangt, 24. wagenen en paarden, 26. zilver, cederhout, en schattingen van paarden, en waren, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -6226,6 +6237,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Salomo's wijven, en bijwijven, vers 1, enz. die hem tot afgoderij vervoeren, 4. waarover God vertoornd wordt, en hem dreigt, 9. Salomo's tegenpartijders zijn Hadad een Edomiet, gevlucht in Egypte, 14. Rezon, die in Damaskus regeerde, 23. en Jerobeam de Efrathiet, 26. dien de profeet Ahia het koninkrijk Israëls toezegt, 29. Salomo staat Jerobeam naar het leven, en sterft, 40.",
             "verses": [
                 {
                     "verse": 1,
@@ -6957,6 +6969,7 @@
         },
         {
             "chapter": 12,
+            "summary": "De Israëlieten verzoeken van Rehabeam verlichting van de opgelegde lasten, vers 1, enz. daarover beraadt hij zich eerst met de ouden, 6. daarna met de jongen, welker raad hij volgt, 8. uit welke oorzaak tien stammen van hem afvallen, 16. Hij zoekt ze weder aan zich te brengen, maar tevergeefs, 18. Ja God verbiedt hem zulks, 22. Jerobeam koning van Israël, verzekert zijn rijk door bouwing eniger sterkten, 25. en door instelling van een nieuwen godsdienst, 26.",
             "verses": [
                 {
                     "verse": 1,
@@ -7505,6 +7518,7 @@
         },
         {
             "chapter": 13,
+            "summary": "Een profeet van Juda profeteert tegen het altaar te Beth-El, vers 1, enz. de profetie wordt door mirakelen bevestigd, 3. de profeet genood zijnde van Jerobeam, om met hem te eten, is weigerig, en vertrekt, 7. een oud profeet verleidt hem, dat hij wederkeert, 11. hij wordt daarover van God door den ouden profeet bestraft, 20. en vermoord van een leeuw, 23. de oude profeet dat vernemende, begraaft hem, 25. en bevestigt zijne profetie, 31. Jerobeams hardnekkigheid, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -8023,6 +8037,7 @@
         },
         {
             "chapter": 14,
+            "summary": "Jerobeam zendt zijn wijf tot den profeet Ahia, om te vragen hoe het met zijn zoon, die ziek was, vergaan zou, vers 1, enz. die hem voorzegt zijn ondergang, om zijne afgoderij, 7. item den dood zijns kinds, 12. en het verderf Israëls, 15. zijn zoon sterft, hij mede, en zijn zoon Nadab regeert, 17. Rehabeam, en Juda zondigen tegen den HEERE, 21. zij worden gestraft door Sisak den koning van Egypte, 25. Na den dood Rehabeams regeert zijn zoon Abiam, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -8578,6 +8593,7 @@
         },
         {
             "chapter": 15,
+            "summary": "Abiam regeert, en volgt de zonden zijns vaders, vers 1, enz. Evenwel houdt God zijne belofte, 4. Abiam sterft, 7. Asa regeert in zijne plaats, reformerende den godsdienst, en de zeden, 9. hij wordt bekrijgd van Baësa, 16. geholpen van Benhadad, 20. hij sterft, latende in zijne plaats zijn zoon Josafat, 23. Nadab regeert over Israël, 25. Baësa doodt hem, en roeit zijns vaders huis uit, en regeert in zijne plaats, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -9190,6 +9206,7 @@
         },
         {
             "chapter": 16,
+            "summary": "De profeet Jehu profeteert tegen Baësa, vers 1, enz. zijn zoon Ela succedeert hem, 8. dien Zimri doodt, en wordt koning, 9. van Omri belegerd zijnde verbrandt zichzelven, 15. Omri de overhand hebbende over Tibni, wordt koning, 21. hij bouwt Samaria, 24. volgt de zonden Jerobeams, 25. en sterft, 28. zijn zoon Achab komt in zijne plaats, 29. die is goddelozer, dan de voorgaanden, 30. Hiël bouwt Jericho, 34.",
             "verses": [
                 {
                     "verse": 1,
@@ -9698,6 +9715,7 @@
         },
         {
             "chapter": 17,
+            "summary": "Elia voorzegt Achab grote droogte, vers 1, enz. wordt van God gezonden naar de beek Krith, 2. daar wordt hij van de raven gespijsd, 5. wordt gezonden naar Zarfath, tot ene weduwe, 8. die hem spijst met meel, en olie, daaraan niet ontbreekt, 11. Elia verwekt den zoon zijner waardin, 17. dewelke Elia kent voor een profeet, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -10009,6 +10027,7 @@
         },
         {
             "chapter": 18,
+            "summary": "Elia wordt gezonden tot Achab, vers 1, enz. ontmoet Obadja, 7. belast hem den koning van zijne komst te verwittigen, 8. spreekt Achab aan, 17. daarna de gemeente, en de profeten Baäls, 21. dezen staan met schande, 26. De HEERE maakt zich bekend met een teken aan het offer van Elia, 30. De profeten Baäls worden gedood, 40. De regen wordt door Elia's gebed verkregen, 41.",
             "verses": [
                 {
                     "verse": 1,
@@ -10713,6 +10732,7 @@
         },
         {
             "chapter": 19,
+            "summary": "Elia vlucht voor Izebel, vers 1, enz. wordt gespijsd, en gedrenkt van een engel, 5. vastende veertig dagen, en veertig nachten, komt hij tot den berg Horeb, 8. alwaar hij zijn nood den HEERE klagende, door ene bijzondere openbaring van hem versterkt wordt, 9. hij krijgt van God bevel om Hazaël, en Jehu tot koningen, en Elisa tot een profeet te zalven, 15. waarbij God ook voegt vertroosting, 17. Elisa wordt geroepen, 19.",
             "verses": [
                 {
                     "verse": 1,
@@ -11113,6 +11133,7 @@
         },
         {
             "chapter": 20,
+            "summary": "Benhadad belegert Samaria, en zijne eerste begeerte wordt hem ingewilligd, vers 1, enz. de andere wordt hem afgeslagen, 5. daarom rust hij zich om de stad te bestormen, 10. Achab biedt tegenweer door eens profeten raad, en belofte, en krijgt tweemaal victorie, 13. Benhadad moet zichzelven versteken, 30. Achab maakt vrede met hem, 33. Een profeet die zich eerst laat slaan, 35. bestraft Achab, 39.",
             "verses": [
                 {
                     "verse": 1,
@@ -11744,6 +11765,7 @@
         },
         {
             "chapter": 21,
+            "summary": "Achab begeert Naboths wijngaard te kopen, vers 1, enz. hetwelk hem Naboth weigert, 3. Izebel belooft Achab dien te leveren, 7. maakt dat Naboth gestenigd wordt, 8. Achab neemt den wijngaard in, 15. Hierop wordt hem, en den zijnen van Elia hun ondergang voorzegd, 17. dewelke, alzo Achab een uitwendig teken van leedschap geeft, 27. uitgesteld wordt, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -12178,6 +12200,7 @@
         },
         {
             "chapter": 22,
+            "summary": "Achab willende tegen de Syriërs krijgen, vers 1, enz. wordt geraden van Josafat, dat men God eerst door zijne profeten raad vragen zou, 5. Achabs profeten raden daartoe, 6. inzonderheid Zedekia, 11. Micha een profeet des HEEREN ontraadt het, 13. wordt daarover van Zedekia geslagen, 24. en van Achab in de gevangenis gestoken, 26. Achab trekt op in den strijd, wordt geschoten, en sterft, 29. de honden lekken zijn bloed, 38. Josafats regering over Juda, 41. Ahazia de zoon Achabs regeert in zijns vaders plaats, 52.",
             "verses": [
                 {
                     "verse": 1,

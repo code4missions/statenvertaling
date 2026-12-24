@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 25
     },
+    "intro": "Dit boek heeft den titel van Klaagliederen, dewelke schijnt genomen te zijn uit 2 Kron. 35 vers 25 en geeft genoegzaam te kennen, wat de inhoud dezes boeks zij, namelijk treurige weeklachten, die de profeet in zijnen, en der ganse gemeente naam doet over de jammerlijke verstoring des koninkrijks van Juda, en der stad Jeruzalem, mitsgaders over der Joden zeer erbarmelijken stand, die meestendeels omgekomen waren door het zwaard, honger, en pestilentie.\n\nDit boeksken is zo deftig in woorden, en stijl van spreken, dat geen schriften van de allerwelsprekendste scribenten onder de heidenen daarbij kunnen, noch mogen vergeleken worden.\n\nDaar zijn wel meer klaagliederen in de Heilige Schrift beschreven, als 2 Sam. 1:19, enz. over de dood Sauls, en Jonathans: Item over de uitroeiing der stad Tyrus, Ezech. 28:12. Maar dit boek van Jeremia, sprekende van ene algemene ellende, die den volke Gods is overgekomen, heeft alleen den naam van Klaagliederen bijzonderlijk gekregen en behouden, vast bij alle volkeren en natiën van Christenrijk: Gelijk het Hooglied van Salomo alleen dien naam voert, onaangezien dat er in de H. Schrift nog meer zeer treffelijke liederen staan, als Ex. kap. 15 het lied van Mozes en der kinderen Israëls, Mirjams en der Israëlitische vrouwen, voor hunne verlossing, en Farao's ondergang in de Rode Zee: Alsook van Debora, in het boek der Richteren, kap. 5 en van Hanna, 1 Sam. kap. 2. En der heilige jonkvrouw Maria, Luk. kap. 1.\n\nWanneer de profeet Jeremia dit boek geschreven hebbe, is onzeker: Enige menen, dat het ten dele geschreven is, straks na de dood van den zeer godzaligen koning Josia, na wiens dood de zaken der Joden dagelijks meer en meer vervallen zijn: uit 2 Kron. 35:25 en Zach. 12:11. Maar andere menen, dat het eerst na de destructie der stad van Jeruzalem, en des tempels door de Chaldeën, geschreven zij, namelijk nadat de overgeblevene Joden bij grote menigten gevankelijk uit hun vaderland in slavernij naar Babylonië zijn gevoerd geworden, gelijk de woorden doorgaans daarop slaan. Ziet kap. 1 vers 3, enz. en 2:2, enz.\n\nHet is dan alzo, dat de profeet Jeremia, hebbende voorgenomen te beschrijven den erbarmelijken stand des Joodsen lands en volks, zo begint hij zijne klacht met deze uitroeping, Hoe zit, enz. Doch daarneffens stelt hij den volke voor ogen hunne grote en menigvuldige zonden, en vermaant ze tot oprecht berouw, gebeden om genade, en geduld, met vertrouwen en verwachting van ene genadige uitkomst.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "De profeet verhaalt met zuchten, de treffelijkheid, en ook den ellendigen stand der stad Jeruzalem, vers 1, enz. en ook des Joodsen lands, 3. hij bekent dat zij zulke straf met hunne zonden wel verdiend hadden, 8, 18. Vernieuwende elke reis wederom het verhaal hunner ellende, 9, 10, enz. De profeet bidt God, dat hij des volks grote ellende wille aanzien, en zich daarover ontfermen, 20. want zij nergens anders troost vinden konden, 21.",
             "verses": [
                 {
                     "verse": 1,
@@ -830,6 +832,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Bedroefelijke klacht over de verwoesting der stad Jeruzalems, en des Joodsen volks, vers 1, enz. hetwelk hij wederom indachtig maakt de oorzaken dezer straffen, 14. spot hunner vijanden in hunne ellende, 15. Vermaning tot oprecht berouw en leedwezen over hunne zonden, 18. met ijverigen gebede, 19. waarvan hij hun een voorschrift geeft, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -1587,6 +1590,7 @@
         },
         {
             "chapter": 3,
+            "summary": "De profeet vaart voort in het beklagen van den ellendigen staat des Joodsen volks, vers 1, enz. en den spot der vijanden, 14. Daarna troost hij zich met overlegging van Gods barmhartigheid, gerechtigheid, en voorzienigheid, 21, enz. Hij verwekt zichzelven en alle mensen tot boete, geduld, en het gebed tot den HEERE, 40. met wederhaling hunner ellenden, 43, enz. en troost der genadige verhoring Gods, 55, enz. vertrouwende dat God wraak over hunne vijanden doen zou, 64, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -2718,6 +2722,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Vordere klacht over den erbarmelijken staat des Joodsen volks, vers 1, enz. met belijdenis dat het hunner zonden schuld is, 6. Ellenden den voornaamsten overgekomen, 7. De vrouwen hebben hare kinderen gedood, en gekookt, 10. Zonde der valse profeten en priesteren, 13. Vergeefse hoop des volks, 17. De koning des Joodsen volks gevangen, 20. Voorzegging der wraak Gods over Edom, 21. en vertroosting des volks Gods, 22.",
             "verses": [
                 {
                     "verse": 1,
@@ -3330,6 +3335,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Dit is een ootmoedig gebed, daarin de profeet den HEERE de grote ellende des Joodsen volks tegemoet voert, vers 1, enz. bekennende hunne zonden en overtredingen, 16. En biddende om genade, en verlossing, 19.",
             "verses": [
                 {
                     "verse": 1,

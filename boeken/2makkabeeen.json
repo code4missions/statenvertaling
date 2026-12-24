@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 81
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 Een brief van de Joden te Jeruzalem, geschreven aan de Joden in Egypte. 11 waarin zij hun te kennen geven dat Antiochus, hun vervolger, omgekomen was in den tempel van Nanea. 18 en dat zij daarover een feest zouden houden op den vijf en twintigsten der maand Chasleu, hen vermanende hetzelve ook te doen. 19 En verhalen dat Nehemia zou gevonden hebben het vuur des altaars, dat Jeremia in de holte van enen put zou verborgen hebben. 24 Wordt ook beschreven het gebed dat Nehemia zou gedaan hebben, als dit vuur te voorschijn gebracht werd. 33 Dat de koning van Perzië dit verstaande de plaats omtuind heeft, 36 en Nephtar genaamd.",
             "verses": [
                 {
                     "verse": 1,
@@ -193,6 +195,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 Jeremia vermaant de Joden, die weggevoerd waren naar Babylon, de wet des Heeren te onderhouden. 4 en verbergt den tabernakel, ark, en altaar. 13 Nehemia vergadert de heilige schriften, gelijk ook Judas de schriften aangaande den oorlog. 16 De Joden worden genood om het feest der reiniging te vieren. 20 Dat Jason van Cyrene beschreven heeft de oorlogen van Judas Makkabeüs, en zijner broederen. 25 en dat de auteur van dit boek hetzelve in een kort begrip heeft vervat.",
             "verses": [
                 {
                     "verse": 1,
@@ -363,6 +366,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 De godzaligheid van den hogepriester Onias, en de milddadigheid der koningen in den tempel te begiftigen. 4 Een Simon openbaart aan Apollonius hoe grote schatten in den tempel waren. 7 Heliodorus wordt van den koning gezonden om die weg te nemen. 10 Hetwelk de hogepriester zoekt te verhinderen. 14 en waarover grote benauwdheid ontstaat bij de priesteren en het volk. 25 Een paard, daar een gewapend man op zat, springt Heliodorus op het lijf, en twee jongelingen geselen hem, dat hij in onmacht valt. 31 De hogepriester Onias bidt en offert voor hem, dat hij het leven moge behouden. 35 Heliodorus verhaalt den koning wat hem was wedervaren.",
             "verses": [
                 {
                     "verse": 1,
@@ -568,6 +572,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 Simon lastert Onias bij den koning, tot welken hij reist om zich te verantwoorden. 7 Als de koning Seleucus gestorven was, heeft Jason de broeder van Onias het hogepriesterdom gekocht van Antiochus Epifanes. 11 en verandert terstond de religie en regering. 24 Menelaüs de broeder van Simon aan den koning van Jason gezonden zijnde, koopt van hem het hogepriesterschap voor zichzelven. 29 en stelt zijnen broeder Lysimachus tot enen verzorger deszelven. 32 Menelaüs bekoopt den stadhouder Andronicus om Onias te vermoorden. 37 De koning laat Andronicus daarover ombrengen. 39 Het volk staat op tegen Lysimachus, en doodt hem. 44 Menelaüs bij den koning beschuldigd zijnde, wordt door hulp van Ptolomeüs vrijgesproken, en zijne beschuldigers ter dood verwezen.",
             "verses": [
                 {
                     "verse": 1,
@@ -823,6 +828,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 Wonderlijke tekenen aan den hemel gezien bij die van Jeruzalem. 5 Jason vermoordt wredelijk zijne eigene burgers, wordt gedwongen te vluchten, en sterft met schande in ballingschap. 11 Antiochus neemt de stad van Jeruzalem in, en laat vele duizenden vermoorden en vangen. 15 berooft den tempel. 21 vertrekt naar Antiochië, en laat Apollonius in zijne plaats aldaar, die ook een grote menigte vermoordt. 27 Judas Makkabeüs vliedt naar de woestijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -963,6 +969,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 Antiochus laat den tempel noemen naar enen heidensen afgod, en denzelven schandelijk ontheiligen. 6 Dwingt de Joden de wet Gods te verlaten, en naar de heidense wijze te leven. 10 Twee vrouwen worden omgebracht omdat zij hunne zonen hadden besneden: en enigen, omdat zij den sabbat hielden, in een spelonk verbrand. 12 Een vermaning aan den lezer waarom God zijn volk alzo laat verdrukken. 18 Grote standvastigheid van een schriftgeleerde Eleazar, die liever heeft willen een wreden dood sterven, als de wet Gods overtreden.",
             "verses": [
                 {
                     "verse": 1,
@@ -1123,6 +1130,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 Gruwelijke wreedheid, van Antiochus begaan aan zeven broeders, omdat zij geen varkensvlees wilden eten. 3 Hoe men gehandeld heeft met den eerste. 7 met den tweede. 10 met den derde. 13 met den vierde. 15 met den vijfde. 18 met den zesde. 24 met den zevende en jongste. 27 Wonderbaarlijke kloekmoedigheid der moeder in het versterken en vertroosten van hare zonen. 41 Die ook daarna omgebracht is.",
             "verses": [
                 {
                     "verse": 1,
@@ -1338,6 +1346,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 Judas Makkabeüs vergadert een leger om de wreedheid van Antiochus tegen te staan. 6 Doet den vijanden grote afbreuk. 9 Nicanor wordt met een leger tegen hem gezonden. 11 die de kooplieden nodigt om de Joden, die hij krijgen zou, tot slaven te kopen. 16 Judas vermaant zijn volk tot kloekmoedigheid. 22 stelt zijn volk in slagorde. 24 slaat de vijanden. 27 en krijgt groten buit, daarvan hij den kranken en armen mededeelt. 30 desgelijks verslaat hij ook het leger van Timotheüs en Bacchides. 32 als ook van Philarches. 33 Callisthenes wordt verbrand. 35 Nicanor vlucht, en komt weder te Antiochië.",
             "verses": [
                 {
                     "verse": 1,
@@ -1523,6 +1532,7 @@
         },
         {
             "chapter": 9,
+            "summary": "1 Antiochus uit Persepolis verjaagd zijnde, 3 en tijding gekregen hebbende van de nederlaag zijner oversten in Judea, neemt voor hetzelve aan de Joden te wreken. 5 Wordt van God geslagen met een pijnlijke en ongeneeslijke ziekte in de ingewanden. 13 Bidt den Heere, en belooft dat hij den Joden zal weldoen, en ook de Joodse religie aannemen. 19 Schrijft enen brief aan de Joden, waarin hij verklaart dat zijn zoon Antiochus in zijne plaats zal komen na zijn dood. 26 en hen vermaant hem te willen aannemen. 28 en zo sterft hij ellendiglijk in het gebergte.",
             "verses": [
                 {
                     "verse": 1,
@@ -1673,6 +1683,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 Judas verovert wederom de stad, 3 en reinigt den tempel. 6 Het volk houdt acht dagen feest over de inwijding. 8 en wordt een besluit gemaakt datzelve feest alle jaren te houden. 10 Antiochus Eupator komt in de plaats zijns vaders Antiochus Epifanes, en stelt Lysias over zijne zaken. 12 Ptolomeüs Macron is den Joden gunstig, doch komt in ongenade, en vergeeft zichzelven. 14 Gorgias kwelt de Joden met oorlog, 16 en wordt van Judas geslagen. 18 en twee torens, daar sommigen in gevlucht waren, worden ingenomen. 24 Timotheüs hervat den oorlog tegen de Joden, die den Heere om hulp aanroepen: en als de strijd aanging, verschijnen hun van den hemel vijf gewapende mannen voor de Joden vechtende. 31 Het leger der vijanden wordt geslagen, en Timotheüs vlucht naar Gazara. 33 welke van Judas belegerd, veroverd, en verbrand wordt, 37 en Timotheüs doodgeslagen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1868,6 +1879,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 Lysias vergadert een grote krijgsmacht om Jeruzalem te vermeesteren. 5 benauwt Bethsura. 7 Judas met de zijnen trekt hem tegen. 8 Een ruiter in witte kleding verschijnt bij hen. 10 Zij vallen de vijanden aan met grote kloekmoedigheid, en slaan ze op de vlucht. 12 Lysias ontkomt door de vlucht, en maakt vrede met de Joden. 16 De brief dien Lysias aan de Joden tot dien einde geschreven heeft. 22 De brief des konings Antiochus aan Lysias, waarin hij den Joden hunnen godsdienst vrij toelaat. 27 Nog een brief des konings aan de Joden van gelijken inhoud: 34 als ook een brief der Romeinen aan de Joden, die hetzelve bevestigen.",
             "verses": [
                 {
                     "verse": 1,
@@ -2063,6 +2075,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 Enige oversten des konings laten de Joden niet in vrede. 3 Die van Joppe verdrinken verraderlijk tweehonderd Joden. 5 Hetwelk Judas wreekt aan die van Joppe. 8 als ook aan die van Jamnia, die hetzelve aan de Joden te doen in den zin hadden. 10 Judas overwint de Arabieren, en maakt met hen vrede. 13 Neemt in de sterke stad Caspin, en doodt aldaar een zeer grote menigte van mensen. 21 Judas slaat een zeer machtig leger van Timotheüs, en krijgt hem gevangen. 24 Doch is weder losgelaten, omdat hij ook vele Joden gevangen had. 27 Judas verovert de stad Efron. 29 verschoont Scythopolis. 33 slaat Gorgias, die gegrepen zijnde nog ontkomt. 40 Bij enigen van Judas' volk die verslagen waren, worden in het begraven gevonden enige dingen den afgoden van Jamnia geheiligd. 42 waarom Judas zijn volk vermaant van zich te wachten van zondigen, en zendt geld naar Jeruzalem om voor de verslagenen offerande te doen.",
             "verses": [
                 {
                     "verse": 1,
@@ -2298,6 +2311,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 Antiochus Eupator komt met een zeer grote macht tegen Judea. 4 Lysias beschuldigt Menelaüs bij den koning, die hem te Berea in den astoren laat versmoren. 10 Judas vermaant het volk tot bidden. 13 en resolveert, met advies des raads het uiterste te wagen, waarop hij den koning tegentrekt tot Modin. 15 en op zijn leger aanvalt, hetwelk hij doet met vreze vertrekken. 19 De koning verovert Bethsura met akkoord, en door verraderij van Rodocus. 22 Wordt van Judas geslagen. 23 maakt vrede met de Joden, en offert te Jeruzalem. 24 en stelt Judas tot een oppersten veldoverste. 25 Waarover die van Ptolomaïs te onvreden zijnde, van Lysias gestild worden.",
             "verses": [
                 {
                     "verse": 1,
@@ -2433,6 +2447,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 Demetrius de zoon van Seleucus neemt het rijk in, en brengt om Antiochus en Lysias. 3 Alcimus, gewezen hogepriester, beschuldigt Judas bij den koning. 12 Die Nicanor zendt naar Judea, met last om Judas om te brengen. 18 Nicanor maakt vrede met Judas. 23 en verkeert vreedzamelijk met hem te Jeruzalem. 26 Alcimus beschuldigt Nicanor daarover bij den koning, die hem last Judas te grijpen, en naar Antiochië te zenden. 30 Judas merkende dat hij dit voorhad, verbergt zichzelven. 32 Nicanor dreigt de priesters dat hij den tempel zal verwoesten, zo zij Judas niet overleveren. 35 De priesters deze dreigementen horende bidden den Heere. 37 Nicanor zoekt enen zekeren Razis te vangen. 41 die zichzelven doorsteekt, 43 van den muur afwerpt, en sterft.",
             "verses": [
                 {
                     "verse": 1,
@@ -2668,6 +2683,7 @@
         },
         {
             "chapter": 15,
+            "summary": "1 Nicanor neemt voor Judas met de zijnen op den sabbat te overvallen. 3 hetwelk hem afgeraden zijnde, spreekt hij zeer godslasterlijke woorden. 7 Judas vertrouwt op God, en vermaant zijn volk tot kloekmoedigheid. 12 tot dien einde hun verhalende zijnen droom, dien hij gedroomd had. 22 Het gebed dat Judas deed eer de slag aanging. 25 Nicanor verliest den slag, en blijft zelf. 30 Judas laat het hoofd, de armen, en de tong van Nicanor afsnijden, en zendt ze naar Jeruzalem. 36 De Joden ordineren dat de dag van deze victorie alle jaren zou gevierd worden. 39 de auteur van dit boek ontschuldigt zich bij de lezers.",
             "verses": [
                 {
                     "verse": 1,

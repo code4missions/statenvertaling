@@ -5,9 +5,11 @@
         "testament": "NT",
         "order": 63
     },
+    "intro": "Deze zendbrief, en ook de volgende, zijn niet algemeen, (hoewel zij onder de algemene gesteld worden) maar geschreven aan particuliere personen, gelijk uit de opschriften blijkt. Eertijds is aan dezelve van enigen getwijfeld geweest, of zij ook van den apostel Johannes geschreven zijn, zie Euseb. Hist. Eccl. lib. 3. cap. 22. maar ten onrechte, alzo de stijl en inhoud ten enenmale overeenkomt met den eersten zendbrief van Johannes. 1 Na het opschrift, en de groetenis, vermaant hij ene eerlijke gelovige matrone, en hare kinderen, 5 tot standvastigheid in de liefde, en betrachting van de geboden Gods, 7 en waarschuwt hen voor de verleiders, 8 hen vermanende dat zij zich wachten van dezelve, om niet verleid te worden, 10 en overzulks dat zij met dezelve geen gemeenschap houden, om hunner zonden niet deelachtig te worden. 12 Besluit eindelijk met ene verklaring waarom hij niet breder aan hen schrijft, omdat hij hoopte zelf tot hen te komen, 13 en groet deze matrone vanwege harer zuster kinderen.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": null,
             "verses": [
                 {
                     "verse": 1,

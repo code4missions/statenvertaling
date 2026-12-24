@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 2
     },
+    "intro": "Bij de Grieken wordt dit boek Exodus genoemd, dat is, Uittocht, of, Uitgang: welken naam meest alle overzetters des Bijbels behouden en gebruiken, omdat het wel overeenkomt met het voornaamste dat daarin verhandeld wordt: want nadat de Heilige Geest in den beginne dezes boeks heeft verhaald den groten aanwas der kinderen Israëls in Egypte, en hoe Farao dezelve heeft gepoogd te onderdrukken: Zo beschrijft hij de geboorte, wonderbare redding, en opkweking van Mozes, en hoe God hem, en zijnen broeder Aäron geroepen en gezonden heeft, om zijn volk Israël uit den diensthuize van Egypte uit te voeren, en te verlossen: hetwelk als Farao (verhard zijnde, en blijvende) weigerde te verlaten, zo heeft God Egypteland met tien zware plagen geplaagd, en hij heeft daarna door Mozes zijn volk Israël met groten rijkdom, en door ene verheven hand, uit Egypte geleid, nadat zij het paaslam gegeten hadden, hen leidende door de Rode Zee (in dewelke Farao, als hij hen najaagde, met zijn ganse heir verdronken is) in de woestijn, in en door dewelke hij hen gevoerd heeft met ene wolkkolom en vuurkolom; hun tot spijs gevende manna, en kwakkelen: En tot drank, water uit een rotssteen: Zij werden in deze woestijn bevochten van de Amalekieten, dewelke zij overwonnen en dempten. In deze woestijn komt Jethro tot Mozes, en geeft hem goede onderwijzingen, dewelke hij volgt. In deze woestijn heeft ook God door Mozes den volke van Israël, op den berg Sinaï, gegeven de tien geboden, met zijnen vinger in twee stenen tafelen geschreven: mitsgaders vele andere wetten, ordinantiën, en instellingen: Ook heeft God Mozes bevolen te maken den tabernakel, met de ark, en ander heilig gereedschap en diensten daartoe behorende. Vorder wordt in dit boek verhaald de afgoderij der Israëlieten met het gulden kalf, om welker zonde wil God hen verdelgen wilde, doch hij laat zich van Mozes verbidden: Die wenste het aangezicht Gods te mogen zien. Daarna vernieuwt God zijn verbond met de Israëlieten door Mozes, wiens aangezicht is klaarschijnende geworden. Vorder verhaalt Mozes de giften en gaven, die het volk gebracht heeft tot het maken des tabernakels, welke meer dan genoeg daartoe waren. Nadat het bovenverhaalde, even naar het bevel en patroon, welke God Mozes gegeven had, volmaakt was, zo is de tabernakel opgericht, gezalfd, en met de heerlijkheid Gods vervuld geworden.\n\nDit boek is een historisch verhaal van hetgeen dat den Israëlieten is overkomen in den tijd van omtrent honderd en twee en veertig jaren, naar sommiger rekening.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "De namen en het getal der kinderen Israëls, die in Egypte kwamen, en hunne vermenigvuldiging, vers 1, enz. hoe Farao poogt hen te onderdrukken, maar tevergeefs, 9. Farao beveelt de vroedvrouwen alle knechtjes te doden, zo haast als zij zouden geboren zijn, 15. Maar zij behouden ze in het leven, 17. God zegent de vroedvrouwen, 21. Farao gebiedt alle knechtjes te verdrenken, 22.",
             "verses": [
                 {
                     "verse": 1,
@@ -320,6 +322,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Mozes geboren, en in een kist van biezen in de rivier gelegd, vers 1, enz. hij wordt gevonden, en bij Farao's dochter opgebracht, 5. ziende zijne broederen verongelijkt, slaat hij een Egyptenaar dood, 11. Dit verwijt hem een Israëliet, 13. hij vlucht naar Midian, 15. daar verlost hij Jethro's dochteren van het geweld der herderen, 16. hij dient bij Jethro, en trouwt zijn dochter Zippora, 21. die baart hem Gersom, 22. God verhoort het geroep der Israëlieten, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -707,6 +710,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Mozes hoedt Jethro's kudde, vers 1, enz. God verschijnt hem in een brandenden braambos, 2. En zendt hem om Israël te verlossen, 9. De naam Gods wordt hem te kennen gegeven, 14. Wat Mozes tot de Israëlieten spreken zou, 15. En ook tot Farao, 18. Voorzegging van Farao's wederspannigheid, 19. en de plagen van Egypte, 20. uittocht der Israëlieten met groten rijkdom, 21.",
             "verses": [
                 {
                     "verse": 1,
@@ -1045,6 +1049,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Mozes wordt versterkt door het veranderen zijns stafs in een slang, vers 1, enz. en door de melaatsheid zijner hand, 6. Ook door het veranderen des waters in bloed, 9. Mozes maakt zwarigheid om tot Farao te gaan, 10. Daarover zich God vertoornt, en geeft hem Aäron tot zijn taalman, 14. Jethro geeft Mozes verlof om naar Egypte te gaan, 18. De HEERE zegt Mozes, wat hij doen en spreken zou tot Farao, 21. De HEERE wilde Mozes op den weg doden, 24. Zippora besnijdt haar zoon, 25. God zendt Aäron Mozes in het gemoet, 27. Zij beiden openen den Israëlieten hun last, 29. en worden geloofd, 31.",
             "verses": [
                 {
                     "verse": 1,
@@ -1434,6 +1439,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Mozes en Aäron dienen Farao aan, wat God hun te zeggen bevolen had, vers 1, enz. hij wederstaat ze, en bekijft ze, 4. Der Israëlieten lasten worden verzwaard, 5. Zij murmureren tegen Mozes en Aäron, 20. Mozes klaagt het God, 22. God belooft hen te verlossen, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -1704,6 +1710,7 @@
         },
         {
             "chapter": 6,
+            "summary": "God versterkt Mozes door het verhalen zijns naams, en zijns verbonds met de vaderen opgericht, vers 1, enz. God belooft dat hij zijn volk verlossen zal, 7. Maar zij horen niet naar Mozes, 8. God zendt Mozes wederom tot Farao, daar hij onwillig toe is, 10. Het geslachtsregister van Ruben, 13. Van Simeon, 14. Van Levi, 15. En zijner kinderen, tot Aäron en Mozes toe, 17. en anderer meer, 20. Aärons huwelijk, en kinderen, 22. en kindskinderen, 23. De zending van Aäron en Mozes aan Farao, wordt wederom verhaald, 25. alsook Mozes' onwilligheid, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -2060,6 +2067,7 @@
         },
         {
             "chapter": 7,
+            "summary": "Mozes en Aäron worden van God gesterkt om tot Farao te gaan, vers 1, enz. wiens hart verhard wordt, 3. Mozes' en Aärons ouderdom, toen zij tot Farao gezonden werden, 7. Aärons staf wordt in een draak veranderd, 10. de tovenaars doen dergelijke, 11. Farao blijft verhard, 14. Mozes wordt wederom tot hem gezonden, 15. De wateren van Egypte worden in bloed veranderd, 19. daarvan de vissen sterven, 21. De tovenaars doen dergelijke, 22.",
             "verses": [
                 {
                     "verse": 1,
@@ -2379,6 +2387,7 @@
         },
         {
             "chapter": 8,
+            "summary": "God dreigt Farao met vorsen te plagen, indien hij Israël niet wil trekken laten, vers 1, enz. Aäron strekt zijne hand uit, en daar komen vorsen over het ganse land van Egypte, 5. De tovenaars doen dergelijke, 7. Farao roept Mozes en Aäron, en belooft, zo de HEERE de vorsen van hem neemt, dat hij Israël wil trekken laten, 8. Maar hij houdt zijn belofte niet, 15. De derde plaag komt over Egypte, het stof wordt in luizen veranderd, 16. De tovenaars kunnen dit niet doen, 18. Doch Farao blijft verhard, 19. De vierde plaag komt, te weten, een vermenging van allerlei ongedierte, 21. Israël is hiervan vrij in Gosen, 22. Farao schijnt het volk te willen verlaten, 25. Mozes bidt God, en hij neemt dit ongedierte weg, 29. Farao blijft verhard, 32.",
             "verses": [
                 {
                     "verse": 1,
@@ -2795,6 +2804,7 @@
         },
         {
             "chapter": 9,
+            "summary": "God dreigt het vee der Egyptenaren te slaan door ene zware pestilentie, hetwelk de vijfde plaag is, 1, enz. Doch hij verschoont de Israëlieten, 4. Farao blijft verhard, 7. De zesde plaag, t.w. zweren, over mensen en beesten, 8. zodat de tovenaars voor Mozes niet staan konden, 11. Nog blijft Farao verhard, 12. God dreigt hem nog zwaarder te plagen, 13. De zevende plaag, t.w. hagel en vuur, 18. Alleen werd het land Gosen verschoond, 26. Farao bekent zijne zonde, en Mozes bidt voor hem, 27. De plaag houdt op, 33. Farao blijft verhard, 34.",
             "verses": [
                 {
                     "verse": 1,
@@ -3162,6 +3172,7 @@
         },
         {
             "chapter": 10,
+            "summary": "God geeft Mozes te kennen, waarom hij Farao's en zijner knechten harten verhard heeft, vers 1, enz. en dreigt ze met sprinkhanen, 4. Farao's knechten vermanen hem, dat hij de Israëlieten trekken late, 7. Hij gelaat zich alsof hij het wilde doen, 8. Maar hij verandert van zin, 10. De achtste plaag, te weten, de sprinkhanen komen over Egypte, 12. Farao bekent zijne zonde, 16. Begeert dat Mozes voor hem bidde, 17. Hetwelk Mozes doet, 18. De sprinkhanen worden weggenomen, 19. maar Farao blijft verhard, 20. De negende plaag, te weten, duisternis, komt over Egypte, 21. Farao wil Israël trekken laten, maar zonder vee, 24. Mozes wil niet een klauw achterlaten, 25. Farao blijft verhard, 27. en verbiedt Mozes bij lijfstraf zijn aangezicht weder te zien, 28. Het is ook alzo geschied, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -3530,6 +3541,7 @@
         },
         {
             "chapter": 11,
+            "summary": "God beveelt de Israëlieten gouden en zilveren vaten van hunne naburen te eisen, vers 1, enz. Mozes dreigt Farao met de dood van alle eerstgeborenen, 4. En voorzegt dat het bij de Israëlieten alles stil en in vrede zou zijn, 7. Farao's hart blijft verhard, 9.",
             "verses": [
                 {
                     "verse": 1,
@@ -3755,6 +3767,7 @@
         },
         {
             "chapter": 12,
+            "summary": "God beveelt de Israëlieten, dat de maand in dewelke zij uit Egypte gaan, hun de eerste maand des jaars zij, vers 1, enz. Hun wordt bevolen een onbevlekt lam uit te kiezen tot een paaslam, 3. hoe zij het eten moesten, 11. Zij moesten zeven dagen lang ongezuurd brood eten, 15. Met het bloed des lams moesten zij de posten der deuren besprengen, 22. Al de eerstgeborenen van Egypte worden verslagen, 29. Farao drijft de Israëlieten te lande uit, 31. Zij beroven de Egyptenaars, 35. Zij komen te Sukkoth, sterk zijnde 600000 man, 37. Hoe lang zij in Egypte gewoond hebben, 40. Manier van het paaslam te eten, en wie het mochten eten, 43. Al de kinderen Israëls doen gelijk hun de HEERE geboden had, 50.",
             "verses": [
                 {
                     "verse": 1,
@@ -4561,6 +4574,7 @@
         },
         {
             "chapter": 13,
+            "summary": "God beveelt dat men hem alle eerstgeborenen zal heiligen, vers 1, enz. dat men gedenken zal aan den dag des uittochts uit Egypte, 3. Dat men het feest des ongezuurden broods in het land Kanaän houden zou, 6. En dat zij hunnen kinderen de oorzaak daarvan zouden zeggen, 8. Dat men den HEERE de eerstelingen der beesten zou afzonderen, 12. Dat zij gedenktekenen maken zouden, 16. Wat weg hen God in de woestijn geleid heeft, 17. Zij nemen Jozefs beenderen mede uit Egypte, 19. Israël legert zich te Etham, 20. God geleidt ze met een wolk- en vuurkolom, 21.",
             "verses": [
                 {
                     "verse": 1,
@@ -4893,6 +4907,7 @@
         },
         {
             "chapter": 14,
+            "summary": "God wijst de Israëlieten den weg dien zij zullen ingaan, vers 1, enz. Farao vervolgt ze, 5. Zij zijn zeer vervaard als zij dat horen, en zij murmureren, 10. Mozes troost ze en versterkt ze, 13. De Engel des HEEREN wijst hun den weg met de wolkkolom, 19. Mozes deelt de zee van malkander, 21. De kinderen Israëls gaan droogvoets daardoor, 22. De Egyptenaars volgen ze, 23. God beveelt Mozes zijn hand weder over de zee te strekken, 26. Die wederkerende, Farao met al de zijnen verdrenkt, 27. Alzo dat er niet een van hen overig bleef, 28.",
             "verses": [
                 {
                     "verse": 1,
@@ -5332,6 +5347,7 @@
         },
         {
             "chapter": 15,
+            "summary": "De lofzang van Mozes en der kinderen Israëls, voor hunne verlossing, en Farao's ondergang in de Rode Zee, vers 1, enz. Mirjam en de Israëlitische vrouwen antwoorden daarop, ook God den HEERE lovende voor deze verlossing, 20. In de woestijn komen zij te Sur, daar zij geen drinkbaar water vinden, 22. Te Mara vinden zij bitter water, 23. Het volk murmureert, 24. Mozes wordt een boom gewezen, die het water zoet maakt, 25. De HEERE geeft hun wetten, en doet hun vaderlijke beloften, 26. Te Elim vinden zij twaalf waterputten, en zeventig palmbomen, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -5748,6 +5764,7 @@
         },
         {
             "chapter": 16,
+            "summary": "De kinderen Israëls komen in de woestijn Sin, vers 1, enz. Zij murmureren omdat zij geen brood hebben, 2. God belooft en geeft hun brood uit den hemel, 4. En kwakkelen, 8. Het manna werd op den sabbat niet gevonden, 25. De Israëlieten noemen het Man; zijn gedaante, 31. Een gomer daarvan wordt bewaard voor de nakomelingen, 32. Hoe lang dat zij manna gegeten hebben, 35. Wat een gomer is, 36.",
             "verses": [
                 {
                     "verse": 1,
@@ -6298,6 +6315,7 @@
         },
         {
             "chapter": 17,
+            "summary": "Het volk murmureert te Rafidim om water, vers 1, enz. Mozes tot den HEERE roepende, verkrijgt water uit den steen te Horeb, 4. De plaats wordt genoemd Massa en Meriba, 7. Amalek strijdt tegen Israël, 8. Zo lang als Mozes met opgeheven handen bidt, overwint Israël, 11. God beveelt Amalek uit te roeien, 14. Mozes bouwt een altaar, dat noemt hij de HEERE is mijn banier, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -6563,6 +6581,7 @@
         },
         {
             "chapter": 18,
+            "summary": "Jethro brengt Mozes zijn huisvrouw, en twee zonen, vers 1, enz. Mozes verhaalt Jethro wat de HEERE Israël gedaan heeft, 7. Jethro zegent God, en doet hem offerande, 10. Hij raadt Mozes, dat hij richters verordineren zou, om geringe zaken te oordelen, 13. Mozes volgt dezen raad, 24. Jethro verreist weder naar zijn land, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -6892,6 +6911,7 @@
         },
         {
             "chapter": 19,
+            "summary": "De Israëlieten komen in de woestijn Sinaï, in de derde maand nadat zij uit Egypte getrokken waren, vers 1, enz. Mozes klimt op tot God op dien berg, 3. Daar beveelt hem God wat hij den volke aandienen zal, 3. Het volk belooft de woorden Gods te gehoorzamen, hetwelk Mozes den HEERE wederom boodschapt, 8. Het volk wordt geheiligd tegen den derden dag, 10. het moest den berg niet genaken, 12. De schrikkelijke tegenwoordigheid Gods op den berg, 16. God spreekt met Mozes, 19. Den volke, 21. ja ook den priesteren, wordt wederom verboden den berg te naderen, totdat zij zich zouden geheiligd hebben, 22. Alleen Mozes en Aäron wordt bevolen op te klimmen tot den HEERE, 24. hetwelk zij doen, 25.",
             "verses": [
                 {
                     "verse": 1,
@@ -7317,6 +7337,7 @@
         },
         {
             "chapter": 20,
+            "summary": "God geeft Mozes de tien geboden op den berg Sinaï, vers 1, enz. Met donder, bliksem, geluid der bazuinen, enz. daarvan het volk verschrikte, 18. Mozes troost ze, 20. God verbiedt hun wel ernstelijk alle afgoderij, 23. Hoedanig altaar God wilde dat men hem zou bouwen, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -7715,6 +7736,7 @@
         },
         {
             "chapter": 21,
+            "summary": "Wetten de lijfeigene knechten aangaande, vers 1, enz. Knechten die het oor is doorgeboord, 5. Rechten voor lijfeigene vrouwspersonen, 7. Van doodslagers, 12. Van mensendieven, 16. Van degenen die hunne ouders vloeken, 17. Van slagers, 18. Van degenen die ene zwangere vrouw kwetsen, 22. Van een huisheer die zijn knecht of maagd een oog, of tand uitstoot, 26. Van een stotigen os, 28. Van diegenen, die door het graven eens puts, huns naasten os beschadigen, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -8283,6 +8305,7 @@
         },
         {
             "chapter": 22,
+            "summary": "Van diefstal, vers 1, enz. van schade die iemands beest in eens anderen land doet, 5. van schade die door het vuur komt, 6. van schade aan goederen, die men heeft ontvangen te bewaren, 7. van schade aan enig geleend ding, 14. van een maagd die tot hoerdom verleid wordt, 16. van toverij, 18. van de onkuisheid met beesten, 19. van afgoderij, 20. dat men de vreemdelingen, weduwen, noch wezen niet beschadigen zal, 21. van woeker, 25. van verpanding der klederen, 26. van ering der overheid, 28. van de eerstelingen, 29. van het eten der verscheurde dieren, 31.",
             "verses": [
                 {
                     "verse": 1,
@@ -8787,6 +8810,7 @@
         },
         {
             "chapter": 23,
+            "summary": "Van vals gerucht en valse getuigenis, vers 1, enz. Men moet het recht niet buigen, 2. Men zal zijn vijand goed doen, 4. De richters mogen geen geschenken nemen, 8. noch de vreemdelingen onderdrukken, 9. van het zevende jaar, hetwelk een rustjaar zal zijn, 10. van den sabbatdag, 12. Men zal den naam van andere goden niet noemen, 13. van de drie hoge feesten des jaars, 14. Men mocht niet offeren met gezuurd brood, 18. God belooft den volke dat een Engel voor hen zou gaan, die zij moesten gehoorzamen, 20. Eer der vreemde goden wordt verboden, 23. God belooft die te zegenen die hem dienen, 25. Dat horzelen de vijanden der Israëlieten uitstoten zouden, 28. De landpalen van het land der Israëlieten, 31. hun wordt verboden een verbond met de heidenen of hunne goden te maken, 32. Ja die mochten in het land der Israëlieten niet wonen, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -9362,6 +9386,7 @@
         },
         {
             "chapter": 24,
+            "summary": "God beveelt Mozes, Aäron, Nadab, en Abihu, tot hem op den berg te komen, vers 1, enz. het volk belooft de wetten des HEEREN te gehoorzamen, 3. Mozes bouwt een altaar, en twaalf pilaren, 4. hij besprengt het altaar met het bloed der offeranden, 6. Mozes en de ouderlingen des volks zien den HEERE, 9. God belooft Mozes de twee stenen tafelen der wet te geven, 12. Aäron en Hur wordt middelerwijl de zorg over het volk bevolen, 14. God verschijnt op den berg Sinaï, als een verterend vuur, 16. Mozes blijft veertig dagen en veertig nachten op den berg, 18.",
             "verses": [
                 {
                     "verse": 1,
@@ -9653,6 +9678,7 @@
         },
         {
             "chapter": 25,
+            "summary": "De HEERE heet Mozes een gewillig hefoffer opnemen, om een heiligdom te maken, vers 1, enz. God geeft hem bevel hoe, en waarvan hij de ark maken zal, 10. Alsook het verzoendeksel, met de cherubim, 17. De tafel tot de toonbroden, en ander haar gereedschap, 23. Den gouden kandelaar, met zijn toebehoren, 31. Alles moest wezen naar het patroon dat Mozes op den berg gezien had, 40.",
             "verses": [
                 {
                     "verse": 1,
@@ -10214,6 +10240,7 @@
         },
         {
             "chapter": 26,
+            "summary": "God beveelt Mozes den tabernakel te maken van tien gordijnen, vers 1, enz. En een tent daarover van elf gordijnen van geitenhaar, van ramsvellen, en een deksel van dassenvellen, 7. De tabernakel moest zijn van sittimhout, 15. De voeten van zilver, 19. De richelen van sittimhout, 26. De voorhang van kunstelijk werk tussen het heilige, en het heilige der heiligen, 31. Het deksel aan de deur der tent, 36.",
             "verses": [
                 {
                     "verse": 1,
@@ -10688,6 +10715,7 @@
         },
         {
             "chapter": 27,
+            "summary": "Het koperen altaar ten brandoffer, met zijn gereedschap, vers 1, enz. Voorhof des tabernakels, 9. De maat des hofs, 18. Olie tot de lampen des luchters, die de priester alle dagen aanstak, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -10941,6 +10969,7 @@
         },
         {
             "chapter": 28,
+            "summary": "Aäron en zijne zonen worden tot het hogepriesterambt verordineerd, vers 1, enz. hunne heilige klederen, 2. De efod, 6. kunstelijken riem, 8. Twee sardonixstenen, op welke de namen der zonen Israëls gegraveerd waren, 9. De borstlap met twaalf stenen daarin, op welke de namen der twaalf zonen Israëls gegraveerd waren, 15. Gouden ketens aan de borstlap, 22. Item, gouden ringen daaraan, 23. De Urim en Thummim, 30. Mantel des efods, 31. De gouden plaat, daarin gegraveerd stond: De heiligheid des HEEREN, 36. De rok vol ogen, de hoed, de gordel: rokken der zonen Aärons, hunne riemen, en mutsen, en hunne linnen onderbroeken, 39, enz. Deze klederen moesten Aäron en zijne zonen aantrekken, als zij in het heilige dienen zouden, 41.",
             "verses": [
                 {
                     "verse": 1,
@@ -11459,6 +11488,7 @@
         },
         {
             "chapter": 29,
+            "summary": "Van de wijding Aärons en zijner zonen, vers 1, enz. hoe men den var des zondoffers offeren moest, 10. en den enen ram ten brandoffer, 15. Ook den anderen ram ter heiliging der priesteren, 19. Aäron en zijne zonen aten het vlees des rams daarmede zij ingewijd waren, 32. Het altaar moest zeven dagen lang ontzondigd worden, 36. Daar moesten dagelijks twee lammeren ten brandoffer geofferd worden, 38. God belooft den tabernakel, ook Aäron, en zijne zonen te heiligen, 44. en in het midden der kinderen Israëls te wonen, 45.",
             "verses": [
                 {
                     "verse": 1,
@@ -12053,6 +12083,7 @@
         },
         {
             "chapter": 30,
+            "summary": "God beveelt het reukaltaar te maken, vers 1, enz. daarop de hogepriester alle morgen reukwerk moest aansteken, 7. en eenmaal des jaars verzoening op de hoornen deszelven doen, 10. Al de kinderen Israëls moesten elk een halven sikkel geven tot verzoening hunner zielen, 12. Het koperen wasvat wordt bevolen te maken met zijn voet, en water daarin te doen, dat de priesteren dagelijks hunne handen en voeten daarin wiesen, 17. Hoe men de heilige zalfolie maken moest, 22. Wat men met dezelve zalven zou, 26. Niemand mocht dergelijke maken, 32. Het bereiden des reukwerks, 34. Hoe men het gebruiken moest, 36. Niemand mocht dergelijke voor zichzelven maken. 37.",
             "verses": [
                 {
                     "verse": 1,
@@ -12545,6 +12576,7 @@
         },
         {
             "chapter": 31,
+            "summary": "Bezaleël en Aholiab worden van God geroepen tot het maken van het werk des tabernakels, en der gereedschap deszelven, vers 1, enz. Het heiligen des sabbats wordt wederom bevolen, 12. Mozes ontvangt de twee tafelen der wet, 18.",
             "verses": [
                 {
                     "verse": 1,
@@ -12792,6 +12824,7 @@
         },
         {
             "chapter": 32,
+            "summary": "Het volk doet Aäron een gouden kalf maken, vers 1, enz. hetwelk zij offerande doen, 6. God geeft Mozes dit te kennen, en dreigt ze te verdelgen, 7. Mozes bidt voor hen, 11. en beweegt God tot genade, 14. Mozes komt van den berg met de twee stenen tafelen, 15. die hij in stukken breekt, horende en ziende de afgoderij des volks, 19. Hij verbrandt het kalf tot pulver, 20. Hoe zich Aäron ontschuldigt, 22. Mozes laat door de Levieten velen dergenen die deze afgoderij begaan hadden, doden, 25. Mozes bidt den HEERE, dat hij Israël deze zonde wille vergeven, of hem uit zijn boek delge, 32. God spaart het volk te dezer tijd, maar straft ze daarna, 34.",
             "verses": [
                 {
                     "verse": 1,
@@ -13374,6 +13407,7 @@
         },
         {
             "chapter": 33,
+            "summary": "De HEERE weigert met het volk te gaan, gelijk hij beloofd had, vers 1. enz. Het volk treurt hierover, en het legt zijn sieraad af, 4. Mozes doet den tabernakel buiten het leger brengen, 7. hij gaat daarin, en God spreekt met hem daarin, 9. Hij bidt den HEERE, dat hij hem zijn weg wijze, 12. en dat hij wille met het volk trekken, 15. God belooft het hem, 17. hij begeert Gods heerlijkheid te zien, 18. God belooft zijn naam overluid uit te roepen, 19. Maar zijn aangezicht kan niemand zien, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -13714,6 +13748,7 @@
         },
         {
             "chapter": 34,
+            "summary": "God beveelt Mozes twee stenen tafelen te houwen, daarin hij zijne wet wederom wilde schrijven, vers 1, enz. Met deze twee tafelen gaat Mozes op den berg, 4. De HEERE komt nederwaarts in een wolk, en roept zijn naam uit overluid, 5. Mozes bidt den HEERE, dat hij met hen wille gaan, 8. hetwelk hij belooft, en maakt een verbond met hen, en hij waarschuwt hen voor de afgoderij der Kanaänieten, en derzelver huwelijken, 10. het gebod van ongezuurde broden, en van de eerstgeborenen wordt vernieuwd, alsook van den sabbat, en andere feesten, 18. nog andere wetten, 26. nadat Mozes veertig dagen op den berg geweest was, zo komt hij nederwaarts met de twee tafelen, 28. zijn aangezicht glinstert, hetwelk hij bedekt, 29. hij geeft hen te kennen alles wat de HEERE met hem gesproken had op den berg Sinaï, 32. Mozes had een deksel op zijn aangezicht als hij met het volk sprak, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -14280,6 +14315,7 @@
         },
         {
             "chapter": 35,
+            "summary": "Mozes beveelt het volk wederom, den sabbat te vieren, vers 1, enz. Dat het een vrijwillig hefoffer den HEERE brengen zou, van goud, zilver, en koper, tot den tabernakel, en gereedschap deszelven, 4. Mannen en vrouwen brengen hunne juwelen, en andere dingen daartoe, 20. De kloeke vrouwen spinnen de stof, 25. De oversten brengen kostelijke stenen en specerijen, 27. Bezaleël en Aholiab zijn de mannen die God den geest der wijsheid heeft gegeven, om dit werk te maken, 30.",
             "verses": [
                 {
                     "verse": 1,
@@ -14738,6 +14774,7 @@
         },
         {
             "chapter": 36,
+            "summary": "De stof die van de kinderen Israëls ten hefoffer tot making des tabernakels gebracht was, wordt Bezaleël en Aholiab behandigd, vers 1, enz. Den volke wordt verboden meer te brengen, 5. De werkmeesters maken alles wat tot den tabernakel gehoort, als gordijnen met cherubim, 8. De gordijnen van geitenhaar, 14. De deksels van ramsvellen, en dassenvellen, 19. de berderen, hunne houvasten, en de richelen, den voorhang, 20. enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -15170,6 +15207,7 @@
         },
         {
             "chapter": 37,
+            "summary": "Bezaleël maakt de ark van sittimhout, vers 1, enz. en het verzoendeksel van louter goud, 6. Ook twee cherubim van goud, 7. De tafel, met het gereedschap daartoe, 10. Den kandelaar, met de lampen, en ander gereedschap, 17. het reukaltaar, 25. de zalfolie, enz. en het reukwerk, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -15457,6 +15495,7 @@
         },
         {
             "chapter": 38,
+            "summary": "Het altaar ten brandoffer wordt gemaakt van sittimhout, vers 1, enz. Alsook het gereedschap deszelven, 3. het koperen wasvat, met den voet, 8. de voorhof en behangsels, 9. de koperen nagelen, 20. Bezaleël en Aholiab bereiden alles, 22. De somma van hetgeen dat het volk gebracht heeft, zo aan goud, en zilver, als aan koper, en hetgeen dat daarvan gemaakt is, 24, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -15617,6 +15656,7 @@
         },
         {
             "chapter": 39,
+            "summary": "De ambtsklederen, en de heilige klederen der priesteren worden gemaakt, vers 1, enz. De efod, 2. De borstlap, 8. met de twaalf stenen daarin, 10. de ketenen, en ringen deszelven, 15. de mantel des efods, met granaatappelen, en schellen aan de zomen deszelven, 22. De rokken van fijn linnen, de hoed en gordel, enz. 27. Item de plaat der kroon, 30. Al het werk wordt voleind, 32. en het is tot Mozes gebracht, 33. Als Mozes zag, dat het naar het bevel Gods gemaakt was, zo heeft hij ze gezegend, 43.",
             "verses": [
                 {
                     "verse": 1,
@@ -15973,6 +16013,7 @@
         },
         {
             "chapter": 40,
+            "summary": "God beveelt Mozes den tabernakel op te richten, vers 1. en alle ding in orde te schikken, 4. en den voorhof daar rondom te stellen, 8. Item den tabernakel met al het gereedschap, ook het altaar, en het wasvat met olie te zalven, 9. Aäron en zijne zonen te wassen, kleden, zalven, en te heiligen, 12. Mozes doet dit alles, 16. Hij brengt de ark in den tabernakel, 21. en zet de tafel, 22. den kandelaar, 24. het gouden altaar, 26. en koperen altaar, 29. en het wasvat, 30. Hij richt ook den voorhof op, en alzo voleindde hij het gehele werk, 33. Ene wolk bedekt den tabernakel, en Gods heerlijkheid vervult denzelven, 34. Dewelke was op den tabernakel bij dag, en het vuur bij nacht, 38.",
             "verses": [
                 {
                     "verse": 1,

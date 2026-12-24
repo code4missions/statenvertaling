@@ -5,9 +5,11 @@
         "testament": "NT",
         "order": 64
     },
+    "intro": "1 De apostel na het opschrift en de groetenis, 3 prijst zeer de godzaligheid van Gajus, aan welken hij dezen zendbrief schrijft. 4 waarover hij zich ook verblijdt. 5 en voornamelijk prijst hij zijne herbergzaamheid tegen de broeders, die om des Evangelies wil in vreemde landen moeten reizen. 6 en vermaant hem daarin te volharden. 9 Klaagt over enen Diotrefes, dat hij de meester zocht te maken in de gemeente, den apostel lasterde, en verhinderde dat zulke broeders niet ontvangen werden. 11 Vermaant Gajus dat kwaad exempel niet te volgen. 12 en recommandeert hem enen Demetrius, dien hij goede getuigenis geeft. 13 Besluit met verklaring waarom hij genen langeren brief aan hem schreef. 15 en met onderlinge groetenissen.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": null,
             "verses": [
                 {
                     "verse": 1,

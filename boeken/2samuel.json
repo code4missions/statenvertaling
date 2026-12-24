@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 10
     },
+    "intro": "In dit boek zijn beschreven de geschiedenissen, na Sauls dood, onder de koninklijke regering van David. En wordt daarin aan de ene zijde zeer levendig voor ogen gesteld de onbegrijpelijke genade en weldadigheid Gods aan David bewezen, niet alleen in het tijdelijke en lichamelijke, mits dat hij hem tot troost zijns volks, na veel lijdens, door zijne goddelijke bestiering, tot het koninklijke ambt, eerst over Juda, daarna over gans Israël heeft verheven, en voorts met menigte van zonen begaafd, item met kloeke officieren, en vele dappere krijgshelden ondersteund, hem met heroïeke dapperheid versierd, zijn koninkrijk bevestigd, vermeerderd en uitgebreid, en hem zeer vele en wonderlijke victoriën tegen al zijne uitlandse en inlandse vijanden verleend heeft: Maar inzonderheid ook in het geestelijke en eeuwige: hem regerende door den Geest des geloofs en der kindschap, der profetie, uitnemende godsdienstigheid en godvruchtigheid, wijsheid, rechtvaardigheid, goedertierenheid, nederigheid, lijdzaamheid, en andere zeer loffelijke deugden, die doorgaans in zijne actiën en regering gebleken zijn: doende hem daarenboven (bij occasie, dat hij God een huis wilde bouwen) die uitermate heerlijke beloften van het geestelijk, hemels, en eeuwig koninkrijk des Messias, onzes Heeren en Zaligmakers Jezus Christus, die uit zijnen zade (naar den vleze) zou voortkomen, en tot wiens voorbeeld God hem, mitsgaders zijnen zoon en successeur Salomo, gesteld heeft.\n\nDaarentegen worden aan de andere zijde ook niet verzwegen, maar wel omstandiglijk beschreven de zware zonden, met dewelke deze voortreffelijke knecht en man Gods, zich somtijds tegen zijnen weldadigen God, door de verleiding des satans en zwakheid zijns vleses, verlopen heeft, specialijk in de zaak van Uria den Hethiet, en die hoogmoedige telling des volks: waarover hij wel met hartelijk leedwezen van God is begenadigd, doch evenwel met scherpe roeden, tot zijn eigen en der kerk beste, getuchtigd: als, met groot verdriet en hartzeer, dat hij aan zijn kinderen, vrouwen, en onderdanen heeft moeten beleven, en bijzonderlijk met die gruwelijke en zeer perikeleuze conspiratie en rebellie zijns zoons Absaloms, voor welken hij in zijne oude dagen heeft moeten vluchten. Hoewel hem de HEERE in deze en alle andere noden nooit heeft verlaten, noch van zijn aangezicht verstoten, ja zelfs met een heilig vertrouwen en geduld gesterkt, en altijd ene goede uitkomst verleend. Tot een klaar bewijs, dat hij een getrouw en heilig God is, die niettegenstaande de menigvuldige gebreken en onwaardigheid zijner kinderen, zijn genadeverbond getrouwelijk onderhoudt, maar ondertussen hunne zonden geenszins billijkt noch voor goed kent. Dit boek begrijpt de historie van omtrent veertig jaren, kap. 5 vers 4. Namelijk, van het begin des koninkrijks Davids, tot aan het einde van dien, alzo de laatste conspiratie zijns zoons Adonia, mitsgaders zijn dood, in dit boek niet zijn beschreven, maar in het begin van het volgende eerste boek der Koningen.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "David te Ziklag zijnde, ontvangt de tijding van Sauls en Jonathans dood, vers 1, enz. Waarover hij met de zijnen rouw bedrijft, 11. En laat den bode, die zich roemde Saul gedood te hebben, ombrengen, 13. Davids klaaglied over Saul en Jonathan, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -425,6 +427,7 @@
         },
         {
             "chapter": 2,
+            "summary": "David trekt op Gods bevel, met zijn huis en volk, naar Hebron, vers 1, enz. Alwaar hem die van Juda tot hun koning zalven, 4. Hij prijst en troost de burgeren van Jabes in Gilead, omdat zij Saul begraven hadden, 5. Abner daartegen maakt Isboseth Sauls zoon, koning over Israël, 8. en voert zijn krijgsvolk uit tegen Davids volk bij Gibeon, 12. Alwaar hij na een schrikkelijk en bloedig gevecht van vier en twintig jonge helden, van Joab in de vlucht wordt geslagen, 17. Asahel jaagt hem na, en wordt van hem doorstoken, 19. Abner en Joab scheiden eindelijk weder van malkander, 26. Asahel wordt begraven, 32.",
             "verses": [
                 {
                     "verse": 1,
@@ -894,6 +897,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Krijg tussen den huize Sauls en den huize Davids. vers 1. Register van Davids zonen, die hem te Hebron geboren zijn, 2. Abner zijnde van groot aanzien in Sauls huis, wordt op Isboseth vanwege zeker verwijt, vertoornd, en handelt met David om akkoord, 6. brengt Michal, Sauls dochter, weder tot David, volgens zijne begeerte, 13. En met de oudsten van Israël gesproken hebbende, bezoekt David te Hebron, accordeert met hem in vriendschap, en vertrekt in vrede, 17. Joab van buiten komende, en dit vernemende, beschuldigt David daarover, achterhaalt Abner buiten Davids weten, en vermoordt hem verraderlijk, 22. Waarover David zeer wordt gestoord, verklaart openlijk zijne onschuld, doet Abner ene statelijke begrafenis, roemt zijne dapperheid, weeklaagt over hem, en verontschuldigt zich, dat hij de auteuren dezes moords nu niet straft, 28.",
             "verses": [
                 {
                     "verse": 1,
@@ -1554,6 +1558,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Isboseth en de zijnen worden door Abners dood verbaasd, vers 1. Twee kapiteinen vermoorden Isboseth, en brengen zijn hoofd tot David, 2. die ze laat ombrengen en ophangen, maar Isboseths hoofd begraven, 9.",
             "verses": [
                 {
                     "verse": 1,
@@ -1790,6 +1795,7 @@
         },
         {
             "chapter": 5,
+            "summary": "David wordt tot koning gezalfd over gans Israël, vers 1, enz. De jaren zijner regering te Hebron en Jeruzalem, 4. Hij wint de burcht Sion, en woont aldaar, 6. Hiram maakt vriendschap met hem, en zendt hem hout en werklieden om een huis te bouwen, 11. David neemt meer wijven, en krijgt meer kinderen, 13. De Filistijnen trekken op tegen hem, en worden tweemaal van hem geslagen, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -2310,6 +2316,7 @@
         },
         {
             "chapter": 6,
+            "summary": "David haalt de ark des verbonds met veel volks en grote vreugde uit den huize Abinadabs, vers 1, enz. Uza, de ark vermetelijk aangrijpende, wordt van God gedood, 6. Waarover David bedroefd zijnde, laat de ark zetten in den huize Obed-Edoms, 8. Haalt ze naderhand zeer feestelijk vandaar, huppelt voor dezelve, en wordt daarom van Michal veracht, 12. Hij laat de ark stellen aan hare plaats, offert Gode, zegent en begift het volk, 17. wordt van Michal bespot, en verdedigt zich met een heiligen ijver tegen haar, 20. Michals onvruchtbaarheid, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -2748,6 +2755,7 @@
         },
         {
             "chapter": 7,
+            "summary": "David tot rust gekomen zijnde, wil den HEERE een huis bouwen, hetwelk de profeet Nathan prijst, vers 1, enz. maar God laat het David door denzelven profeet terstond verbieden, met verhaal van de grote weldaden aan hem tevoren bewezen, en belofte van groter toekomstige, te weten, een zoon Salomo, die Gode een huis zou bouwen, en van den Messias, die uit zijnen zade, naar den vleze, zou voortkomen, 4. Waarover David zeer verwonderd en verheugd zijnde, doet den HEERE ene zeer hartelijke dankzegging, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -3267,6 +3275,7 @@
         },
         {
             "chapter": 8,
+            "summary": "David brengt de Filistijnen onder, vers 1. mitsgaders de Moabieten, 2. Slaat ook Hadadezer koning van Zoba, 3. en de Syriërs van Damaskus, die hem te hulp kwamen, 5. legt garnizoen in Syrië van Damaskus, 6. wordt van den koning Thoï met treffelijke geschenken vereerd, die hij, met groten buit, den HEERE heiligt, 10. Slaat de Edomieten, en legt garnizoen in hun land, 13. Verhaal van Davids regering, en de voornaamste officieren, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -3588,6 +3597,7 @@
         },
         {
             "chapter": 9,
+            "summary": "David, gedenkende aan zijne beloften, die hij Jonathan gedaan had, doet deszelfs zoon Mefiboseth zoeken en tot zich brengen, vers 1, enz. Geeft hem al Sauls goed, en stelt Ziba daarover tot regent, maar neemt Mefiboseth aan zijne tafel, 7.",
             "verses": [
                 {
                     "verse": 1,
@@ -3774,6 +3784,7 @@
         },
         {
             "chapter": 10,
+            "summary": "David zendt gezanten tot den koning der Ammonieten, met aanbieding van zijne gunst, vers 1, 2. Maar dezelve koning handelt de gezanten schandelijk, 3. en vergadert een groot krijgsheir tegen David, 6. waartegen David Joab en Abisaï uitzendt, die de Ammonieten en Syriërs (die hun te hulp waren gekomen) slaan, en keren weder naar Jeruzalem, 7. De Syriërs zich weder tegen David vergaderende, worden van hem geslagen en ten onder gebracht, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -4074,6 +4085,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Terwijl Joab, door Davids last, de stad Rabba belegert, vers 1. begaat David te huis overspel met Bathseba, 2. en verstaande, dat zij zwanger was geworden, ontbiedt hij haar man Uria uit het leger, om zijne schande te bedekken, 5. hetwelk niet gelukkende, zendt hij Uria weder naar het leger met een brief aan Joab, dien hij belast te beschikken, dat Uria door vijands hand omkome, 9. welks alzo geschied, en van Joab aan David ontboden zijnde, trouwt David deze Bathseba, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -4479,6 +4491,7 @@
         },
         {
             "chapter": 12,
+            "summary": "De profeet Nathan stelt David, door Gods bevel, zijne grove zonden voor ogen door ene gelijkenis, met scherpe bestraffing zijner ondankbaarheid, en dreiging van zware straffen, vers 1, enz. David bekent zijne zonden, die hem God ook vergeeft, doch met een bijvoegsel van scherpe kastijding, 13. David smeekt en vast strengelijk voor dat krank kindeken, terwijl het nog leeft, maar is goeds moeds als het dood was, 15. Waarvan hij, gevraagd zijnde, reden geeft, 21. Bekomt daarna uit Bathseba den beloofden zoon, Salomo, die Jedidja genoemd wordt, 24. David wint Rabba, en straft de Ammonieten zwaarlijk, 26.",
             "verses": [
                 {
                     "verse": 1,
@@ -4991,6 +5004,7 @@
         },
         {
             "chapter": 13,
+            "summary": "Amnon bemint zijne zuster Thamar, en verkracht ze, door hulp van Jonadabs arglistigen raad, maar verstoot ze terstond weder, vers 1, enz. Hetwelk Absalom, Thamars volle broeder, na verloop van twee jaren bitterlijk wreekt, doende zijn broeder Amnon vermoorden, 23. Deze zaken ontstellen en bedroeven David zeer, 21, 36. Absalom vlucht naar Gesur, 37.",
             "verses": [
                 {
                     "verse": 1,
@@ -5550,6 +5564,7 @@
         },
         {
             "chapter": 14,
+            "summary": "Joab brengt Absalom, door middel van ene kloeke Thekoïtische vrouw, weder in genade bij David, vers 1, enz. die Joab consent geeft Absalom weder te halen, maar wil niet toestaan dat hij onder zijne ogen kome, 21. Absaloms schoonheid, lang haar, en kinderen, 25. Hij dwingt eindelijk Joab voor hem te verkrijgen, dat hij bij zijn vader mag komen, gelijk geschiedt, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -6101,6 +6116,7 @@
         },
         {
             "chapter": 15,
+            "summary": "Absalom, de harten des volks door listige praktijken gestolen hebbende, vers 1, enz. gaat onder schijn van ene gelofte, met zijns vaders oorlof, naar Hebron, maar maakt aldaar, met Achitofels hulp, ene grote conspiratie, zich opwerpende voor koning, 7. David zulks horende, vlucht in haast met zijn volk uit Jeruzalem, latende daar alleenlijk sommige zijner bijwijven, 13.",
             "verses": [
                 {
                     "verse": 1,
@@ -6647,6 +6663,7 @@
         },
         {
             "chapter": 16,
+            "summary": "Ziba verkrijgt van David, door presenten en vals aangeven, al zijns heren Mefiboseths goed, vers 1, enz. Simeï hoont en vloekt David, 5. Abisaï wil het wreken, maar David neemt het zeer geduldiglijk op, 9. Absalom komt met Achitofel te Jeruzalem, 15. Husai voegt zich kloekelijk bij Absalom, 16. Absalom beslaapt zijns vaders bijwijven in het openbaar, naar den raad van Achitofel, 20. die te dien tijd hoog geacht was, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -7031,6 +7048,7 @@
         },
         {
             "chapter": 17,
+            "summary": "Achitofels raad, van David in der haast te overvallen, wordt door Gods beschikking verworpen, en Husai's raad gevolgd, vers 1, enz. Husai laat David zulks weten, en raadt hem terstond voort te trekken, 15. Alzo passeert David de Jordaan, 22. Den Achitofel verdriet dit zo zeer, dat hij zichzelven verhangt, 23. David komt te Mahanaïm, en Absalom trekt over de Jordaan, makende Amasa tot krijgsoverste, 24. Davids goede vrienden verzorgen hem te Mahanaïm met allerhande nooddruft, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -7483,6 +7501,7 @@
         },
         {
             "chapter": 18,
+            "summary": "David monstert zijn volk, en stelt orde op den strijd, maar blijft zelf, op des volks begeren, te Mahanaïm, vers 1, enz. geeft bevel van Absalom te verschonen, 5. Absaloms volk wordt geslagen, en Absalom zelf, hangende met zijn lang haar aan een eik, van Joab doorstoken, en voorts in een kuil geworpen, met een groten steenhoop daarop, 7. Van Absaloms pilaar, dien hij in zijn leven tot zijner gedachtenis had doen oprichten, 18. Ahimaäz en Cuschi brengen David tijding, 19. die groten rouw bedrijft over Absalom, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -7937,6 +7956,7 @@
         },
         {
             "chapter": 19,
+            "summary": "Joab beweegt David door harde dreigementen, dat hij zijn rouw over Absalom verlaat, en zich den volke vertoont, vers 1, enz. David wordt weder in zijn koninkrijk gesteld, en maakt Amasa krijgsoverste in Joabs plaats, 13. Simeï bidt David om genade en verkrijgt ze, 16. David geeft Mefiboseth, op vertoog zijner onschuld, de helft van zijn goed weder, 24. wil den goeden ouden Barzillai met zich te hove nemen, maar, alzo hij het excuseert, neemt hij zijn zoon Chimham mede in zijne plaats, 31. De andere stammen twisten met die van Juda, vanwege hunne haastigheid in het wederbrengen, en geleiden des konings, 41.",
             "verses": [
                 {
                     "verse": 1,
@@ -8651,6 +8671,7 @@
         },
         {
             "chapter": 20,
+            "summary": "De heilloze Seba maakt Israël, bij occasie van dezen twist, oproerig en afvallig van David, vers 1. Hoe David met de bijwijven gehandeld heeft, die van Absalom misbruikt waren, 3. David zendt Amasa uit om Juda te vergaderen tegen Seba, 4. maar als deze wat te lang vertoefde, schikt hij Abisaï met krijgsvolk uit, 6. Amasa ontmoet hen onderweg, en wordt van Joab verraderlijk doorstoken, 8. Joab en Abisaï jagen Seba na, en belegeren hem in Abel Beth-Maächa, 13. alwaar de burgers door ener wijze vrouw raad, Seba den kop afhouwen, en tot Joab over den muur werpen, alzo wordt deze oproer en krijg geëindigd, 16. Register van de voornaamste ambtlieden, en bevelhebberen in Davids koninkrijk, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -9145,6 +9166,7 @@
         },
         {
             "chapter": 21,
+            "summary": "David vraagt God naar de oorzaak van den driejarigen honger, en verstaande dat het was, omdat Saul de Gibeonieten vervolgd en gedood had, levert hij den Gibeonieten, (doch verschonende den zoon Jonathans) volgens hunne begeerte, zeven personen van Sauls geslacht, die zij ophangen, vers 1, enz. Rizpa bewaart de dode lichamen, 10. David laat Sauls en Jonathans beenderen, mitsgaders de beenderen der opgehangenen, begraven in Sauls graf, 12. Verhaal van vier krijgen Davids tegen de Filistijnen, waarin vier Filistijnse reuzen van Davids helden verslagen zijn, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -9556,6 +9578,7 @@
         },
         {
             "chapter": 22,
+            "summary": "Een zeer heerlijk lof- en danklied Davids, waarin hij met alle kracht zijns geestes zijn God ten hoogste roemt, zeer levendig afmalende zijne uiterste noden en perikelen, daarin hij geweest is vanwege de bittere vervolging aller zijner vijanden, die hem ten onrechte gehaat en steeds naar zijn verderf getracht hebben: daarnevens met zeer hooggaande woorden beschrijvende, de onbegrijpelijke genade en almogende hand des HEEREN, die hem (zijnde onschuldig, en in alle oprechtigheid voor hem wandelende) zeer wonderbaarlijk altijd verlost, verhoogd, al zijne vijanden gedempt, en hem tot rust eindelijk gebracht heeft. Ondertussen wijst hij door den profetischen geest op het bestendig, eeuwig en onoverwinnelijk koninkrijk onzes Heilands Jezus Christus, wiens voorbeeld hij was, betuigende de toekomstige beroeping der heidenen tot de gehoorzaamheid en gemeenschap des Heeren Christus en zijner kerk.",
             "verses": [
                 {
                     "verse": 1,
@@ -10269,6 +10292,7 @@
         },
         {
             "chapter": 23,
+            "summary": "Laatste woorden Davids, waarin hij betuigt van zijne goddelijke beroeping tot het koninklijk en profetisch ambt, vers 1, 2. Profeteert van den Messias Jezus Christus, en de gelukzaligheid onder zijne regering, met bekentenis van de fouten zijns huizes, en ene belijdenis zijns vertrouwens op Gods eeuwig genadeverbond, 3, enz. Verkondigt eindelijk den goddelozen het eeuwig verderf, 6. Verhaal van Davids helden en hunne dapperheid, 8.",
             "verses": [
                 {
                     "verse": 1,
@@ -10776,6 +10800,7 @@
         },
         {
             "chapter": 24,
+            "summary": "Door een rechtvaardig oordeel Gods wordt David met hoogmoed aangedreven om het volk te tellen, vers 1, 2. Joab en anderen raden het hem af, maar tevergeefs, 3. Daarna gevoelt en bekent David zijne zonde, 10. God laat hem door den profeet Gad drie plagen voorstellen, om ene daaruit te verkiezen, 11. waarover hij zeer benauwd zijnde, de pestilentie verkiest, die een groot getal van den volke wegneemt, 14. God gebiedt den slaanden engel, dat hij ophoude, daarom ook David, den engel ziende, ootmoediglijk bidt, 16. Gad beveelt David van Gods wege, dat hij een altaar zal oprichten en offeren op den dorsvloer van Arauna, 18. David koopt den dorsvloer, en gereedschap tot de offerande, van Arauna, en offert aldaar: alzo houdt de plaag op, 19.",
             "verses": [
                 {
                     "verse": 1,

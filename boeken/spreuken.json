@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 20
     },
+    "intro": "Dit boek begrijpt zeer voortreffelijke, heilige, en leerlijke spreuken of sententiën, die de koning Salomo door ingeven des Heiligen Geestes (van welken hij met bijzondere wijsheid in Goddelijke en menselijke zaken begaafd was) heeft voortgebracht, en God heeft goedertierenlijk gewild, dat zij tot gemeen gebruik zijner kerk zouden worden beschreven en bewaard. De inhoud is, van de ware wijsheid, en vreze des HEEREN, met allerlei zeer beweeglijke vermaningen tot onzen schuldigen plicht, niet alleen tegen God, maar ook tegen onszelven, en onzen naaste, in wat staat of conditie iemand op aarde moge zijn gesteld, met belofte van dit tegenwoordige en het toekomende leven: Mitsgaders zeer getrouwe afmaningen en waarschuwingen voor alle zonden, ondeugden en gebreken, strijdig tegen de eerste en tweede tafel van Gods wet: bijzonderlijk voor hoererij en overspel. Zulks dat dit boek met recht gehouden is voor ene overvloeiende fontein van heilzaam onderwijs, in alles, wat tot een wijs, godzalig, en Gode aangenaam beleid onzes levens, handels en wandels, in alle gemene of bijzondere, private of publieke beroepingen, vereist wordt, en dienvolgens allen Christenen hogelijk behoort gerecommandeerd te zijn, verre boven alles, wat van heidense filosofen, of wereldwijze mensen, ooit van de wijsheid, van het opperste goed, item, van deugden en ondeugden, mag zijn geschreven. Belangende de samenstelling dezer spreuken, zo schijnt het dat Salomo zelf de spreuken, die na zijne leerrijke voorrede of inleiding der negen eerste kapittelen, (die vol zijn van lof der hemelse wijsheid in het gemeen, en in het bijzonder onzes Heeren Jezus Christus, die de eeuwige wijsheid, en het Woord des Vaders is) van het tiende kapittel tot het vijf en twintigste beschreven zijn, heeft bijeengebracht: en dat de volgende, van het vijf en twintigste tot aan het dertigste kapittel, door last van den vromen koning Hizkia (als hij het vervallen rijk herstelde) uit Salomo's eigene, of anderer heiliger mannen memoriën, zijn uitgeschreven en te zamen gesteld. In het dertigste kapittel zijn vervat de woorden van Agur. In het laatste, de leer van Salomo's moeder, die hij aangenomen, opgetekend, en Gods kerk tot gemene onderwijzing heeft nagelaten.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Van de nuttigheid dezer spreuken, vers 1, enz. plicht der kinderen tegen de ouders, 8. waarschuwing voor der goddelozen gezelschap, 10. de eeuwige Wijsheid zelve wordt ingevoerd, klagende over hare verachting, vermanende tot bekering, en dreigende allen ongehoorzamen het eeuwig verderf, en den gehoorzamen belovende ene vaste gelukzaligheid, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -609,6 +611,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Verscheiden beloften van grote nuttigheden, voor degenen die de ware wijsheid met ijver natrachten en verkrijgen: bijzonderlijk dat zij gestierd en bewaard zullen worden in den weg des levens, en behouden van het goddeloos gezelschap, dat den weg des verderfs ingaat.",
             "verses": [
                 {
                     "verse": 1,
@@ -995,6 +998,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Vermaan tot bewaring van de geboden der wijsheid, vers 1, enz. item, tot vertrouwen op God, en zijnen raad, met waarschuwing voor eigen wijsheid, 5. tot des HEEREN vreze, 7. tot milddadigheid aan des HEEREN dienaars, en armen, 9, 27. tot geduld in kastijding, 11. van de gelukzaligheid, die de wijsheid medebrengt, hare dierbaarheid, hoogwaardigheid, en grote nuttigheid, 13. kwade praktijken, 29. twistgierigheid, 30. onverduldigheid, 31. den vervloekten toestand der goddelozen, spotters, en zotten, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -1650,6 +1654,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Salomo (voorstellende zijn eigen exempel, hoe hij van zijne ouders daartoe onderwezen zij) vermaant weder met vele redenen tot lering van wijsheid, vers 1, enz. item tot vermijding van de paden der goddelozen, 14. tot bewaring van de woorden der wijsheid, 20. tot heiligheid des geestes en lichaams, in bestiering des harten, des monds, der ogen, en voeten, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -2116,6 +2121,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Vermaan tot studering der wijsheid, vers 1. ernstige waarschuwing voor onkuise vrouwen, 3. vermaning tot een tuchtig en vrolijk leven in den echten staat, 15. God ziet alles, vangt en verderft de goddelozen in hunne zonden, 21.",
             "verses": [
                 {
                     "verse": 1,
@@ -2525,6 +2531,7 @@
         },
         {
             "chapter": 6,
+            "summary": "Waarschuwing voor borgtocht, vers 1, enz. voor luiheid, met beschaming door het exempel der mieren, 6. voor het wezen en de gebaren eens deugniets, 12. zes, ja zeven dingen, die God haat, 16. Plicht der kinderen neffens het goed onderwijs hunner ouders, met schone beloften, 20. inzonderheid van bewaard te zullen zijn voor de hoerachtige overspelige vrouwen, die met hare schadelijke vruchten haar eigen en harer aanhangers onzalig einde, beschreven worden, 24. vergelijking van diefstal en overspel, 30.",
             "verses": [
                 {
                     "verse": 1,
@@ -3135,6 +3142,7 @@
         },
         {
             "chapter": 7,
+            "summary": "Salomo vermaant tot familiare, innerlijke, en sterke gemeenschap met de wijsheid, vers 1, enz. om bewaard te zijn voor de perikelen der onkuise vrouwen, 5. waarvan hij een bijzonder exempel voor ogen stelt, afbeeldende zeer levendig de kunstige praktijken ener overspeelster, en de verleiding eens dommen jongelings, met ernstige afmaning van zulke goddeloosheid, 6, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -3601,6 +3609,7 @@
         },
         {
             "chapter": 8,
+            "summary": "De eeuwige zelfstandige Wijsheid des Vaders (de Zoon Gods, onze Heere Jezus Christus) wordt hier ingevoerd, predikende tot alle soorten van mensen, openbaarlijk en klaarlijk, vers 1. van hare leer, 6. hoogwaardigheid, 10. natuur, 12. soevereine macht en heerschappij, 15. met verhaal van de gelukzaligheid dergenen die haar aannemen, 17. Item, van hare eeuwige Godheid, onbegrijpelijke geboorte uit den Vader en enigheid met hem, 22. van haar zaligmakend ambt, en gemeenzame openbaring aan de mensenkinderen, 31. vermanende tot gehoorzaamheid, met belofte van zaligheid, en waarschuwende voor ongehoorzaamheid, op pene van eeuwig verderf, 32.",
             "verses": [
                 {
                     "verse": 1,
@@ -4247,6 +4256,7 @@
         },
         {
             "chapter": 9,
+            "summary": "Hier wordt het genadewerk onzes Heeren Christus, die zijn volk door zijn Woord en Geest tot zijner (der opperste wijsheid) zalige gemeenschap beroept en brengt, voorgesteld onder de gelijkenis van de toebereiding ener maaltijd, en noding van gasten, vers 1, enz. met ene tegenstelling van den aard en de conditie der spotters, en der wijzen, 7. en ter contrarie het verleidig en verderfelijk werk des satans, onder de gelijkenis van ene zotte vrouw, (vijandin der opperste wijsheid) die ook hare gasten nodigt, maar tot hun eeuwig verderf, 13, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -4615,6 +4625,7 @@
         },
         {
             "chapter": 10,
+            "summary": "Van wijze en zotte kinderen, vers 1. onrechtvaardigen en rechtvaardigen rijkdom, en armoede, 2, 3, 15, 22. luiigheid en vlijtigheid, 4, 5, 26. zegen en gelukzaligheid der rechtvaardigen, en der goddelozen onheil, 6, 7, 16, 24, 25, 27, 28, 29, 30. wijsheid en dwaasheid in het spreken, 8, 10, 11, 13, 14, 19, 20, 21, 31, 32. oprechtigheid en verkeerdheid in wandel, 9. wenken der ogen, 10. haat en liefde, 12. tucht, 17. achterklap, 18. contrariën lust der zotten, en wijzen, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -5222,6 +5233,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Van valse waag, vers 1. hovaardij en nederigheid, 2. oprechtigheid en verkeerdheid in wandel, 3, 20. rijkdom der goddelozen, 4, 28. huichelij, 9. rechtvaardigen en goddelozen, 9, 10, 11, 18, 21, 23, 28, 30, 31. verachting des naasten, 12. achterklap, 13. raadslieden, 14. borgtocht, 15. ene goede en kwade vrouw, 16, 22. goedertierenheid en wreedheid, 17. milddadigheid en gierigheid, 24, 25, 26. goed en kwaad, 27. ongeregelde huishouding, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -5911,6 +5923,7 @@
         },
         {
             "chapter": 12,
+            "summary": "Tucht, vers 1. goede, rechtvaardige, oprechte, en goddeloze mensen, 2, 3, 5, 7, 10, 12, 21, 26. kloeke, en achteloze vrouw, 4. goed en kwaad, waar en vals spreken en getuigen, 6, 8, 13, 14, 17, 18, 22. zedigen, en pochhanzen, 9. vlijtigen en lediggangers of bedriegers, 11, 24, 27. toorn en roem der dwazen, en stilzwijgendheid der verstandigen, 16, 23. bekommernis en blijdschap des harten, 25. pad der gerechtigheid, 28.",
             "verses": [
                 {
                     "verse": 1,
@@ -6559,6 +6572,7 @@
         },
         {
             "chapter": 13,
+            "summary": "Tucht, vers 1, 18, 24. wijselijk en dwaselijk spreken, 2, 3, 5, 14. luiigheid en vlijtigheid, 4, 11, 23. oprechte, rechtvaardige, goede, en goddeloze mensen, 6, 9, 21, 22, 25. rijkdom en armoede, 7, 8. hovaardij en beradenheid, 10. hopen en begeren, 12, 19. verachting van Gods woord, en vreze zijns gebods, 13. goed verstand en kloekzinnigheid, 15, 16. trouwe en ontrouwe boden, 17. omgang met wijzen en zotten, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -7099,6 +7113,7 @@
         },
         {
             "chapter": 14,
+            "summary": "Wijze en dwaze vrouwen, vers 1. recht wandelen en afwijken, 2, 14. dwaze en wijze redenen, 3, 7. akkerbouw, 4. getuigen, 5, 25. spotters, 6. kloekzinnigheid, en slechtigheid, 8, 15, 18. schuldkenning, 9. droefenis en blijdschap des harten, 10, 13, 30. staat der goddelozen en vromen, 11, 32. eigen goeddunken, 12. voorzichtigheid en haastigen toorn, 16, 17, 29. kwaden moeten de goeden ontzien, 19. armoede en rijkdom, 20, 23, 24, 31. verachting des naasten, 21. kwaad en goed doen, 22. zuren arbeid en ijdel geklap, 23. vreze des HEEREN, 26, 27. heerlijkheid der koningen, 28. verdrukking, en liefde der armen, 31. wijsheid, 33. eer en schande eens volks, 34. konings knechten, 35.",
             "verses": [
                 {
                     "verse": 1,
@@ -7829,6 +7844,7 @@
         },
         {
             "chapter": 15,
+            "summary": "Wijze en dwaze redenen, vers 1, 2, 4, 7, 23, 26, 28. Gods alwetendheid, 3, 11. tucht, 5, 10, 12, 31, 32, 33. goed des rechtvaardigen en goddelozen, 6. godsdienst en wandel der goddelozen en vromen, 8, 9, 29. blijdschap en bekommernis, 13, 15. wijsheid en dwaasheid, 14, 21. vergenoegzaamheid met des HEEREN vreze, en liefde, 16, 17. toorn en lankmoedigheid, 18. luiigheid, 19. goede en kwade kinderen, 20. Raadslieden, 22. weg ten hemel, 24. hovaardij, en weduwen, 25. gedachten der goddelozen, 26. gierigheid, en geschenken, 27. goed gerucht, 30. vreze Gods en nederigheid, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -8481,6 +8497,7 @@
         },
         {
             "chapter": 16,
+            "summary": "God regeert de tong, den gang, en het lot, vers 1, 9, 33. eigen goeddunken, 2, 25. vertrouwen op God, 3, 20. het opperste einde van Gods werken, 4. hoogmoed, 5, 18, 19. verzoening, en Gods vreze, 6. bevreding der vijanden, 7. vergenoegzaamheid, 8. van koningen, 10, 12, 13, 14, 15. weegschaal, 11. dierbaarheid der wijsheid, 16. wandel der vromen, 17. Gods woord, 20. wijze redenen, 21, 22, 23, 24. arbeidzaamheid, 26. Deugnieten, verkeerden, en geweldenaars, 27, 28, 29, 30. grijzigheid, 31. lankmoedigheid, 32.",
             "verses": [
                 {
                     "verse": 1,
@@ -9254,6 +9271,7 @@
         },
         {
             "chapter": 17,
+            "summary": "Rust en twist, vers 1. kloeke knechten, 2. het proeven der harten, 3. leugentaal, vers 4, 7. bespotting der armen en ellendigen, 5. kindskinderen en vaders, 6. treffelijk spreken en zwijgen, 7, 27, 28. geschenken, 8, 23. den naaste vergeven, 9. Zotten, 10, 12, 16, 21, 24, 25, 28. wederspannigheid, 11. kwaad voor goed vergelden, 13. krakeligheid, 14, 19. vonnissen, 15, 26. vrienden, 17. borgtocht, 18. pracht, 19. verkeerdheid van hart en tong, 20. blijdschap en treurigheid des geestes, 22. gebaren der verstandigen, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -9876,6 +9894,7 @@
         },
         {
             "chapter": 18,
+            "summary": "Eenzaamheid tot onderzoek van wijsheid, vers 1. daartoe een zot geen lust heeft, 2. wijze redenen, 4. rechterambt, 5. zotte redenen, vers 6, 7. oorblazing, 8. traagheid in arbeid, 9. vertrouwen op God, 10. op rijkdom, 11. van hoogmoed en nederigheid, 12. onbedacht antwoord, 13. kloekmoedigheid en verslagenheid, 14. toenemen in wetenschap, 15. giften, 16. pleiten, 17. het lot, 18. geschillen tussen broederen, 19. vruchten der tong, 20, 21. goede vrouw, 22. woorden der armen en rijken, 23. vrienden, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -10409,6 +10428,7 @@
         },
         {
             "chapter": 19,
+            "summary": "Armen en rijken, vers 1, 4, 7, 22. onbedachtzaamheid, vers 2. zotheid, dwaasheid, spotternij, 1, 3, 10, 29. vrienden, 4. valse getuigen, leugentaal, 5, 9, 22, 28. prinsen en giften, 6. verstand en wijsheid, 8, 11, 20, 25. heersen eens knechts, 10. zachtmoedigheid, 11. konings genade en ongenade, 12. zotte zoon, 13, 26. kijfachtige, en verstandige vrouw, 13, 14. luiheid, 15, 24. godzaligheid en goddeloosheid, 16. milddadigheid aan armen, 17. tucht, 18, 20, 25, 27. toornigheid, 19. Gods raad, 21. ijdelen roem van weldadigheid, 22. vreze des HEEREN, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -11113,6 +11133,7 @@
         },
         {
             "chapter": 20,
+            "summary": "Misbruik des wijns, vers 1. koningen, vers 2, 8, 26, 28. twist, 3. luiheid, 4, 13. raad, 5, 18. roemredigheid en trouw, 6. oprechtigheid, 7. aller mensen zondige staat, 9. gewicht en maat, 10, 23. oordeel van kinderlijke werken, 11. horend oor, ziend oog, 12. praktijken der kopers, 14. dierbaarheid der wijze redenen, 15. borgtocht, 16. onrechtvaardig gewin, 17. Achterklap, 19. Zijne ouders vloeken, 20. haastige rijkdom, 21. wraakgierigheid, en wachten op den HEERE, 22. God regeert des mensen gang, 24. Geloften, 25. des mensen ziel, 27. jeugd en ouderdom, 29. straf der bozen, 30.",
             "verses": [
                 {
                     "verse": 1,
@@ -11802,6 +11823,7 @@
         },
         {
             "chapter": 21,
+            "summary": "Des konings hart in Gods hand, vers 1. eigen goeddunken, en het wegen der harten, 2. gerechtigheid, en offer, vers 3, 27. hoogmoed en bedrijf der goddelozen, 4, 24. vlijtigheid, en haasten naar goed, 5. onrechtvaardigen rijkdom, 6. goddelozen, 7, 10, 12, 15, 18, 27, 29. verdorvenheid, en zuivering des mensen, 8. kijfachtige vrouw, 9, 19. Tucht, 11. onbarmhartigheid tegen armen, 13. giften en geschenken, 14. rechtvaardigen, rechtzinnigen, weldadigen, 15, 18, 21, 26, 29. wijsheid, verstand, en raad, 16, 20, 22, 30. wellust, 17. tong, 23. luiheid, 25. gierigheid, 26. valse getuigen, 28. onwederstaanlijkheid van Gods raad en werken, 30. victorie, 31.",
             "verses": [
                 {
                     "verse": 1,
@@ -12423,6 +12445,7 @@
         },
         {
             "chapter": 22,
+            "summary": "Goede naam en gunst, vers 1. rijken en armen, 2, 7, 16. kloekzinnigheid, en slechtigheid, 3. nederigheid in des HEEREN vreze, 4. verkeerden, 5. Onderwijzing en tucht der jeugd, 6, 15. onrechtvaardigen, 8. goedig oog, 9. spotters, 10. reinigheid des harten, en aangenaamheid der lippen, 11. rechte wetenschap, en trouweloosheid, 12. luiaard, 13. verleidige vrouw, 14. onderdrukking der armen, 16, 22, 23. woorden der wijzen, 17, 18, 19. lof dezer spreuken, 20, 21. gezelschap eens toornigen, 24. borgtocht, 26, 27. oude palen, 28. vaardigheid in het werken, 29.",
             "verses": [
                 {
                     "verse": 1,
@@ -13022,6 +13045,7 @@
         },
         {
             "chapter": 23,
+            "summary": "Eten met heren, en met nijdige mensen, vers 1, 2, 3, 6, 7, 8. Rijkdom, 4, 5. spreken bij zotten, 9. oude palen, 10. wezen, 10, 11. Tucht, 12, 13, 14, 23. wijsheid, waarheid, en verstand, 15, 16, 19, 23, 24. nijdigheid over bozen, en des HEEREN vreze, 17, 18. goede kinderen, 24. wijnzuipers, en vraten, 20, 21, 29, enz. sluimeren, 21. gehoorzaamheid tegen ouders, 22, 25. waarschuwing voor hoeren, 26, 27, 28.",
             "verses": [
                 {
                     "verse": 1,
@@ -13661,6 +13685,7 @@
         },
         {
             "chapter": 24,
+            "summary": "Benijding, en gezelschap der goddelozen, spotters, en dwazen, mitsgaders hunnen aard en conditie, vers 1, 2, 8, 9, 15, 16, 19, 20. wijsheid en raad, 4, 5, 6, 7, 13, 14. slaphartigheid, 10. redding der onschuldigen, 11, 12. staat der rechtvaardigen, 15, 16. vreugde over eens anderen ongeval, 17, 18. vreze Gods, en des konings, item oproerigheid, 21, 22. rechterambt, 23, 24, 25. richtig antwoord, 26. huishouding en akkerbouw, 27. getuigen, wraakgierigheid, 28, 29. luiheid, 30, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -14304,6 +14329,7 @@
         },
         {
             "chapter": 25,
+            "summary": "Gods eer, en raad, vers 2. item, der koningen eer, diepzinnigheid, ambt, en omgang met hen, 2, 3, 4, 5, 6, 7. pleiten, 8, 9, 10. wel te pas spreken en bestraffen, 11, 12. valsen roem van weldadigheid, 14. lankmoedigheid, zachte tong, 15. honig eten, of rechte matigheid in het lichamelijke en geestelijke, 16, 27. omgang met vrienden, 17. vals getuige, 18. trouwelozen, 19. treurigen, 20. weldadigheid aan haters, 21, 22. huichelende tong, 23. kijfachtige vrouw, 24. goede tijding, 25. slappigheid der vromen tegen goddelozen, 26. haastigen toorn, 28.",
             "verses": [
                 {
                     "verse": 1,
@@ -14852,6 +14878,7 @@
         },
         {
             "chapter": 26,
+            "summary": "Zotten eren, vers 1, 8. onverdiende vloek, 2. tucht der zotten, 3. Zotten te antwoorden, 4, 5. zotte boden, 6. schone spreuken der zotten, 7, 9. overlast van de groten door kwade knechten, 10. wederhaalde dwaasheid, 11. eigen wijsheid, 12. luiaard, 13, 14, 15, 16. onnodige twist, 17. bedrog, met voorwending van jokkernij, 18, 19. oorblazer, 20, 22. kijfachtige lieden, 21. huichelij, bedekten haat, en praktijken, 23, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -15365,6 +15392,7 @@
         },
         {
             "chapter": 27,
+            "summary": "Vermetelheid, vers 1. eigen lof, 2. toorn der zotten, 3. nijdigheid, 4. getrouwe bestraffingen, en geveinsde liefde, 5, 6, 14. zatheid en honger, 7. lichtvaardige verandering zijns staats of beroeps, 8. trouwe vrienden en buren, 9, 10. wijsheid en slechtigheid, 11, 12. borgtocht, 13. kijfachtig wijf, 15, 16. scherpzinnige samensprekingen, 17. trouwe knechten, 18. de harten der mensen tegen malkander, 19. onverzadelijkheid der ogen, 20. beproeving door lof, 21. hardnekkige dwazen, 22. kloeke huishouding, 23, 25, 26, 27. tijdelijk goed, 24.",
             "verses": [
                 {
                     "verse": 1,
@@ -15851,6 +15879,7 @@
         },
         {
             "chapter": 28,
+            "summary": "Kwade en goede consciëntie, vers 1. verandering, en lang leven der regenten, 2. Wreedheid des enen armen over den anderen, 3. goddelozen prijzen, en hen tegen te staan, 4. recht verstand, 5. armen en rijken, 6, 11. goede en kwade zonen, 7. woeker, 8. gebed der goddelozen, 9. verleiding, 10. eigen wijsheid, goede en kwade regering, 12, 15, 16, 28. bekentenis van zonden, 13. vreze Gods, en verharding, 14. doodslager, 17. oprechten en verkeerden wandel, 18. vlijtigheid en luiheid, 19. rijkdom, 20, 22. rechterambt, 21. bestraffen en vleien, 23. ouders te beroven, 24. stoutheid, en vertrouwen op God, 25. eigen vertrouwen, en wijsheid, 26. aalmoezen, en onbarmhartigheid, 27.",
             "verses": [
                 {
                     "verse": 1,
@@ -16439,6 +16468,7 @@
         },
         {
             "chapter": 29,
+            "summary": "Hardnekkigheid, vers 1. goede en kwade regering, 2, 4, 12, 14, 16. wijsheid en hoeren, 3. vleien, 5. bozen, goddelozen, ongerechtigen, en rechtvaardigen, 6, 7, 27. spotters, zotten, en wijzen, 8, 11. pleit eens wijzen met een dwaas, 9. haat, en liefde der oprechten, 10. redenen, 11, 20. armen en woekeraars, 13. tucht, 15, 17, 19, 21. profetie, 18. toornigheid, 22. hoogmoed en nederigheid, 23. gemeenschap met dieverij, 24. onmatige vreze, en vertrouwen op God, 25. Gods regering, over rechtszaken, 26.",
             "verses": [
                 {
                     "verse": 1,
@@ -17021,6 +17051,7 @@
         },
         {
             "chapter": 30,
+            "summary": "Agur bekent zijne en aller mensen onwetendheid in goddelijke zaken, buiten Gods woord, vers 1, enz. en verklaart dat de wijsheid, schepping, en regering aller dingen is Gods des Vaders, en zijns Zoons, 4. hij roemt de reinigheid en volmaaktheid van Gods woord. 5, 6. Zijn gebed om twee dingen, 7, 8, 9. van een knecht het achterklappen bij zijnen heer, 10. vier kwade geslachten, 11, enz. vier onverzadelijke dingen, 15, 16. verachting der ouders, 17. vier dingen, zwaar om te weten, 18, 19. vier ondraaglijke dingen, 21, 22, 23. vier kleine, maar wijze dieren, 24, enz. vier, statelijk in hunnen gang, 29, 30, 31. afstand, en voortkoming van toorn, 32, 33.",
             "verses": [
                 {
                     "verse": 1,
@@ -17713,6 +17744,7 @@
         },
         {
             "chapter": 31,
+            "summary": "Lemuëls les, van kuisheid, en matigheid der koningen, vers 1, enz. bedroefden en verdrukten te troosten, en bij te staan, 6, enz. lof, en eigenschappen ener deugdelijke huisvrouw, 10, enz.",
             "verses": [
                 {
                     "verse": 1,

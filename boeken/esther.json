@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 17
     },
+    "intro": "Dit boek wordt genoemd het boek Esther, omdat in hetzelve principalijk van haar gesproken wordt, namelijk hoe dat de machtige koning Ahasveros in enen grimmigen toorn zijne huisvrouw Vasthi (omdat zij op zijn bevel niet wilde verschijnen voor al de vorsten en machtige heren der Perzen en der Meden) verstoten hebbende, Esther in hare plaats, uit een groot getal van schone jonkvrouwen te Susan te zamen gebracht, heeft uitverkoren tot zijne huisvrouw, en tot de koninklijke waardigheid verheven, doende haar ter ere ene grote en treffelijke bruiloft. Gedurende dit huwelijk Esthers met Ahasveros, heeft de hoogverhevene en hovaardige Haman (principalijk uit haat tegen Mordechai, die hem niet wilde aanbidden, gelijk al de groten aan het hof des konings deden) voorgenomen niet alleen Mordechai, maar ook al de Joden, die in de honderd en zeven en twintig provinciën van Ahasveros waren, op enen dag te doen vermoorden, daartoe hij des konings consent al verworven had. Maar toen al de Joden, ja de koningin Esther zelf, met hare staatjonkvrouwen zich met vasten en bidden tot God den HEERE wendden, zo heeft God de HEERE hun roepen en bidden genadelijk verhoord, en hij heeft den bozen aanslag, en het bloedig voornemen Hamans niet alleen verhinderd, maar alzo gewend, dat geheel het contrarie van Hamans voornemen geschied is: want hij heeft, door het bevel des konings, Mordechai moeten aandoen die overgrote eer, die hij zichzelven had toegedicht, ja Haman is gehangen geworden aan de galg van vijftig cubitus hoog, dewelke hij had maken laten, om den Jood Mordechai, der koningin Esthers opvoeder, daaraan te hangen: maar Mordechai komt bij den koning in groot aanzien, en wordt tot hoge staten verheven, En den Joden wordt consent gegeven hun leven te verdedigen, en zich over hunne vijanden te wreken: hetwelk gedaan zijnde, zo hebben de Joden overal grote vreugdefeesten gehouden, en dat niet alleen eenmaal, maar Esther en Mordechai hebben geordineerd, dat dit alle jaar geschieden zou, op de dagen van Purim, ter gedachtenis dezer wonderbaarlijke en onverwachte verlossing, welke God de HEERE zijn volk gegeven heeft, hen verlossende uit de handen hunner vijanden, als het scheen dat er geen hulp meer voor hen te verwachten was. Hetgeen dat in dit boek verhaald wordt, is, naar sommiger gevoelen, geschied in den tijd van omtrent twintig jaren, alhoewel sommigen min rekenen.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "De koning Ahasveros geeft al zijn landvorsten een treffelijken maaltijd, vers 1, enz. Ook al den volke te Susan, 5. De koningin Vasthi maakt ook een maaltijd voor de vrouwen, 9. De koning beveelt de koningin Vasthi voor hem, de vorsten, en al het volk te verschijnen, 10. hetwelk zij weigert te doen, 12. Daarom hij haar verstoot, 13. opdat andere vrouwen zich daaraan zouden spiegelen, 17. Daaruit wordt ene wet gemaakt, dat elk man overheer zou zijn in zijn huis, 22.",
             "verses": [
                 {
                     "verse": 1,
@@ -430,6 +432,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Ahasveros gedenkt aan Vasthi, vers 1. Daar worden veel schone jonge dochters bijeen verzameld, 2. opdat de koning uit dezelve ene verkieze tot koningin in Vasthi's stede, 4. Mordechai brengt Esther mede onder die jonge dochters, 8. Zij vindt gunst bij Hegai den bewaarder der jonge dochteren, 9. Hegai geeft haar hare versierselen, 12. Zij wordt tot den koning gebracht, 16. hij stelt haar de kroon op het hoofd, en maakt haar koningin, 17. En hij maakt haar ter ere ene grote bruiloft, 18. Twee kamerlingen zoeken Ahasveros om te brengen, 21. Dit ontdekt Mordechai, 22. het wordt in de kroniek geschreven, 23.",
             "verses": [
                 {
                     "verse": 1,
@@ -877,6 +880,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Haman wordt zeer hoog verheven van den koning, vers 1. Al de hovelingen buigen zich voor hem neder, uitgezonderd Mordechai, 2. hierover vertoornt zich Haman zeer, 5. Hij zoekt niet alleen Mordechai, maar al de Joden uit te roeien, 6. En hij laat het lot hierover werpen, 7. Hij klaagt de Joden aan bij den koning, 8. En verzoekt, dat al de Joden mochten verdelgd worden, 9. hetwelk hem de koning consenteert, 10. Dit wordt geschreven aan al de vorsten in alle landschappen, 12. En daar worden posten afgezonden met dit bevel, 13. De koning en Haman zitten en drinken, maar de stad Susan is verbaasd, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -1181,6 +1185,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Mordechai treurt en huilt met een zak bekleed zijnde, vers 1. En alzo kwam hij tot voor de poort des konings, 2. De Joden treuren en schreien overal daar dat wrede plakkaat aangeslagen werd, 3. Esther zendt Mordechai klederen, maar hij wil ze niet aannemen, 4. Zij laat door Hatach vernemen waarom hij dus bedroefd is, 5. hetwelk hij Hatach te kennen geeft, 7. met de kopie van de uitschrift, om Esther dezelve te vertonen, en haar te vermanen tot den koning te gaan, en voor de Joden te bidden, 8. daarin Esther wel grote zwarigheid vindt, 11. maar Mordechai brengt zulke redenen bij, 13. dat zij hem belooft tot den koning te zullen gaan, nadat de Joden te Susan drie dagen zouden gevast en gebeden hebben, gelijk zij en hare staatjonkvrouwen ook doen zouden, 16.",
             "verses": [
                 {
                     "verse": 1,
@@ -1509,6 +1514,7 @@
         },
         {
             "chapter": 5,
+            "summary": "De koningin Esther trekt een koninklijk kleed aan, en gaat tot den koning, vers 1. Die haar den gouden scepter toereikt, 2. En hij belooft haar hare bede te geven, 3. Zij nodigt den koning en Haman ter maaltijd, 4. De koning met Haman bij Esther gekomen zijnde op dien maaltijd, 5. belooft wederom haar hare bede te geven, 6. Zij nodigt den koning en Haman ten anderen male, 7. Haman verblijdde zich hierin zeer, maar hij vertoornt zich ten hoogste, ziende dat Mordechai hem niet eerde, 9. Dit alles vertelt hij zijn wijf en vrienden, 10. Die raden hem, dat hij ene galg vijftig ellen hoog zou maken laten, om Mordechai daaraan te hangen: welken raad hij volgt, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -1727,6 +1733,7 @@
         },
         {
             "chapter": 6,
+            "summary": "De koning niet kunnende slapen, laat het boek der kronieken brengen, vers 1. Daarin men geschreven vindt het boos voornemen van Bigthana, en Teres, door Mordechai ontdekt, 2. De koning vraagt wat eer dat Mordechai hiervoor gedaan was? Zijne dienaars zeggen, gene, 3. Haman in den voorhof zijnde, 4. wordt ingeroepen, 5. En de koning vraagt hem, wat men dien man behore te doen, dien de koning eren wil? 6. Antwoord Hamans hierop, 7. De koning beveelt Haman dat hij Mordechai al de eer zou aandoen, die hij gezegd had, 10. hetwelk hij doet, 11. Daarna gaat hij naar huis treurig zijnde, 12. en vertelt al zijn wedervaren aan zijne huisvrouw, en vrienden, die hem zijn vorderen val voorzeggen, 13. Hij wordt ter maaltijd Esthers gedreven, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -1926,6 +1933,7 @@
         },
         {
             "chapter": 7,
+            "summary": "De koning belooft Esther wederom te zullen geven al wat zij begeren zou, vers 1, enz. Zij bidt om haar, en haars volks leven, 3. ontdekkende Hamans boos voornemen, 4. Die Esther om zijn leven bidt, ziende dat de koning op hem zeer gestoord was, 7. Zijn aangezicht wordt bedekt, dat hij den koning niet meer zien mocht, 8. Charbona zegt den koning, dat Haman ene galg van vijftig ellen hoog had maken laten, om Mordechai daaraan te hangen: De koning gebiedt dat men Haman aan dezelve zou hangen, 9. hetwelk geschiedde, 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -2114,6 +2122,7 @@
         },
         {
             "chapter": 8,
+            "summary": "De koning geeft Esther Hamans huis, vers 1, enz. Mordechai komt voor den koning, die geeft hem den ring dien hij tevoren Haman gegeven had, 2. De koningin Esther bidt wederom den koning, dat de boze aanslagen Hamans tegen de Joden nog vorder mochten te niet gedaan worden, 3. Zij vindt genade bij den koning, 4. En zij draagt hem hare bede nog wijder voor, 5. De koning consenteert haar alles wat zij begeert, 7. En zulks wordt aan de landvoogden in alle provinciën geschreven, 9. Het wordt in des konings naam, en met de posten overal gezonden, 10. Som des plakkaats, 11. Mordechai's heerlijkheid en sieraad, 15. Bij de Joden is grote vreugde, en vele volkeren vervoegen zich tot de Joden, 17.",
             "verses": [
                 {
                     "verse": 1,
@@ -2486,6 +2495,7 @@
         },
         {
             "chapter": 9,
+            "summary": "Achtervolgende het schrift des konings, verzamelen zich de Joden tegen hunne vijanden, om die te doden, vers 1, enz. De landvoogden helpen ze, uit vreze van Mordechai, 3. Die groot was bij den koning, 4. De Joden verslaan vele van hunne vijanden, 5. onder andere ook de tien zonen Hamans, 7. De koning vraagt Esther, wat zij nog meer begeert, 12. Zij begeert dat van gelijke des anderen daags mocht gedaan worden, en dat Hamans zonen mochten opgehangen worden, 13. hetwelk de koning beveelt gedaan te worden, 14. De Joden doden te Susan nog driehonderd man, 15. In de andere landschappen doden zij vijf en zeventig duizend van hunne vijanden, maar leggen hunne hand niet aan den roof, 16. De Joden houden feest, en dagen der vreugde, 17. Die Mordechai bevestigt, 21. en verordineert dat ze bij de nakomelingen naarstig zouden onderhouden worden, 22. hetwelk de Joden aannemen te doen, 23. En worden die dagen genoemd de dagen Purim, 26. Dit alles wordt van Esther en Mordechai geschreven, 29. en allen en een iegelijk bekend gemaakt, 30. En in een boek geschreven, 32.",
             "verses": [
                 {
                     "verse": 1,
@@ -2997,6 +3007,7 @@
         },
         {
             "chapter": 10,
+            "summary": "Ahasveros legt ene schatting op het land, vers 1, enz. Mordechai's hoge staat, en aangenaamheid bij de Joden, welker beste hij zoekt, 3.",
             "verses": [
                 {
                     "verse": 1,

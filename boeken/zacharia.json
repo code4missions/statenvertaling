@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 38
     },
+    "intro": "Zacharia is de tweede profeet, die na de verlossing uit de Babylonische gevangenis, onder de Joden gepredikt heeft, maar twee maanden na den profeet Haggai aanvangende te prediken, te weten in de achtste maand van het tweede jaar des konings Darius. In dit boek worden veel treffelijke stukken verhandeld, waarvan dit de voornaamste zijn: Vooreerst, zo vermaant hij de Joden die uit de Babylonische gevangenis weder in het Joodse land gekeerd waren, tot boete en ware bekering: Ten tweede, zo vertelt hij enige gezichten, door dewelke de HEERE hen leert, hoe vaderlijk hij zich hunner hebbe aangenomen, en inzonderheid hoe goedertierenlijk hij hen uit de Babylonische gevangenis verlost hebbe, met belofte dat hij voortaan hen in zijne beschutting en bescherming zou aannemen, indien zij zich oprechtelijk tot hem bekeerden, en naarstiglijk den tempel weder opbouwen zouden: Ten derde profeteert Zacharia van de verdelging der vijanden des volks Gods, als ook van de toekomst des Messias, en de weldaden die hij zijne kerk bewijzen zou, mitsgaders van den aanwas derzelve vanwege de bekering der heidenen tot dezelve.\n\nDaar worden uit den profeet Zacharia verscheidene plaatsen in het Nieuwe Testament bijgebracht, zo van Christus Jezus zelf, als van de evangelisten en apostelen, Matth. 21:5 en 26:31. en 27:9. Mark. 14:27. Joh. 12:15. en 19:37. Ef. 4:25. Openb. 1:7. Hetwelk alles dient om ons het lezen dezes profeten aan te prijzen en aangenaam te maken.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "De profeet vermaant de Joden tot ware bekering, opdat zij niet gestraft worden gelijk eertijds hunne vaderen, vers 1, enz. daarna beschrijft hij twee gezichten, het eerste van enen man op een rood paard, boodschappende dat Jeruzalem wederom gebouwd zou worden, 7. het andere, van vier hoornen, en vier smeden, beduidende dat de vijanden des volks Gods zouden verslagen worden, 18, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -424,6 +426,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Het derde gezicht, namelijk, een man met een meetsnoer, afmetende de plaats des nieuwen Jeruzalems, vers 1, 2. mitsgaders aanwijzing van de grote menigte der inwoners dezer stad, en hoe dat God dezelve zou beschermen, 3, enz. daarna worden de Joden, die nog in Babylonië gebleven waren, vermaand naar huis te komen, 6. met belofte dat God hunne vijanden verdelgen zou, 9. van de bekering der heidenen, 11. en de gedurige zorg Gods over zijn volk, 12.",
             "verses": [
                 {
                     "verse": 1,
@@ -722,6 +725,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Het vierde gezicht, te weten, de hogepriester Josua, in wiens persoon afgebeeld wordt, dat God zijne kerk liefheeft, haar hare zonden vergeeft, haar heiligt, en tegen den duivel beschut, vers 1, enz. Christus wordt beloofd, die al onze zonden verdelgt, en den waren vrede medebrengt, 8.",
             "verses": [
                 {
                     "verse": 1,
@@ -1026,6 +1030,7 @@
         },
         {
             "chapter": 4,
+            "summary": "Het vijfde gezicht, namelijk, een gouden kandelaar, en twee olijfbomen daarneven, vers 1, enz. hetwelk de engel duidt op den Heiligen Geest, door welks kracht Zerubbabel den bouw des tempels volvoeren zou, 6, enz. Zacharia bidt om breder verklaring dezes gezichts, en hij verkrijgt ze, 11, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -1284,6 +1289,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Het zesde gezicht van de vliegende rol, vers 1, enz. En het zevende, van ene vrouw in een efa zittende, 5, enz. betekenende de straffen, die de HEERE over zijn ongehoorzaam volk brengen zou, en die hij van zijn boetvaardig volk op de vijanden zijner kerk wilde wenden: en dat ze in eeuwigheid op dezelve blijven zouden.",
             "verses": [
                 {
                     "verse": 1,
@@ -1509,6 +1515,7 @@
         },
         {
             "chapter": 6,
+            "summary": "Het achtste gezicht van vier wagenen, aanwijzende dat God zijne gerichten voltrekken zou over de vijanden zijner kerk, vers 1, enz. Een bevel van kronen te maken, daardoor het koninklijke en het priesterlijke ambt des Heeren Christus beduid wordt, die den tempel des HEEREN, dat is, zijne kerk opbouwen zou, daartoe de heidenen ook zouden geroepen worden, 9, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -1793,6 +1800,7 @@
         },
         {
             "chapter": 7,
+            "summary": "De Joden vragende de priesters en profeten, of zij de feestdagen, welke hunne voorouders eertijds hadden ingesteld door nooddrang, schuldig waren nog te onderhouden? vers 1, enz. antwoordt hun de HEERE door Zacharia, dat hij hun zulk vasten niet bevolen hebbe, 4. maar wel, dat zij recht, gerechtigheid, en barmhartigheid tegen hunnen evennaaste oefenen zouden, 9. Hetwelk dewijl zij niet gedaan hadden, zo was hij veroorzaakt hen te straffen, 11.",
             "verses": [
                 {
                     "verse": 1,
@@ -2085,6 +2093,7 @@
         },
         {
             "chapter": 8,
+            "summary": "De profeet troost de Joden, die in het bouwen des tempels bezig waren, dat God de HEERE hen rijkelijk zegenen zou, en dat hij zijne vervallene kerk door Christus wederom opbouwen zou, vers 1, enz. daarna vermaant hij ze tot godzaligheid, 16. Met belofte, dat zij in plaats van de vorige ellenden, vreugde hebben zouden, 18. Eindelijk spreekt hij van de beroeping der heidenen tot Christus, 20.",
             "verses": [
                 {
                     "verse": 1,
@@ -2475,6 +2484,7 @@
         },
         {
             "chapter": 9,
+            "summary": "Profetie van de uitroeiing der vijanden des volks Gods, vers 1, enz. en van de verlossing en bescherming der kerk Gods door Christus haren eeuwigen Koning, 8. wiens inkomst in de stad Jeruzalem klaarlijk beschreven wordt, 9. Vermaning aan de overige Joden, die nog in Babel waren, dat zij van daar vertrekken, en naar Jeruzalem keren zouden, 12. En God de HEERE belooft hun victorie tegen hunne vijanden, mitsgaders allerlei zegen, 13, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -2987,6 +2997,7 @@
         },
         {
             "chapter": 10,
+            "summary": "De profeet vermaant de Joden, dat zij in al hunne noden tot God hunne toevlucht nemen zouden, die hun zijnen zegen geven zou, vers 1. hetwelk omdat hunne vaders niet gedaan hebben, maar hunne toevlucht tot de afgoden genomen hebben, zo is dat ene oorzaak geweest van al de ellende die hun is overkomen, 2. Daarna spreekt de profeet van geestelijke weldaden, en van de overwinning welke de HEERE zijner kerk ten tijde des Messias geven zou, 4, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -3314,6 +3325,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Ene profetie van de verstoring der stad Jeruzalem, en des Joodsen volks, vers 1. vanwege hunne grote ondankbaarheid tegen Christus, die hen als een goed Herder geweid had, 4. maar zij hebben hem voor dertig zilverlingen verkocht, 12. daarom zou hun de HEERE goddeloze leidslieden geven, tot hun verderf, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -3836,6 +3848,7 @@
         },
         {
             "chapter": 12,
+            "summary": "Voorzegging, dat de HEERE de vijanden der Christelijke kerk verdelgen, maar dat hij de zijnen zou beschutten en beschermen, vers 1, enz. met vordere belofte, dat hij de uitverkorene Joden door den Heiligen Geest met geloof en boetvaardigheid begaven zou, 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -4173,6 +4186,7 @@
         },
         {
             "chapter": 13,
+            "summary": "Profetie van de vergeving en afwassing der zonden door Christus, vers 1. Van uitroeiing des afgodischen dienstes, en der valse leer, 2. Van het lijden en sterven van Christus, 7. Van den ondergang der goddelozen, en behoudenis der uitverkorenen, nadat zij door het kruis zouden beproefd en gelouterd zijn, 8, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -4427,6 +4441,7 @@
         },
         {
             "chapter": 14,
+            "summary": "Profetie van de grote ellende, die der stad Jeruzalem zou overkomen, vers 1, enz. Doch met belofte, dat de HEERE de zijnen zou behouden en zalig maken, 3. Vorder wordt hier gesproken van de voortreffelijke gaven die de HEERE over zijne kerk zou uitstorten, en van haren zaligen en heerlijken staat, 8. En van de straf en ondergang harer vijanden, 12. En van de bekering van enigen derzelver, 16. Mitsgaders van den heiligen ijver der kerk.",
             "verses": [
                 {
                     "verse": 1,

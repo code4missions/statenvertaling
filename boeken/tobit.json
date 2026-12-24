@@ -5,9 +5,11 @@
         "testament": "AP",
         "order": 69
     },
+    "intro": null,
     "chapters": [
         {
             "chapter": 1,
+            "summary": "1 Het geslachtsregister van den ouden Tobias. 3 Zijne godvruchtigheid. 9 Huwelijk. 10 gevankelijke wegvoering. 13 gunst bij den koning. 19 Zijne milddadigheid aan den armen. 21 Hij begraaft degenen die van Sennacherib gedood werden. 22 waarover hij beschuldigd zijnde vliedt. 25 en na des konings dood komt te Ninevé.",
             "verses": [
                 {
                     "verse": 1,
@@ -138,6 +140,7 @@
         },
         {
             "chapter": 2,
+            "summary": "1 Tobias bereidt een groten maaltijd op het Pinksterfeest. 3 en staat van de tafel op om een verworgden broeder te begraven. 8 hetwelk de geburen belachten. 10 Wordt blind. 11 en zijne huisvrouw wint zich de kost. 13 Hij en zijn huisvrouw vallen in woorden over een boksken.",
             "verses": [
                 {
                     "verse": 1,
@@ -218,6 +221,7 @@
         },
         {
             "chapter": 3,
+            "summary": "1 Tobias bedroeft zich over de woorden zijner huisvrouw, en bidt God om den dood. 7 Sara Raguëls dochter wordt ook gesmaad van haars vaders dienstmaagden, en bidt desgelijks. 25 en de engel Rafaël wordt gezonden om beiden te troosten, en te helpen.",
             "verses": [
                 {
                     "verse": 1,
@@ -348,6 +352,7 @@
         },
         {
             "chapter": 4,
+            "summary": "1 Tobias onderwijst zijnen zoon, den jongen Tobias, hoe hij zich, na zijn dood, zal dragen, zo tegen zijn moeder, als tegen anderen. 7 en beveelt hem inzonderheid de liefde en milddadigheid tegen den armen. 13 Raadt hem te trouwen onder zijn volk. 21 Openbaart hem dat hij Gabaël tot Rages in Medië geld te bewaren gegeven had.",
             "verses": [
                 {
                     "verse": 1,
@@ -458,6 +463,7 @@
         },
         {
             "chapter": 5,
+            "summary": "1 De jonge Tobias zoekt een man die hem naar Medië zou geleiden. 5 en vindt den engel Rafaël. 15 die zegt dat hij Azarias was, een man van zijn geslacht. 25 Zij beiden nemen de reis aan, waarover de moeder bedroefd is, 28 en wordt van haren man getroost.",
             "verses": [
                 {
                     "verse": 1,
@@ -608,6 +614,7 @@
         },
         {
             "chapter": 6,
+            "summary": "1 Tobias zich wassende in de rivier Tigris, wordt van een vis besprongen. 5 dien hij grijpt, en in stukken houwt, en neemt daaruit de lever, het hart, en de gal, naar den raad des engels. 9 die hem het gebruik derzelve aanwijst. 12 en hem raadt Sara de dochter Raguëls te trouwen. 15 daarin hij zwarigheid vindt om des bozen geests wil. 19 tegen welken de engel hem raad geeft, om denzelven te verdrijven.",
             "verses": [
                 {
                     "verse": 1,
@@ -728,6 +735,7 @@
         },
         {
             "chapter": 7,
+            "summary": "1 Tobias en zijn leidsman herbergen bij Raguël, die hen vriendelijk ontvangt. 5 en naar den ouden Tobias vragende, verstaat dat hij zijn zoon was. 9 Tobias verzoekt Sara ten huwelijk. 15 de vader Raguël geeft ze hem. 18 en de moeder brengt haar in een andere kamer met wenen.",
             "verses": [
                 {
                     "verse": 1,
@@ -833,6 +841,7 @@
         },
         {
             "chapter": 8,
+            "summary": "1 Tobias wordt ook in de kamer gebracht, en verdrijft den bozen geest, gelijk hem geleerd was. 4 Hij en zijn bruid staan op en bidden God. 9 Raguël maakt een graf voor Tobias, alzo hij vreesde dat hij ook zou gestorven zijn. 13 Doch vindende dat hij leefde, prijst hij God. 17 en laat een groten maaltijd bereiden.",
             "verses": [
                 {
                     "verse": 1,
@@ -928,6 +937,7 @@
         },
         {
             "chapter": 9,
+            "summary": "1 Tobias zendt Rafaël naar Medië om het geld van Gabaël te halen, en om hem mede te brengen ter bruiloft. 6 hetwelk Rafaël verricht.",
             "verses": [
                 {
                     "verse": 1,
@@ -973,6 +983,7 @@
         },
         {
             "chapter": 10,
+            "summary": "1 De oude Tobias en zijn wijf verlangen zeer naar huns zoons wederkomst. 7 Zij wil zich niet laten troosten van haren man. 10 Tobias verzoekt met Sara te vertrekken naar huis. 12 hetwelk de ouders toestaan, en nemen van hen een vriendelijk afscheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -1043,6 +1054,7 @@
         },
         {
             "chapter": 11,
+            "summary": "1 Tobias en Rafaël reizen vooruit. 6 De moeder wordt hen gewaar. 10 de vader wordt weder ziende, door het bestrijken zijner ogen met de gal van den vis. 12 waarover hij God dankt. 18 en ontvangt met blijdschap zijne schoondochter.",
             "verses": [
                 {
                     "verse": 1,
@@ -1148,6 +1160,7 @@
         },
         {
             "chapter": 12,
+            "summary": "1 Tobias presenteert aan Rafaël voor zijn moeite de helft van het medegebrachte geld. 6 Doch hij hen bezijden genomen hebbende, vermaant ze tot goeddoen. 11 en openbaart hun dat hij een engel was, 16 waarover zij verschrikken. 17 En de engel hen vertroost hebbende, verdwijnt, dat zij hem niet meer zagen.",
             "verses": [
                 {
                     "verse": 1,
@@ -1258,6 +1271,7 @@
         },
         {
             "chapter": 13,
+            "summary": "1 Tobias de vader doet ene dankzegging tot God. 20 en voorzegt de wederopbouwing der stad Jeruzalem.",
             "verses": [
                 {
                     "verse": 1,
@@ -1368,6 +1382,7 @@
         },
         {
             "chapter": 14,
+            "summary": "1 Tobias' ouderdom als hij zijn gezicht verloor en weder kreeg. 6 Hij vermaant zijnen zoon, dat hij naar Medië zal vertrekken, en Ninevé verlaten, wiens verwoesting hij voorzegt. 7 alsook de wederopbouwing des tempels, en de beroeping der heidenen. 14 De jonge Tobias vertrekt na den dood van zijne ouders van Ninevé, naar Ecbatana in Medië tot zijn schoonvader Raguël. 16 alwaar hij sterft oud zijnde honderd en zeven en twintig jaren, nadat hij gehoord had van de verwoesting der stad Ninevé.",
             "verses": [
                 {
                     "verse": 1,

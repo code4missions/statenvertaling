@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 28
     },
+    "intro": "De profeet Hosea (gelijk ook Amos, en meer andere) is bijzonderlijk van God gezonden tot het koninkrijk Israëls of der tien stammen, (hoewel ondertussen Juda ook meermalen van hem bestraft wordt) onder dewelke hij tot een bewijs van Gods grote lankmoedigheid en getrouwigheid, enen langen tijd, (als kap. 1 vers 1 te zien is) geprofeteerd heeft: waarvan de H. Geest gewild heeft, dat het sommier der kerk Gods in dit boek schriftelijk zou worden nagelaten, begrijpende, vooreerst, profetische afbeeldingen, en zeer scherpe bestraffingen van den zondigen en vervalligen staat des gansen koninkrijks, bijzonderlijk der snode afgoderij met de gouden kalveren, die ten tijde van Rehabeam, Salomo's zoon, van hunnen eersten opgeworpen koning, Jerobeam den zoon van Nebat, waren opgericht, als Israël zich eerst van Juda en den waren godsdienst afzonderde: (1 Kon. 12:27, 28, enz.) waarop voorts ene afgrijselijke heidense ongebondenheid, en als een overstromende vloed van allerlei zonden gevolgd is, zo tegen de eerste als tegen de tweede tafel van Gods wet, en dat onder alles stands personen, die daarover van God door dezen profeet heftiglijk worden gescholden: met veelvoudige en zeer beweeglijke vermaningen en nodigingen tot oprechte en tijdelijke bekering. Doch alzo de goddeloosheid en hardnekkigheid van de koningen af, tot den minsten des volks toe, dagelijks wies en de overhand nam, wordt hun ten tweede geprofeteerd de gehele verwoesting en ondergang huns rijks en staats, gevankelijke wegvoering naar Assyrië, mitsgaders een zeer langdurige desolate toestand onder de heidense natiën. Ten derde, worden de boetvaardigen en gelovigen getroost met schone beloften van Gods genade in hunnen hemelsen Koning, Jezus Christus, tot welken zich alle uitverkorenen, niet alleen uit Israël, maar ook uit de heidenen, zouden bekeren, en in hem eeuwiglijk gezegend en zalig zijn.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Wanneer Hosea geprofeteerd hebbe, vers 1. door Gods bevel beeldt hij Israëls geestelijke hoererij en Gods oordelen af, door het trouwen van Gomer, 2. en gewint bij haar Jizreël, 4. Lo-Ruchama, 6, en Lo-Ammi, 8. Evenwel belooft God zijne kerk door den Messias heerlijk weder op te richten uit Joden en heidenen, 10.",
             "verses": [
                 {
                     "verse": 1,
@@ -264,6 +266,7 @@
         },
         {
             "chapter": 2,
+            "summary": "God beveelt den gelovigen, die in Israël overig waren, te twisten met den gansen afvalligen hoop hunner medebroederen, en hun Gods straffen voor ogen te stellen, vanwege hunne gruwelijke afgoderij en ondankbaarheid, vers 1, enz. belooft daarna zijne kerk te herstellen en overvloediglijk te zegenen bij den tijd des Messias, 14, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -701,6 +704,7 @@
         },
         {
             "chapter": 3,
+            "summary": "Door het trouwen, en lang stilzitten ener overspeleres, beveelt God den profeet af te beelden, den toekomstigen langdurigen desolaten staat van Israël, waarop ten laatste hunne bekering tot Christus zal volgen.",
             "verses": [
                 {
                     "verse": 1,
@@ -846,6 +850,7 @@
         },
         {
             "chapter": 4,
+            "summary": "God scheldt en dreigt Israël heftiglijk, vanwege de gemene boosheid en hardnekkigheid des volks, der profeten, en priesteren, vers 1, enz. bijzonderlijk, hunne gruwelijke ongebondene geestelijke en lichamelijke hoererijen, 12. waarschuwt Juda, dat zij Israëls exempel niet navolgen, met voorzegging van het verderf, dat hun over het hoofd hing, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -1320,6 +1325,7 @@
         },
         {
             "chapter": 5,
+            "summary": "Vorder strafpredicatie, van Gods oordelen, door de vijanden, over alle standen Israëls, en mede over Juda, vanwege tirannie, allerlei geweld, en afgoderij, met ontzegging van alle goddelijke en menselijke hulp in hunne noden, vers 1, enz. met ene bijgevoegde profetie van hunne toekomstige bekering, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -1645,6 +1651,7 @@
         },
         {
             "chapter": 6,
+            "summary": "De boetvaardige Israëlieten worden ingevoerd malkander vermanende tot bekering, met vertrouwen van Gods genade, vers 1, enz. Gods klacht over Israëls onbestandigheid in het goede, en hardnekkigheid in het kwade, 4.",
             "verses": [
                 {
                     "verse": 1,
@@ -1911,6 +1918,7 @@
         },
         {
             "chapter": 7,
+            "summary": "God klaagt wijders over de gemene hittigheid in allerlei grove zonden, die zo te hove onder de groten, als onder den gemenen man, de overhand hadden, als te weten, valsheid, stelen, roven, boosheid, leugen, goddeloze verbintenissen, dronkenschap, spotternij, en heidense verbonden, vers 1, enz. vergezelschapt met ene domme hovaardij, verstoktheid en ongevoeligheid, 8. Voorzegt hun zijne rechtvaardige straffen, 12. wijder klacht over hunne huichelarij, en onbekeerlijkheid, 13, 14, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -2307,6 +2315,7 @@
         },
         {
             "chapter": 8,
+            "summary": "God verkondigt Israël des vijands aankomst, die hen vervolgen, uitroeien, wegvoeren, en hunne landvruchten verteren zal, omdat zij God, zijn verbond, wet, en alle heilzame leringen, in somma, het goede, hebben vergeten, verlaten, veracht, een eigen koninkrijk zonder God opgericht, allerlei afgoderij, huichelsen godsdienst, en inzonderheid den verfoeilijken kalverdienst, en heidense verbonden gesticht en gezocht hebben, vers 1, enz. God dreigt ook Juda, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -2686,6 +2695,7 @@
         },
         {
             "chapter": 9,
+            "summary": "God verwijt Israël de afgodische vreugde in den oogsttijd, vers 1. die hij hun wel zal doen vergaan, door den toekomstigen honger, wegvoering naar Assyrië, ontberen des openbaren godsdienstes, treuren, en verwoesting huns lands, 2. tegenstelling van valse en ware profeten, 7. vorder klacht over Israëls diepe verdorvenheid, naar het exempel hunner ondankbare afgodische voorvaderen, 9. God dreigt hun onvruchtbaarheid en kindermoord, 11. Gebed des profeten om mindering der straf, 14. vorder verhaal van hunne afgoderij, met aanzegging van Gods toorn en straffen, 15.",
             "verses": [
                 {
                     "verse": 1,
@@ -3148,6 +3158,7 @@
         },
         {
             "chapter": 10,
+            "summary": "God klaagt over Israëls ondankbaarheid, afgoderij, (inzonderheid met de gouden kalveren) meinedigheid, goddeloosheid, verkeerdheid, en ijdel vertrouwen op hunne praktijken en helden: alles tegen zijne getrouwe vermaningen: Dies hij hun voorzegt, de vernieling alles afgodischen gereedschaps, wegvoering der gouden kalveren, tot hunner schande en schaamte, mitsgaders den ondergang huns konings, en weeldigen staats, met de uiterste benauwdheid en troosteloosheid in alle deze nakende ellenden, die hun van vijandelijke volkeren, door zijn rechtvaardig oordeel, zouden overkomen.",
             "verses": [
                 {
                     "verse": 1,
@@ -3603,6 +3614,7 @@
         },
         {
             "chapter": 11,
+            "summary": "Gods liefde en vriendelijkheid tegen Israël van Egypte af, (waaronder ene profetie van Christus verborgen is) met ene tegenstelling van hunne ongehoorzaamheid, afgoderij, ondankbaarheid en hardnekkigheid, vers 1, 2, 3, 4, 7. Daarom zij naar Assyrië gevoerd en getiranniseerd zullen worden, 5, 6. belofte van genadige matiging der straf, en Israëls bekering tot Christus, door de predicatie des Evangelies, 8, enz.",
             "verses": [
                 {
                     "verse": 1,
@@ -3874,6 +3886,7 @@
         },
         {
             "chapter": 12,
+            "summary": "Klacht over Efraïm en Juda, vers 1, enz. door voorstellingen van Gods weldaden aan hunnen voorvader Jakob, en voorts aan hen allen bewezen, worden zij vermaand tot bekering, 4, enz. item, 13, 14. Hunne onrechtvaardigheid, en bedrog in allen koophandel, trots, onbeschaamdheid, en afgoderij, verwekken Gods zwaren toorn, 8, 9, 12, 15. Hiertussen wordt ene belofte van genade ingevoegd, 10, 11.",
             "verses": [
                 {
                     "verse": 1,
@@ -4324,6 +4337,7 @@
         },
         {
             "chapter": 13,
+            "summary": "Efraïms aanzien en heerlijkheid sterft en verdwijnt door afgoderij, vers 1, enz. Afbeelding van Gods schrikkelijken toorn over Efraïms snode ondankbaarheid tegen hunnen enigen en goedigen Heiland, van den eersten aan, 4. de oorzaak van Israëls verderf, en aanstaande noden, is afgoderij, ijdel vertrouwen en domme onboetvaardigheid, 9. Evangelische genadebelofte voor Efraïm, na de voorgaande verwoesting, 14.",
             "verses": [
                 {
                     "verse": 1,
@@ -4749,6 +4763,7 @@
         },
         {
             "chapter": 14,
+            "summary": "Israël wordt vermaand tot ware bekering, en geleerd hoe zij die betuigen zullen, vers 1, enz. met schone beloften van de toekomstige genade en zegeningen onder den Messias, 4. Vermaan tot vlijtig opmerken, betrachten, en nakomen dezer en aller goddelijke leringen, 10.",
             "verses": [
                 {
                     "verse": 1,

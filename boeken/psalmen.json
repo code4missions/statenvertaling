@@ -5,9 +5,11 @@
         "testament": "OT",
         "order": 19
     },
+    "intro": "Dit boek is onder andere kanonieke boeken des Ouden Testaments, in Gods kerk met recht geacht als een bijzonder kleinood, waarvan men de waardigheid en nuttigheid niet genoeg kan nadenken, veel min met tongen uitspreken, of met pennen beschrijven. Sommigen noemen het enen lusthof, apotheek, en tresoor of schatkamer der Christenen; anderen ene anatomie of ontleding der gelovige zielen, enen spiegel van Gods menigvuldige, en ondoorgrondelijke genade; item, een volkomen sommier, of kort begrip des gansen Bijbels, der wet en des Evangelies, of, van Gods ware kennis en dienst: want het begrijpt eensdeels zeer heilzame leringen van Gods wezen en de Heilige Drievuldigheid, van Gods eigenschappen, eeuwigen raad, heilig woord, en werken, bijzonderlijk van zijne barmhartigheid en weldaden aan zijne kerk, en zijne rechtvaardigheid en oordelen over alle goddelozen: voorts van den persoon, en het zaligmakende ambt des Messias, onzes Heeren Jezus Christus, van zijne eeuwige Godheid, menswording, lijden en sterven, opstanding, hemelvaart, zitten ter rechterhand zijns Vaders, en de uitbreiding zijns koninkrijks onder de heidenen, door de predicatie des heiligen Evangelies: wijders van den zondigen staat des mensen, van den aard en eigenschap der wedergeboorte, warer bekering, liefde en vreze Gods, item van de natuur des waren geloofs, vertrouwens, en roems in God, van de zekerheid der zaligheid, den strijd des geestes en vleses: Item van de algemene kerk der Joden en heidenen, en de kerkentucht, van de gemeenschap der heiligen, vergeving der zonden, opstanding des vleses, en het eeuwig leven. Anderdeels vindt men ook in dit boek allerlei heilige geestelijke oefeningen der godzaligheid, als, formulieren of voorschriften van Gods lof en prijs, van dankzeggingen voor ontvangene weldaden, en geloften van dankbaarheid, van zeer vele aandachtige en vurige gebeden tot God, om alles wat tot zijner eer, en der gelovigen, zowel bijzonderen als gemenen welstand, zou mogen dienen, voornamelijk, in allerlei kruis en bekommernis, met zeer heilige meditatiën, en uitermate liefelijke vertroostingen en versterkingen in geloof, geduld, en alle godzaligheid: Zodat er geen toestand van enig Christen mens zal kunnen bedacht of gevonden worden, daarin hij niet uit dit boek naar wens zou kunnen gediend zijn tot bevreding zijner consciëntie, en bevordering zijner zaligheid. Weshalve een ieder Christen, zo van hogen als van lagen state, dit boek met bijzonderen vlijt en aandacht behoort te lezen en te betrachten, om zich te gewennen tot den stijl des Heiligen Geestes, die daarin gebruikt is; niet twijfelende of het zal hem (wanneer hij het rechte sap en de doordringende kracht van dien gesmaakt heeft) op zijne ziel wezen, als een zeer liefelijke en heilzame hemelsdauw, en het zal hem niet verdrieten datzelve steeds in zijn hart, mond, en handen te dragen, waartoe het ons van den Heiligen Geest in den Ouden, en van onzen Heere Jezus Christus zelf, en zijne apostelen, in den Nieuwen Testamente meermalen is gerecommandeerd, en tot meerdere bevalligheid, dienst onzer memorie, en dagelijks gebruik, gezangswijze van den wijzen en goedigen God zijner kerk overgeleverd. De Hebreën noemen dit boek Tehillim, of korter Tillim, dat is, lofzangen, of prijzingen, omdat een goed deel der psalmen van dien inhoud is. De Griekse overzetters hebben het woord Psalmen, en Psalter gebruikt. hetwelk ook in den Nieuwen Testamente, en voorts bij de Latijnen, en andere Christen natiën, als ook bij ons in onze taal behouden is, hoewel het Grieks woord eigenlijk ziet op alzulke gezangen, die op muziekinstrumenten, zijnde met de vingeren geraakt of geslagen, naar de wijze des Ouden Testaments, bij den openbaren godsdienst, in den tabernakel en tempel, gepast en gezongen werden. In het gemeen worden ze genoemd Davids psalmen, omdat David, door ene bijzondere gave des Heiligen Geestes in psalmdichten uitstekende (als 2 Sam. 23:1, 2. verhaald wordt) het meeste deel daarvan gemaakt heeft, zijnde de rest van andere profeten en mannen Gods gedicht, als Mozes, Asaf, enz. en van Ezra, na de Babylonische gevangenis, (als men houdt) in een boek en zulke orde als ze nu zijn, te zamen gebracht, zonder te volgen den tijd, in welken ieder psalm gemaakt zij. De Hebreën delen dit boek (dat van den Heere Christus het boek der Psalmen genoemd wordt, Luk. 20:42.) in vijf delen of boekskens, het eerste zich uitstrekkende tot het einde des 41 psalms, besloten met Amen, ja Amen: het tweede, tot het einde des 72. van gelijken besloten met Amen, ja Amen, en het einde van Davids gebeden: het derde tot het einde des 89. die ook besloten wordt met Amen, ja Amen: het vierde tot het einde des 106. waarvan het besluit is, Amen, Hallelujah: het vijfde tot het einde des 150. of laatsten psalms, eindigende met Hallelujah.",
     "chapters": [
         {
             "chapter": 1,
+            "summary": "Beschrijving van den wandel en de gelukzaligheid der vromen, en ter contrarie van den aard en ellendigen staat der goddelozen.",
             "verses": [
                 {
                     "verse": 1,
@@ -159,6 +161,7 @@
         },
         {
             "chapter": 2,
+            "summary": "Profetie van het koninkrijk des Messias, onzes Heeren Jezus Christus: met een ernstig bevel aan de koningen en regenten der aarde, dat zij zich dezen Koning met gehoorzaamheid zullen onderwerpen.",
             "verses": [
                 {
                     "verse": 1,
@@ -406,6 +409,7 @@
         },
         {
             "chapter": 3,
+            "summary": "David klaagt over de menigte en trotsheid zijner vijanden: troost en sterkt zich daartegen door zijn vertrouwen en gerustheid in God, en veelvoudige ondervinding zijns genadigen bijstands in verleden tijden, en bidt om zijne, en der kerk behoudenis.",
             "verses": [
                 {
                     "verse": 1,
@@ -555,6 +559,7 @@
         },
         {
             "chapter": 4,
+            "summary": "David bidt om genadige verhoring, bestraft zijne vijanden, en vermaant ze tot bekering; is verheugd, getroost, en gerust in Gods genade.",
             "verses": [
                 {
                     "verse": 1,
@@ -744,6 +749,7 @@
         },
         {
             "chapter": 5,
+            "summary": "David bidt en smeekt God angstiglijk om verhoring zijner aandachtige en vurige gebeden: en zich verzekerende van Gods gerechtigheid tegen zijne vijanden en goedgunstigheid tot hem, bidt met vertrouwen, voor zichzelven, tegen zijne goddeloze vijanden, en voor de ganse kerk.",
             "verses": [
                 {
                     "verse": 1,
@@ -975,6 +981,7 @@
         },
         {
             "chapter": 6,
+            "summary": "David zeer krank zijnde, draagt God zijne ellende voor, bidt zeer vuriglijk om genade en gezondheid, en verzekerd zijnde van verhoring, triomfeert over al zijne goddeloze vijanden.",
             "verses": [
                 {
                     "verse": 1,
@@ -1125,6 +1132,7 @@
         },
         {
             "chapter": 7,
+            "summary": "David bidt om verlossing van zijne wrede vijanden: protesteert heiliglijk van zijne onschuld, en begeert recht van God, profeterende dat God het ook zal doen, tot bescherming der vromen, ondergang en verderf zijner onboetvaardige vervolgers, en lof zijns heiligen naams.",
             "verses": [
                 {
                     "verse": 1,
@@ -1447,6 +1455,7 @@
         },
         {
             "chapter": 8,
+            "summary": "David verheft op het hoogste Gods majesteit, almachtigheid, en wonderbare regering: inzonderheid zijne onbegrijpelijke goedertierenheid en genade aan den ellendigen mens, in den Messias Jezus Christus.",
             "verses": [
                 {
                     "verse": 1,
@@ -1672,6 +1681,7 @@
         },
         {
             "chapter": 9,
+            "summary": "David dankt God met grote vreugde voor de victorie, die hij hem tegen zijne vijanden verleend had: bespot hun ijdelen roem en trotse aanslagen: prijst Gods gerechtigheid in het haten en straffen der goddelozen, en zijne trouw in het verlossen der verdrukte vromen, die hij nodigt tot Gods lof, en bidt wijders om continuatie van Gods genade, en vernietiging van de macht en aanslagen zijner vijanden.",
             "verses": [
                 {
                     "verse": 1,
@@ -1986,6 +1996,7 @@
         },
         {
             "chapter": 10,
+            "summary": "David, of, Gods kerk, of, David in den naam van Gods kerk, bidt vuriglijk tegen de vervolging en verdrukking der goddelozen, beschrijvende zeer levendig hun hoogmoed, goddeloosheid, en hunne wrede bloedige praktijken. Begeert Gods rechtvaardige wraak, die hij zich ook door geloof verzekert dat God doen zal.",
             "verses": [
                 {
                     "verse": 1,
@@ -2343,6 +2354,7 @@
         },
         {
             "chapter": 11,
+            "summary": "David, vernemende de spotterijen zijner vervolgers, die hun tijdverdrijf maakten van zijn droevig vluchten en zwerven, neemt toevlucht tot God, en verklaart zijn geloof van Gods voorzichtigheid, die beide, vromen en goddelozen, ziet, proeft, en richten zal.",
             "verses": [
                 {
                     "verse": 1,
@@ -2470,6 +2482,7 @@
         },
         {
             "chapter": 12,
+            "summary": "David bidt om zijne en der kerk behoudenis van de gemene boosheid, ontrouw, valsheid, bedriegerij, trotsheid en tirannie, die bij de regenten in zwang ging: en profeteert dat God hen richten en de vromen behouden zal, volgens de getrouwe beloften zijns woords.",
             "verses": [
                 {
                     "verse": 1,
@@ -2664,6 +2677,7 @@
         },
         {
             "chapter": 13,
+            "summary": "David klaagt over uitstel van Gods hulp: bidt dat hij toch om zijner eer wil, zijn nakend verderf voorkome: en triomfeert door geloof.",
             "verses": [
                 {
                     "verse": 1,
@@ -2765,6 +2779,7 @@
         },
         {
             "chapter": 14,
+            "summary": "David beschrijft de uiterste verdorvenheid en boosheid zijner vijanden in het bijzonder, en aller natuurlijke mensen in het gemeen, straft en dreigt ze: verlangt naar Gods heil, bijzonderlijk door den Messias, waarover hij in den geest verheugd is.",
             "verses": [
                 {
                     "verse": 1,
@@ -2917,6 +2932,7 @@
         },
         {
             "chapter": 15,
+            "summary": "David beschrijft een rechten burger van Sion, of lidmaat van Gods kerk, die niet zal verloren gaan in eeuwigheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -2997,6 +3013,7 @@
         },
         {
             "chapter": 16,
+            "summary": "David bidt om bewaring, met verzaking zijner verdiensten bij God, verfoeiing aller afgoderij, en ene blijde professie zijns geloofs in den Messias, door welken hij en alle gelovigen met God gemeenschap hebbende, der zalige opstanding en des eeuwigen levens zullen deelachtig zijn: ondertussen wordt de Heere Christus zelf hier ingevoerd, sprekende van zijn dood, opstanding, en eeuwige heerlijkheid, den zijnen ten beste.",
             "verses": [
                 {
                     "verse": 1,
@@ -3243,6 +3260,7 @@
         },
         {
             "chapter": 17,
+            "summary": "David, in vertrouwen dat zijne oprechtigheid en onschuld Gode zeer wel bekend zij, bidt om bewaring en bescherming tegen zijne vervolgers, die vermits hun tijdelijk geluk op aarde, den onschuldigen tirannelijk verdrukten: en troost zich in Gods heil, en de zalige hoop des eeuwigen levens.",
             "verses": [
                 {
                     "verse": 1,
@@ -3502,6 +3520,7 @@
         },
         {
             "chapter": 18,
+            "summary": "Zie den inhoud dezes psalms, op 2 Sam. kap. 22.",
             "verses": [
                 {
                     "verse": 1,
@@ -3815,6 +3834,7 @@
         },
         {
             "chapter": 19,
+            "summary": "David leert, dat Gods schepselen, inzonderheid de hemel en der zon loop, overvloediglijk betuigen van zijne macht, wijsheid, en gemene goedigheid, maar roemt bovenal de bijzondere genade, die hij aan zijn volk bewijst door de openbaring zijns zaligmakenden woords: waardoor David verlicht zijnde, zijn zondelijken staat bekent, biddende om reiniging, mitsgaders bewaring voor der zonden heerschappij, en dat hij Gode welbehaaglijk moge leven.",
             "verses": [
                 {
                     "verse": 1,
@@ -4085,6 +4105,7 @@
         },
         {
             "chapter": 20,
+            "summary": "Ene zegening en gebed der kerk voor den koning David, zullende uittrekken ten strijde: met een vast vertrouwen van victorie en triomf, door den hemelsen Koning, den Messias.",
             "verses": [
                 {
                     "verse": 1,
@@ -4260,6 +4281,7 @@
         },
         {
             "chapter": 21,
+            "summary": "David dankt God, voor zich, en in den naam der kerk, voor de ontvangene victoriën en den gezegenden staat zijns koninkrijks, zijnde een voorbeeld des eeuwigen Konings en koninkrijks van Jezus Christus: en profeteert de bestendigheid van beiden, mitsgaders den ondergang aller vijanden van dien, tot Gods lof.",
             "verses": [
                 {
                     "verse": 1,
@@ -4430,6 +4452,7 @@
         },
         {
             "chapter": 22,
+            "summary": "Alhoewel in dezen psalm enige dingen op David (als Christus' voorbeeld) kunnen geduid worden, zo blijkt nochtans uit den gansen inhoud, en den Nieuwen Testamente, dat David door den profetischen Geest principalijk den Heere Christus hier heeft ingevoerd, sprekende van zijn bitter lijden voor zijne kerk, mitsgaders zijne verhoging, en toekomende uitbreiding zijns geestelijken koninkrijks door de ganse wereld, en deszelfs gedurigheid, met verhaal van de weldaden die wij daarvan bekomen, om hem daarvoor te dienen, te eren, en te danken.",
             "verses": [
                 {
                     "verse": 1,
@@ -4938,6 +4961,7 @@
         },
         {
             "chapter": 23,
+            "summary": "David stelt in zijn eigen persoon, als in een spiegel, voor ogen, de gelukzaligheid van een oprecht kind Gods, zo in het lichamelijke, als in het geestelijke, onder het lieflijk beleid en de herderlijke voorzorg zijns genadigen Gods, in den oppersten Herder der zielen, onzen Heere Jezus Christus.",
             "verses": [
                 {
                     "verse": 1,
@@ -5074,6 +5098,7 @@
         },
         {
             "chapter": 24,
+            "summary": "David van God bericht zijnde, dat Salomo den tempel zou bouwen, en de ark des verbonds daarin laten brengen, bekent wel Gods recht en macht over den gansen aardbodem, maar verheugt zich allermeest over Gods bijzondere genade, die hij bewijst aan zijne kerk, welker lidmaten David hier beschrijft, en vermaant dat de ark (op welke God zijne tegenwoordigheid vertoonde) waardiglijk en eerbiediglijk mag worden ontvangen, als wezende dit ene afbeelding van de komst des Messias in den tabernakel zijns lichaams, en tot zijne kerk (zijnde Gods tempel en Christus' koninkrijk) waartoe mede gehoort zijne hemelvaart, om van daar als Koning der glorie zijne kerk te regeren.",
             "verses": [
                 {
                     "verse": 1,
@@ -5247,6 +5272,7 @@
         },
         {
             "chapter": 25,
+            "summary": "David benauwd zijnde van zijne vervolgers, neemt zijne toevlucht tot God, bekent zijne zonden, bidt om genade en vergeving, en dat God hem zijne wegen wille leren en daarin leiden, gelijk hij den zijnen gewoon is te doen, mitsgaders hem van zijne vijanden bevrijden, en zijne ganse kerk behouden.",
             "verses": [
                 {
                     "verse": 1,
@@ -5579,6 +5605,7 @@
         },
         {
             "chapter": 26,
+            "summary": "David bidt God om recht tegen zijne vijanden, betuigende voor hem zijne oprechtigheid, onschuld en godzaligheid: en zich verzekerende van verhoring, belooft Gode dankbaarheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -5739,6 +5766,7 @@
         },
         {
             "chapter": 27,
+            "summary": "David verhaalt, dat God zijn enige troost en toeverlaat zij in alle perikelen: en hoe hartelijk verlangen hij hebbe om in Gods huis altoos te zijn, daarom hij ook geduriglijk bidde: zich ondertussen in zijne omzwervingen ophoudende en sterkende door geloof, en geduldig wachten op de vervulling van Gods beloften, waartoe hij ook anderen vermaant.",
             "verses": [
                 {
                     "verse": 1,
@@ -6008,6 +6036,7 @@
         },
         {
             "chapter": 28,
+            "summary": "David bidt zeer vuriglijk voor zichzelven, en tegen zijne vijanden, welker goddeloosheid hij beschrijft: en gevoelende de vrucht zijns gebeds, looft hij God, en bidt om de behoudenis der ganse kerk.",
             "verses": [
                 {
                     "verse": 1,
@@ -6140,6 +6169,7 @@
         },
         {
             "chapter": 29,
+            "summary": "David vermaant de machtigen dezer wereld, om den waren God met zijne kerk te eren en te dienen, die zijne majesteit en macht betoont door donder, bliksem, en watervloeden: waarvan hij zijne behoorlijke eer alleenlijk ontvangt in zijne kerk, die hij ook zegent en behoudt.",
             "verses": [
                 {
                     "verse": 1,
@@ -6330,6 +6360,7 @@
         },
         {
             "chapter": 30,
+            "summary": "David dankt God voor zijne verlossing uit dodelijke perikelen, en vermaant de kerk om hetzelve met hem te doen, vanwege Gods onbegrijpelijke goedertierenheid, die hij in zijn eigen persoon merkelijk hebbe ondervonden; als hij door een gans onverwachten haastigen en schrikkelijken overval zeer ontzet en verbaasd zijnde, op zijn bidden ook zeer wonderbaarlijk en haastiglijk van God verlost is.",
             "verses": [
                 {
                     "verse": 1,
@@ -6516,6 +6547,7 @@
         },
         {
             "chapter": 31,
+            "summary": "David bidt God zeer vuriglijk om behoudenis, volgens zijn vertrouwen, dat hij alleen op hem stelt: om oorzaak van blijdschap te hebben, in plaats van zijn tegenwoordig bitter lijden, dat hem vrienden en vijanden, met woorden en werken, aandoen. En gevoelende de vrucht zijns gebeds, roemt hij Gods voorzorg en goedertierenheid over alle gelovigen, en bijzonderlijk over hemzelven.",
             "verses": [
                 {
                     "verse": 1,
@@ -6900,6 +6932,7 @@
         },
         {
             "chapter": 32,
+            "summary": "David leert hier, dat zij gelukzalig zijn, dien God de zonden vergeeft, en die ze oprechtelijk belijden: hetwelk hij met zijn eigen exempel en de gewoonte aller gelovigen bevestigt, waarschuwende voor hardnekkigheid; en vermanende tot blijdschap over Gods goedertierenheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -7096,6 +7129,7 @@
         },
         {
             "chapter": 33,
+            "summary": "Vermaning tot Gods lof, vanwege zijne Goddelijke eigenschappen, raad, woord, en werken, zo der schepping, als der regering, inzonderheid der mensen, tot vernietiging van der goddelozen aanslagen, en behoudenis zijner gelovigen, die zich daarover verblijden, en hem daarom bidden.",
             "verses": [
                 {
                     "verse": 1,
@@ -7404,6 +7438,7 @@
         },
         {
             "chapter": 34,
+            "summary": "David uit een groot perikel wonderbaarlijk verlost zijnde, vermaant alle gelovigen, dat zij Gods goedigheid, over hem en al de zijnen, te zamen met hem willen betrachten en roemen, in alle noden hem aanroepen, en betrouwen: Lerende wijders, dat het rechte middel van gelukzaligheid zij, den HEERE te vrezen, die alles bestierende, de goddelozen verdelgt, en de zijnen behoudt.",
             "verses": [
                 {
                     "verse": 1,
@@ -7731,6 +7766,7 @@
         },
         {
             "chapter": 35,
+            "summary": "David bidt God zeer vuriglijk, dat hij zijne zaak wille aannemen en voor hem tegen zijne vijanden strijden, opdat hij hem daarvoor moge loven en danken: beschrijft zijner vijanden lagen, valsheid, ondankbaarheid, en vertwijfelde boosheid, begerende rechtvaardige wraak, tot Gods eer, zijner behoudenis, en aller vromen blijdschap.",
             "verses": [
                 {
                     "verse": 1,
@@ -8135,6 +8171,7 @@
         },
         {
             "chapter": 36,
+            "summary": "David zeer ontsteld zijnde over de gruwelijke goddeloosheid der bozen, verwondert zich dies te meer over de grondeloze wijsheid, gerechtigheid, en goedertierenheid des HEEREN, die in zulk ene verwarring alle schepselen in orde houdende, zich bewijst een zeer gunstigen Heiland zijner kerk, om welker (als ook zijn eigen) behoudenis, David God bidt, en voorzegt der goddelozen val.",
             "verses": [
                 {
                     "verse": 1,
@@ -8312,6 +8349,7 @@
         },
         {
             "chapter": 37,
+            "summary": "David onderwijst en sterkt de gelovigen tegen het tijdelijk geluk der goddelozen, en vermaant ze hunne goddeloosheid niet na te volgen, maar heiliglijk te leven, en God te vertrouwen: omdat der goddelozen geluk kort, en het einde onzalig en vervloekt is, daar God ter contrarie zijne kinderen, in alles wat hun overkomt, met zijne vaderlijke gunst vergezelschapt, en hun een zalig einde verleent.",
             "verses": [
                 {
                     "verse": 1,
@@ -8887,6 +8925,7 @@
         },
         {
             "chapter": 38,
+            "summary": "David zijnde in ene zware krankte, of groten jammer, verhaalt en beklaagt zijne ellende, veroorzaakt door zijne zonden: bidt God angstelijk om vergeving, genade en hulp, leggende hem voor de ontrouwigheid zijner vrienden, en wreedheid zijner vijanden.",
             "verses": [
                 {
                     "verse": 1,
@@ -9175,6 +9214,7 @@
         },
         {
             "chapter": 39,
+            "summary": "David voorgenomen hebbende zich met werken of woorden niet te vergrijpen, over der goddelozen voorspoed, of zijne ellende, bekent nochtans in menselijke zwakheid vervallen te zijn. doch zich beter bedenkende, en de nietigheid des mensen, en zijns levens, betrachtende, stelt zijne hoop in God, dien hij bidt om vergeving zijner zonden, en genade in zijn vreemdelingschap, en lijden.",
             "verses": [
                 {
                     "verse": 1,
@@ -9403,6 +9443,7 @@
         },
         {
             "chapter": 40,
+            "summary": "David profeteert hier, onder zijn voorbeeld, van des Heeren Christus' bitter en geduldig lijden, vurig bidden en wonderbare verlossing: voorts, van de afschaffing der offeranden des Ouden Testaments door Christus' enige offerande, en van de predicatie des Evangelies in de kerk der Joden en heidenen, mitsgaders van de beschaamdheid en den ondergang aller vijanden, en de vreugde aller gelovigen, die zijn heil beminnen, en God daarover groot maken.",
             "verses": [
                 {
                     "verse": 1,
@@ -9709,6 +9750,7 @@
         },
         {
             "chapter": 41,
+            "summary": "David in ene zware krankheid, of andere benauwdheid, vervallen zijnde, beschrijft den zegen, dien degene van God ontvangen zal, die zich godzaliglijk en medelijdiglijk draagt tegen den bedrukte. Bidt God om genade, en klaagt zeer beweeglijk over de bitterheid zijner valse vrienden, bijzonderlijk over de ontrouw eens vriends, die een voorbeeld was van den verrader Judas: doch verzekert zich van Gods gunst, en looft hem hartelijk.",
             "verses": [
                 {
                     "verse": 1,
@@ -9953,6 +9995,7 @@
         },
         {
             "chapter": 42,
+            "summary": "De profeet klaagt bitterlijk, in zijne ballingschap, over het ontberen des openbaren godsdiensts, en de godslasteringen zijner vijanden, waardoor zijn geest overstelpt wordt: Doch hij verwekt zijne ziel weder tot ene vaste hoop, en vertrouwen op Gods genade.",
             "verses": [
                 {
                     "verse": 1,
@@ -10195,6 +10238,7 @@
         },
         {
             "chapter": 43,
+            "summary": "David bidt om recht tegen zijne wrede en arglistige vijanden: klaagt God zijn nood, begeert genadige vervulling zijner beloften, en richt zijne verslagene ziel op door geloof en vertrouwen.",
             "verses": [
                 {
                     "verse": 1,
@@ -10295,6 +10339,7 @@
         },
         {
             "chapter": 44,
+            "summary": "De kerk troost en sterkt zichzelve door betrachting van Gods vorige weldaden, maar stelt hem daartegen wijdlopig en zeer klagelijk voor, haar tegenwoordigen ellendigen staat onder het geweld harer vijanden, waarin zij protesterende van hare volstandigheid in geloof en gehoorzaamheid, smeekt om verlossing.",
             "verses": [
                 {
                     "verse": 1,
@@ -10616,6 +10661,7 @@
         },
         {
             "chapter": 45,
+            "summary": "Een uitnemend profetisch bruiloftslied, bij occasie van het huwelijk van Salomo met Farao's dochter, gedicht over het geestelijk huwelijk des Bruidegoms Jezus Christus met zijne lieve bruid, de algemene kerk der Joden en heidenen.",
             "verses": [
                 {
                     "verse": 1,
@@ -10963,6 +11009,7 @@
         },
         {
             "chapter": 46,
+            "summary": "De profeet beschrijft het vertrouwen en den zekeren staat der kerk onder de bescherming des HEEREN, die hij aan haar met ene wonderbare verlossing bewezen had: vermanende een ieder om dit werk Gods, en andere dergelijke, te betrachten, tot grootmaking zijns heiligen naams.",
             "verses": [
                 {
                     "verse": 1,
@@ -11175,6 +11222,7 @@
         },
         {
             "chapter": 47,
+            "summary": "Een triomfpsalm der kerk, ter ere haars Konings Jezus Christus, in zijne hemelvaart, afgebeeld door het opbrengen der ark des verbonds in Sion, en in den tempel: met ene vermaning aan alle volken, en profetie van de beroeping der heidenen.",
             "verses": [
                 {
                     "verse": 1,
@@ -11308,6 +11356,7 @@
         },
         {
             "chapter": 48,
+            "summary": "De profeet beschrijft de heerlijkheid en gelukzaligheid der kerk, onder de figuur van de stad Jeruzalem, welke van God wonderbaarlijk tegen zeer machtige vijanden beschermd was, volgens zijne belofte, en vorige wonderen, waardoor God geroemd en de kerk getroost wordt, met ene vermaning aan alle gelovigen, dat zij de schoonheid en vastigheid der kerk tot eeuwige gedachtenis naarstelijk willen aanmerken.",
             "verses": [
                 {
                     "verse": 1,
@@ -11557,6 +11606,7 @@
         },
         {
             "chapter": 49,
+            "summary": "De profeet, hebbende alle mensen vermaand tot opmerking, maakt ene tegenstelling van het ijdel vertrouwen der wereldse mensen op hun rijkdom, macht, en eer in dit vergankelijk leven; en van het heilig vertrouwen der gelovigen op God, die hen uit de doden zal opwekken en het eeuwig leven schenken: vermanende daarom alle gelovigen, niet te vrezen voor den rijkdom of macht van enig werelds mens.",
             "verses": [
                 {
                     "verse": 1,
@@ -11954,6 +12004,7 @@
         },
         {
             "chapter": 50,
+            "summary": "De profeet voert God in, als komende met grote majesteit om zijn volk solemnelijk te richten; sterkelijk betuigende, waarin de ware en God aangename godsdienstigheid niet besta, en waarin zij ter contrarie besta: met ene heftige overtuiging der Godvergetende huichelaren en verbondbrekers, dreiging van eeuwig verderf, zo zij zich niet beteren, en belofte van zaligheid aan degenen die hem recht dienen.",
             "verses": [
                 {
                     "verse": 1,
@@ -12279,6 +12330,7 @@
         },
         {
             "chapter": 51,
+            "summary": "David in zware zonden gevallen, en van God door den profeet Nathan bestraft, en opgewekt zijnde, bidt zeer vuriglijk om genade en vergeving door den Messias, met bekentenis niet alleen dezer zonden, maar ook zijner aangeborene verdorvenheid: begeert wijders, dat God zijn Heiligen Geest in hem vernieuwe, opdat hij door dien mag worden ondersteund, en anderen van hem geleerd, belovende Gode dankbaarheid met oprechte boetvaardigheid: en bidt eindelijk voor de behoudenis der ganse kerk.",
             "verses": [
                 {
                     "verse": 1,
@@ -12625,6 +12677,7 @@
         },
         {
             "chapter": 52,
+            "summary": "David straft Doëgs goddelozen hoogmoed, en verraderlijke trouweloosheid: verkondigt hem Gods oordelen, waardoor de kerk oorzaak zal hebben om God te vrezen, en Doëg te bespotten: troost en verheugt zichzelven door het geloof van Gods bestendige goedertierenheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -12846,6 +12899,7 @@
         },
         {
             "chapter": 53,
+            "summary": "Zie den inhoud dezes psalms op den veertienden psalm.",
             "verses": [
                 {
                     "verse": 1,
@@ -12951,6 +13005,7 @@
         },
         {
             "chapter": 54,
+            "summary": "David van de Zifieten bij Saul verraden zijnde, bidt God om bescherming, en rechtvaardige straf zijner vijanden, met vertrouwen van verhoring, en belofte van dankbaarheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -13094,6 +13149,7 @@
         },
         {
             "chapter": 55,
+            "summary": "David zijnde in perikel van omsingeld en overvallen te worden, klaagt God zijne benauwdheid, en bidt zeer angstiglijk om vernietiging van de aanslagen zijner vijanden, welker wreedheid, valsheid en trouweloosheid (bijzonderlijk van één) hij Gode voordraagt, doch profeterende hun ondergang, en zich verzekerende van Gods verhoring, sterkt zichzelven en alle gelovigen in het vertrouwen op God, die de vromen behoudt, en de goddelozen verdoet.",
             "verses": [
                 {
                     "verse": 1,
@@ -13510,6 +13566,7 @@
         },
         {
             "chapter": 56,
+            "summary": "David door Sauls gestadige vervolging in handen der Filistijnen gekomen zijnde, klaagt tot God over al zijn lijden, wenen en zwerven, bidt om genade en zijner vijanden straf, roemt Gods woord, vertrouwt op de vervulling, en belooft daarvoor dankbaarheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -13749,6 +13806,7 @@
         },
         {
             "chapter": 57,
+            "summary": "David voor Saul vluchtende, bidt God om genade en bescherming, waarvan hij zich ook verzekert, en beschrijvende de bitterheid zijner vijanden, voorzegt hun val, en is bereid om God te loven.",
             "verses": [
                 {
                     "verse": 1,
@@ -13956,6 +14014,7 @@
         },
         {
             "chapter": 58,
+            "summary": "David verwijt Sauls raadsheren en hovelingen hunne onrechtvaardigheid, goddeloosheid en verstoktheid, en bidt God, dat hij hunne macht breke, en make dat zij in hunne raadslagen haastelijk vergaan en verdwijnen, tot zijner eer, en der vromen vreugde.",
             "verses": [
                 {
                     "verse": 1,
@@ -14193,6 +14252,7 @@
         },
         {
             "chapter": 59,
+            "summary": "David in perikel zijnde, dat Sauls officieren hem zouden grijpen en doden, bidt God om verlossing, verhaalt zijne onschuld, en zijner vijanden bloeddorstigheid en razernij, waartegen hij stelt zijn vertrouwen op God, dien hij bidt, dat hij ze anderen tot een spiegel zijner wraak voorstelle, hun hoogmoed dempe, en in ellende verandere: en belooft Gode dankbaarheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -14521,6 +14581,7 @@
         },
         {
             "chapter": 60,
+            "summary": "David victorie van God verkregen hebbende tegen zijne vijanden, vergelijkt, tot Gods lof, den vorigen ellendigen toestand des lands met den tegenwoordigen onder zijn koninkrijk: triomfeert over Gods bijstand en beloften, met bidden en vertrouwen van vordere vervulling tegen de rest zijner vijanden.",
             "verses": [
                 {
                     "verse": 1,
@@ -14799,6 +14860,7 @@
         },
         {
             "chapter": 61,
+            "summary": "David gevlucht en in groot perikel zijnde, bidt om verlossing, naar zijn geloof, en Gods voorgaande weldaden: vertrouwende dat God hem hier zijn leven zal verlengen, en hierna het eeuwige schenken, om des Messias' wil, van wiens onvergankelijk koninkrijk hij profeteert, met belofte van dankbaarheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -14962,6 +15024,7 @@
         },
         {
             "chapter": 62,
+            "summary": "David betuigt veelvoudiglijk zijne gerustheid in God, tegen al de raadslagen en praktijken zijner vijanden, en vermaant alle gelovigen van gelijken te doen: aftrekkende hun vertrouwen van mensen, en alle ijdele, bedrieglijke, en onrechtvaardige middelen, en vertrouwende alleen op God, die, volgens zijn woord, alleen machtig, barmhartig, en rechtvaardig is.",
             "verses": [
                 {
                     "verse": 1,
@@ -15204,6 +15267,7 @@
         },
         {
             "chapter": 63,
+            "summary": "David omzwervende in de woestijn, klaagt God zeer bitterlijk, dat hij uit Gods huis en van de uitwendige oefening des godsdiensts (dien hij zeer hoog verheft) gebannen was: troost zich nochtans in Gods gunst en beschutting, en voorzegt zijner bloeddorstige vervolgers ondergang, en zijne toekomende vreugde.",
             "verses": [
                 {
                     "verse": 1,
@@ -15426,6 +15490,7 @@
         },
         {
             "chapter": 64,
+            "summary": "David bidt God, dat hij hem behoede en berge voor zijne vijanden, welker listige, wrede en goddeloze praktijken hij beschrijft, voorzeggende meteen, hun ondergang, tot Gods eer, en der vromen vreugde.",
             "verses": [
                 {
                     "verse": 1,
@@ -15581,6 +15646,7 @@
         },
         {
             "chapter": 65,
+            "summary": "David looft God, eerst vanwege der geestelijke gaven, die hij over zijne gemeente uitstort in Christus, in welken, als Gods rechten tempel, de gebeden verhoord, de zonden vergeven, en alle genadegaven rijkelijk verleend worden. Daarna vanwege des tijdelijken zegens, en der weldaden, die hij den mensen in het gemeen, zo in de regering der wereld, als in den overvloed van lichamelijke nooddruftigheden, mededeelt.",
             "verses": [
                 {
                     "verse": 1,
@@ -15812,6 +15878,7 @@
         },
         {
             "chapter": 66,
+            "summary": "De profeet vermaant een iegelijk tot Gods lof, over zijne wonderbare werken, bijzonderlijk over de verlossingen zijner kerk uit allerlei noden, waarmede hij ze beproeft, daarnevens als een patroon van recht bidden en danken, voorstellende zijn eigen exempel en ondervinding.",
             "verses": [
                 {
                     "verse": 1,
@@ -16102,6 +16169,7 @@
         },
         {
             "chapter": 67,
+            "summary": "De gemeente bidt met vertrouwen, dat Gods rijk in Christus onder de heidenen uitgebreid, en met allen geestelijken en lichamelijken zegen moge worden begenadigd.",
             "verses": [
                 {
                     "verse": 1,
@@ -16185,6 +16253,7 @@
         },
         {
             "chapter": 68,
+            "summary": "Bij het opbrengen van de ark des verbonds in Sion, vermaant David, dat men God love over zijne wonderbare liefde en kracht, door dewelke hij zijn volk uit Egypte verlost, door de woestijn geleid, in Kanaän gevoerd en geplant, hunne vijanden gedempt, en Sion tot zijne en zijner ark woonstede verkoren heeft: onder welke zaken hij zich in den geest verheugt over onzen Heere Jezus Christus, bijzonderlijk over zijne verrijzenis en hemelvaart, mitsgaders de heilzame gaven en weldaden, die de kerk der Joden en heidenen daarvan geniet, zo op aarde, als in het hemels Kanaän, om God eeuwiglijk te prijzen.",
             "verses": [
                 {
                     "verse": 1,
@@ -16868,6 +16937,7 @@
         },
         {
             "chapter": 69,
+            "summary": "David (mitsgaders de Heere Christus onder zijn voorbeeld) klaagt tot God over zijn menigvuldig zwaar lijden, bidt vuriglijk om verlossing, geeft zijne verstokte vijanden over ten rechtvaardigen verderve, en prijst God voor de behoudenis zijner kerk.",
             "verses": [
                 {
                     "verse": 1,
@@ -17383,6 +17453,7 @@
         },
         {
             "chapter": 70,
+            "summary": "David bidt God om haastige hulp, beschaming zijner trotse vijanden, en vreugde der vromen, tot grootmaking zijns heiligen naams.",
             "verses": [
                 {
                     "verse": 1,
@@ -17446,6 +17517,7 @@
         },
         {
             "chapter": 71,
+            "summary": "De profeet zijnde in perikel van achterhaald en overvallen te worden, protesteert van zijn vertrouwen op God alleen, dien hij bidt om haastige verlossing van zijne listige en wrede vijanden, volgens de gunst, die hij hem tevoren, ja van der jeugd aan, bewezen heeft, gevende hem altoos oorzaak om zijn naam te loven, dat hij ook bestendiglijk belooft te doen, biddende meteen, om volstandigheid, en behoudenis in zijn ouderdom, en daarop vertrouwende, belooft Gode solemnele dankbaarheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -17812,6 +17884,7 @@
         },
         {
             "chapter": 72,
+            "summary": "David kort voor zijn dood, bidt voor Salomo, en voorzegt een zeer gezegenden en gelukkigen staat zijns koninkrijks, als zijnde een voorbeeld des koninkrijks van Christus, over welks eeuwigheid, uitbreiding, heerlijkheid, en genaderijken staat hij zich ten uiterste door geloof verheugt, besluitende met ene hartelijke dankzegging.",
             "verses": [
                 {
                     "verse": 1,
@@ -18167,6 +18240,7 @@
         },
         {
             "chapter": 73,
+            "summary": "De profeet beschrijft, door zijn exempel, de zware aanvechting, die de gelovigen hebben over den voorspoed der goddelozen en het kruis der vromen, wijzende den rechten weg, om deze zwarigheid te overwinnen, met betrachting van Gods wijze regering, die den goddelozen strekt tot overtuiging en verderf, maar den vromen ten beste, bijzonderlijk opdat zij leren hun volkomen genoegen alleen te nemen in Gods genade en zalige gemeenschap.",
             "verses": [
                 {
                     "verse": 1,
@@ -18608,6 +18682,7 @@
         },
         {
             "chapter": 74,
+            "summary": "De kerk Gods klaagt over de gruwelijke verwoestingen, die de vijanden overal, bijzonderlijk in den tempel en synagogen, hadden aangericht: en hem voordragende des vijands wreedheid en godslasteringen, het tegenwoordig gebrek van Gods gewoonlijke genadetekenen, zijne voorgaande wonderen en weldaden, den ellendigen staat zijner beminde en weerloze kerk, en de vastigheid zijns verbonds, bidt om verlossing, tot zijner eer, en der vijanden beschaamdheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -19018,6 +19093,7 @@
         },
         {
             "chapter": 75,
+            "summary": "David dankt God, met alle vromen, voor de genadige verandering der zaken in Israël, en belooft, als hij van God (die de auteur is van verhogen en vernederen) koning over Israël zal gemaakt zijn, dat hij godzaliglijk zal regeren, straffende de goddelozen, en de vromen verhogende, en God dankende, die de vromen wel laat drinken uit den beker zijns toorns, maar de goddelozen den droesem uitzuipen.",
             "verses": [
                 {
                     "verse": 1,
@@ -19223,6 +19299,7 @@
         },
         {
             "chapter": 76,
+            "summary": "De profeet dankt God voor zijne genadige tegenwoordigheid, aan zijn volk bewezen door ene wonderbare verlossing van trotse en machtige vijanden, welker trots, toorn, en macht God door zijn ijver en toorn vernietigd heeft: met vermaning om God te aanbidden, en te loven.",
             "verses": [
                 {
                     "verse": 1,
@@ -19435,6 +19512,7 @@
         },
         {
             "chapter": 77,
+            "summary": "De profeet beschrijft in zijn exempel, zeer levendig, de aanvechting, die de gelovigen hebben, zo wanneer zij de gunstige tegenwoordigheid Gods niet gewaar worden; mitsgaders de overhand des geestes, die zich in geloof weder opricht en sterkt, door de betrachting van Gods getrouwe beloften, en voorgaande weldaden.",
             "verses": [
                 {
                     "verse": 1,
@@ -19759,6 +19837,7 @@
         },
         {
             "chapter": 78,
+            "summary": "De profeet vermaand hebbende tot opmerking, lering, en prediking van Gods woord en werken, verhaalt in het lange Gods vaderlijke liefde en langdurige lankmoedigheid, door dewelke hij gestreden hebbende tegen de menigvuldige ondankbaarheid zijns volks, eindelijk Silo verlaten, en de andere stammen voorbijgaande, Sion in Juda tot de plaats zijns godsdiensts, en David uit den stam Juda, tot het koninkrijk verkoren heeft, zijnde een voorbeeld van Christus' eeuwig koninkrijk.",
             "verses": [
                 {
                     "verse": 1,
@@ -20772,6 +20851,7 @@
         },
         {
             "chapter": 79,
+            "summary": "Gods gemeente beklaagt zich over de uiterste wreedheid der vijanden, die Jeruzalem en den tempel hadden verwoest, en bidt hem, dat hij, mits vergetende en verzoenende hare zonden, om zijner eer wil, haar genadiglijk en spoediglijk verlosse, en de vijanden straffe, tot eeuwigen lof zijns naams.",
             "verses": [
                 {
                     "verse": 1,
@@ -20984,6 +21064,7 @@
         },
         {
             "chapter": 80,
+            "summary": "De psalmist klaagt over den ellendigen stand der kerk, dewijl de vorige menigvuldige weldaden van God aan haar bewezen, nu veranderd waren in benauwdheden en vervolgingen, biddende om verlossing uit dezelve, met belofte van dankbaarheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -21338,6 +21419,7 @@
         },
         {
             "chapter": 81,
+            "summary": "De profeet vermaant het volk, God den HEERE hogelijk te loven, vanwege de veelvoudige weldaden en verlossingen die God aan hetzelve gedaan had: met klacht over hun ongehoorzaamheid, die hun tot schade was gereikende.",
             "verses": [
                 {
                     "verse": 1,
@@ -21648,6 +21730,7 @@
         },
         {
             "chapter": 82,
+            "summary": "De psalmist getuigt, dat God in het gericht presideert: En hij vermaant de richters huns ambts, bestraffende hun onverstand en onachtzaamheid: met dreiging van straf.",
             "verses": [
                 {
                     "verse": 1,
@@ -21811,6 +21894,7 @@
         },
         {
             "chapter": 83,
+            "summary": "Ene klacht der gemeente Gods over de raadslagen der goddelozen tegen haar: Biddende, dat hij dezelve wille straffen, gelijk hij eertijds de vervolgers zijns volks gestraft heeft.",
             "verses": [
                 {
                     "verse": 1,
@@ -22084,6 +22168,7 @@
         },
         {
             "chapter": 84,
+            "summary": "De profeet geeft zijns harten droefenis te kennen, omdat hij bij de vergadering der gelovigen niet mocht wezen, verklarende de gelukzaligheid dergenen dien zulks mocht gebeuren: Wensende en biddende, daar wederom te mogen verschijnen.",
             "verses": [
                 {
                     "verse": 1,
@@ -22306,6 +22391,7 @@
         },
         {
             "chapter": 85,
+            "summary": "De psalmist stelt God voor ogen de verlossingen die hij eertijds zijn volke gedaan heeft, hem biddende dat hij ook voortaan zijner gemeente zulke genade wille bewijzen, belovende daarop zich te willen verlaten.",
             "verses": [
                 {
                     "verse": 1,
@@ -22523,6 +22609,7 @@
         },
         {
             "chapter": 86,
+            "summary": "David in grote zwarigheid vervallen zijnde, neemt met den gebede zijn toevlucht tot zijn goedertieren en almachtigen God, hem biddende om genadige verlossing uit dezelve, tot zijn troost, en tot schande zijner vijanden, belovende God dankbaarheid daarvoor te bewijzen.",
             "verses": [
                 {
                     "verse": 1,
@@ -22746,6 +22833,7 @@
         },
         {
             "chapter": 87,
+            "summary": "De profeet spreekt in dezen psalm van de heerlijkheid der gemeente Gods: mitsgaders van den aanwas, en uitbreiding derzelve onder de heidenen door de komst van Christus.",
             "verses": [
                 {
                     "verse": 1,
@@ -22908,6 +22996,7 @@
         },
         {
             "chapter": 88,
+            "summary": "Een gebed des profeten, stellende voor ogen de aanvechtingen, en menigvuldige zwarigheden die hij geleden heeft: lerende alle gelovigen, dat zij zich in tegenspoed tot God zullen keren, en van hem troost verwachten.",
             "verses": [
                 {
                     "verse": 1,
@@ -23205,6 +23294,7 @@
         },
         {
             "chapter": 89,
+            "summary": "De psalmist looft God vanwege zijne goeddadigheid, en ook vanwege de getrouwigheid in het houden zijns verbonds met David, (die hier ook als een voorbeeld van Christus wordt voorgesteld) en met de gelovigen opgericht: Alsook vanwege zijne grote macht, en zorg over zijne kerk: doch hij klaagt ook over de zware verdrukkingen, die der gemeente Gods wedervaren zijn, biddende om verlossing uit dezelve.",
             "verses": [
                 {
                     "verse": 1,
@@ -24051,6 +24141,7 @@
         },
         {
             "chapter": 90,
+            "summary": "Mozes lovende Gods voorzichtigheid en macht, beschrijft de zwakheid, ellende, en kortheid des menselijken levens: God biddende, dat hij hem, en alle mensen dezelve recht lere kennen.",
             "verses": [
                 {
                     "verse": 1,
@@ -24353,6 +24444,7 @@
         },
         {
             "chapter": 91,
+            "summary": "De psalmist stelt hier de gelegenheid die het in deze wereld heeft met alle godzaligen, verhalende de menigvuldige weldaden, die degenen ontvangen die zich ganselijk op den HEERE verlaten.",
             "verses": [
                 {
                     "verse": 1,
@@ -24608,6 +24700,7 @@
         },
         {
             "chapter": 92,
+            "summary": "De profeet leert alle mensen God loven, vanwege zijne grote werken, en vanwege zijne rechtvaardigheid over de bozen, en zijne goedertierenheid over de godzaligen.",
             "verses": [
                 {
                     "verse": 1,
@@ -24809,6 +24902,7 @@
         },
         {
             "chapter": 93,
+            "summary": "De psalmist verhaalt en verheft in dezen psalm, de majesteit, kracht, en heiligheid van Christus' koninkrijk, tot bescherming zijner gemeente.",
             "verses": [
                 {
                     "verse": 1,
@@ -24904,6 +24998,7 @@
         },
         {
             "chapter": 94,
+            "summary": "De profeet bidt God dat hij wraak doe over de tirannen en goddelozen, die hij hier beschrijft, hun aanwijzende Gods voorzichtigheid in het scheppen en regeren der wereld, en hij troost de godzaligen met de hulp, en verlossingen, die de HEERE gewoon is den zijnen te bewijzen.",
             "verses": [
                 {
                     "verse": 1,
@@ -25205,6 +25300,7 @@
         },
         {
             "chapter": 95,
+            "summary": "Ene vermaning tot lof, dienst, en gehoorzaamheid Gods, vanwege zijne grootheid: Mitsgaders ene afrading van het hart zo niet te verharden gelijk Israël gedaan had, hetwelk deshalve niet is ingegaan tot zijne rust.",
             "verses": [
                 {
                     "verse": 1,
@@ -25379,6 +25475,7 @@
         },
         {
             "chapter": 96,
+            "summary": "Alle inwoners der aarde, des hemels, en der zee, worden vermaand God te loven vanwege zijne grootheid, majesteit, heerlijkheid, schepping, en wijze regering der wereld, en alles dat erin is: en bijzonderlijk vanwege de genade des Nieuwen Testaments in de beroeping der heidenen.",
             "verses": [
                 {
                     "verse": 1,
@@ -25589,6 +25686,7 @@
         },
         {
             "chapter": 97,
+            "summary": "Ene beschrijving der majesteit des rijks Gods, en de vreugde der godzaligen vanwege zijne gerechtigheid en gericht over de afgodendienaars: Mitsgaders ene vermaning tot godzaligheid en geestelijke blijdschap.",
             "verses": [
                 {
                     "verse": 1,
@@ -25790,6 +25888,7 @@
         },
         {
             "chapter": 98,
+            "summary": "De profeet vermaant de Joden, alsook de heidenen, ja alle creaturen, dat zij God zullen loven, vanwege zijne goedertierenheid, zijne waarheid, heil, en verlossing door Christus.",
             "verses": [
                 {
                     "verse": 1,
@@ -25948,6 +26047,7 @@
         },
         {
             "chapter": 99,
+            "summary": "In dezen psalm wordt gesproken van de macht des HEEREN, mitsgaders van zijne gerechtigheid, en goedertierenheid over zijn volk: met ene vermaning, door het exempel van Mozes en Aäron, om God in zijn gemeente te loven.",
             "verses": [
                 {
                     "verse": 1,
@@ -26126,6 +26226,7 @@
         },
         {
             "chapter": 100,
+            "summary": "De gemeente wordt vermaand God te loven, vanwege zijne genade, goedertierenheid en getrouwigheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -26216,6 +26317,7 @@
         },
         {
             "chapter": 101,
+            "summary": "David stelt hier zichzelven, en zijn hofgezin, een ieder tot een exempel, betuigende, dat hij de vromen zou vereren en verheffen, maar de bozen straffen, en van zich drijven.",
             "verses": [
                 {
                     "verse": 1,
@@ -26344,6 +26446,7 @@
         },
         {
             "chapter": 102,
+            "summary": "De gemeente klaagt zeer vanwege hare zware ellende, biddende om verlossing uit dezelve, en zich verkwikkende in Gods altijddurende barmhartigheid, en in de eeuwige oneindige macht des HEEREN, dien zij daarvoor belooft te zullen prijzen en danken. En wordt onder de verlossing van de gevangenis van Babel, en herbouwing van den tempel en stad, mede verstaan de verlossing door Christus, en beroeping der heidenen tot zijne gemeenschap.",
             "verses": [
                 {
                     "verse": 1,
@@ -26800,6 +26903,7 @@
         },
         {
             "chapter": 103,
+            "summary": "David vermaant en verwekt zichzelven om God te loven voor de menigvuldige genaden zo aan hem, als aan de ganse gemeente bewezen, welke hij in zijn woord, als in zijne werken, deed blijken; vermanende dieshalve alle creaturen dat zij God met hem zouden loven en prijzen.",
             "verses": [
                 {
                     "verse": 1,
@@ -27074,6 +27178,7 @@
         },
         {
             "chapter": 104,
+            "summary": "De profeet verwekkende zichzelven tot den lof Gods, doet een treffelijk verhaal van des HEEREN grote macht, hoogheid, en wijsheid, blijkende zo aan de schepping, als aan de regering, en gestadige onderhouding aller dingen, belovende dat hij dezelve zal roemen al zijn leven, vervloekende de ondankbaarheid der goddelozen.",
             "verses": [
                 {
                     "verse": 1,
@@ -27699,6 +27804,7 @@
         },
         {
             "chapter": 105,
+            "summary": "De profeet vermaant het volk Gods, God te loven en te prijzen, ten aanzien zijner wonderen en weldaden: met een verhaal der getrouwigheid zijner beloften gedaan en bewezen aan Abraham, aan Jozef, en aan Jakob in Egypte, alsook der wonderheden door en aan Mozes, en de Israëlieten in de woestijn gedaan.",
             "verses": [
                 {
                     "verse": 1,
@@ -28472,6 +28578,7 @@
         },
         {
             "chapter": 106,
+            "summary": "Ene vermaning tot lof en prijs des HEEREN, met bede om vergeving der zonden, die het volk Gods bekent gedaan te hebben, alsook hunne vaders, waarbij gevoegd wordt een kort verhaal van der Israëlieten wederspannigheid in de woestijn, en de barmhartigheid Gods hun bewezen, besluitende met een gebed en lof des HEEREN.",
             "verses": [
                 {
                     "verse": 1,
@@ -29233,6 +29340,7 @@
         },
         {
             "chapter": 107,
+            "summary": "De psalmist vermaant tot prijs en lof des HEEREN alle bevrijden uit de hand hunner wederpartijders, alle dwalenden in vreemdelingschap, alle gevangenen, en kranken, alle zeevarenden, en voorts alle andere mensen vanwege de veranderingen in elken lande en persoon, door Gods regering, prijzende degenen die dit wel waarnemen.",
             "verses": [
                 {
                     "verse": 1,
@@ -29868,6 +29976,7 @@
         },
         {
             "chapter": 108,
+            "summary": "David verwekt zichzelven tot prijs en lof des HEEREN, tegelijk God biddende om zijn bijstand, met vast vertrouwen dat hij door de goedgunstigheid deszelven de overhand over zijne vijanden hebben zou.",
             "verses": [
                 {
                     "verse": 1,
@@ -30064,6 +30173,7 @@
         },
         {
             "chapter": 109,
+            "summary": "David klaagt over zijne valse aanklagers, die hem kwaad voor goed vergolden, wensende door profetische ingeving, den verstokten, en hun geslachte, alle ongeluk: En God biddende om heil en verlossing uit zijn grote ellende, belovende te zullen dankbaar wezen.",
             "verses": [
                 {
                     "verse": 1,
@@ -30526,6 +30636,7 @@
         },
         {
             "chapter": 110,
+            "summary": "In dezen psalm (zijnde een kort begrip des gansen Evangelies) spreekt David van de beroeping van Jezus Christus tot het geestelijk koninkrijk zijner gemeente, en zijn eeuwig priesterdom: Tegelijk stelt hij voor ogen, de geweldige overwinning over zijne vijanden, en zijne triomf over dezelve.",
             "verses": [
                 {
                     "verse": 1,
@@ -30733,6 +30844,7 @@
         },
         {
             "chapter": 111,
+            "summary": "De profeet vermaant alle mensen, met zijn exempel, God te loven, verhalende de heerlijkheid zijner werken, vermanende een iegelijk tot godsdienstigheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -30877,6 +30989,7 @@
         },
         {
             "chapter": 112,
+            "summary": "Een lof der godzaligen, die ene belofte hebben des tegenwoordigen, en des toekomenden levens, en welker voorspoed den goddelozen een hartzeer is.",
             "verses": [
                 {
                     "verse": 1,
@@ -31027,6 +31140,7 @@
         },
         {
             "chapter": 113,
+            "summary": "Ene vermaning aan alle mensen om God te loven, die de ellendigen en ootmoedigen altijd bijstaat.",
             "verses": [
                 {
                     "verse": 1,
@@ -31139,6 +31253,7 @@
         },
         {
             "chapter": 114,
+            "summary": "De psalmist vermaan doende van de verlossing der Israëlieten uit Egypte, vermaant alle creaturen God te loven, en alle mensen, door het exempel derzelve.",
             "verses": [
                 {
                     "verse": 1,
@@ -31277,6 +31392,7 @@
         },
         {
             "chapter": 115,
+            "summary": "De godzaligen bidden God, dat hij ze wille behoeden om zijns heerlijken naams wil, aanwijzende de grote ijdelheid der afgoden, en der afgodendienaars, vermanende een iegelijk tot het geloof aan den waren God, met belofte zijns zegens.",
             "verses": [
                 {
                     "verse": 1,
@@ -31491,6 +31607,7 @@
         },
         {
             "chapter": 116,
+            "summary": "De profeet verklaart zijne liefde tot God vanwege de grote en menigvuldige genaden en weldaden hem bewezen, mits hem verlossende uit dodelijke benauwdheden, biddende om voortaan te mogen behouden worden, met belofte God den HEERE daarvoor te zullen prijzen.",
             "verses": [
                 {
                     "verse": 1,
@@ -31790,6 +31907,7 @@
         },
         {
             "chapter": 117,
+            "summary": "Alle heidenen worden vermaand den HEERE te loven vanwege zijne goedertierenheid, en waarheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -31827,6 +31945,7 @@
         },
         {
             "chapter": 118,
+            "summary": "De psalmist vermaant alle godzaligen den HEERE te loven, voor zijne menigvuldige verlossingen en weldaden, daartoe verhalende hoe God hem verlost had uit de handen zijner vijanden: Tegelijk is in dezen psalm ene profetie van de toekomst des Heeren Christus, denwelken wel de voornaamsten des volks verwerpen zouden, maar de gelovigen zouden hem aannemen.",
             "verses": [
                 {
                     "verse": 1,
@@ -32262,6 +32381,7 @@
         },
         {
             "chapter": 119,
+            "summary": "Deze psalm wordt afgedeeld in twee en twintig delen, of pauzen, in elk deel zijn acht verskens, en elk vers begint in het Hebreeuws met die letter, daarmede het deel geïntituleerd wordt, alzo namelijk dat al de verskens des eersten deels beginnen met Aleph, of A. De verskens van de tweede pauze beginnen allegaar met Beth, B. en zo voorts, volgens den Hebreeuwsen A. B, uit welke oorzaak enige onder de geleerden, dezen psalm genoemd hebben Een A. B. der godzaligheid: Elk vers dezes psalms begrijpt in zich of een lof en prijs van Gods woord, vanwege enige uitnemende hoedanigheid deszelven: Of ene betuiging van Davids ongeveinsde liefde tot datzelve: of anderszins, een gebed om genade, om zich daarnaar te mogen schikken: Want tot een van deze drie, te weten, lof, gebeden, of betuiging, kunnen al de verskens dezes psalms gepast worden. En merkt dit, dat in elk vers dezes psalms, David vermeldt, of van Gods wet, inzettingen, of, ordinantiën, bevelen, getuigenissen, geboden, woord, beloften, wegen, gerichten, naam, gerechtigheid, waarheid, of iets diergelijks: uitgezonderd alleen in het honderd en twee en twintigste vers, in hetwelk hij God tot zijne hulp en bijstand aanroept. ALEPH.",
             "verses": [
                 {
                     "verse": 1,
@@ -34275,6 +34395,7 @@
         },
         {
             "chapter": 120,
+            "summary": "Een gebed tegen de kwade tongen, of valse lasteraars: mitsgaders een klacht des psalmists, dat hij noodzakelijk met de boze mensen moest omgaan.",
             "verses": [
                 {
                     "verse": 1,
@@ -34397,6 +34518,7 @@
         },
         {
             "chapter": 121,
+            "summary": "De profeet beschrijft zijn vast vertrouwen op den HEERE, die hem bewaarde voor alle kwaad.",
             "verses": [
                 {
                     "verse": 1,
@@ -34499,6 +34621,7 @@
         },
         {
             "chapter": 122,
+            "summary": "David verblijdt zich over den welstand des huizes of der kerk Gods te Jeruzalem, wensende dat het lang duren moge.",
             "verses": [
                 {
                     "verse": 1,
@@ -34648,6 +34771,7 @@
         },
         {
             "chapter": 123,
+            "summary": "De profeet verklaart zijn geduldig vertrouwen op den HEERE, met bede van te mogen verlost worden van de bespotting der opgeblazenen.",
             "verses": [
                 {
                     "verse": 1,
@@ -34712,6 +34836,7 @@
         },
         {
             "chapter": 124,
+            "summary": "De profeet roemt de grote weldaad Gods zijner gemeente bewezen, haar verlossende uit het merkelijk perikel harer machtiger vijanden.",
             "verses": [
                 {
                     "verse": 1,
@@ -34817,6 +34942,7 @@
         },
         {
             "chapter": 125,
+            "summary": "De vastigheid dergenen die op den HEERE vertrouwen: Een gebed voor de godzaligen, en tegen de goddelozen.",
             "verses": [
                 {
                     "verse": 1,
@@ -34900,6 +35026,7 @@
         },
         {
             "chapter": 126,
+            "summary": "De gemeente dankt God voor hare wonderbare verlossing uit de Babylonische gevangenis, biddende dat hij zijn werk volbrengen wille.",
             "verses": [
                 {
                     "verse": 1,
@@ -35015,6 +35142,7 @@
         },
         {
             "chapter": 127,
+            "summary": "Deze psalm leert, dat alle welstand van den zegen des HEEREN komt, beide in steden en huisgezinnen, en dat goede kinderen een geschenk Gods zijn.",
             "verses": [
                 {
                     "verse": 1,
@@ -35140,6 +35268,7 @@
         },
         {
             "chapter": 128,
+            "summary": "De profeet verhaalt in dezen psalm de gelukzaligheid en zegen dergenen die den HEERE vrezen.",
             "verses": [
                 {
                     "verse": 1,
@@ -35245,6 +35374,7 @@
         },
         {
             "chapter": 129,
+            "summary": "De verdrukkingen Israëls, of der gemeente Gods zijn menigerlei, maar God helpt ze uit die alle, en hare vijanden zullen vergaan.",
             "verses": [
                 {
                     "verse": 1,
@@ -35392,6 +35522,7 @@
         },
         {
             "chapter": 130,
+            "summary": "Deze psalm is een hartgrondelijk gebed eens godzaligen mensen, zeer beroerd zijnde vanwege zijne zonden, vertrouwende nochtans vastelijk dat God hem dezelve vergeven zal, vermanende Israël ook op den HEERE te hopen.",
             "verses": [
                 {
                     "verse": 1,
@@ -35525,6 +35656,7 @@
         },
         {
             "chapter": 131,
+            "summary": "David betuigt zijne ootmoedigheid, vermanende de kerk Gods tot vertrouwen op God.",
             "verses": [
                 {
                     "verse": 1,
@@ -35588,6 +35720,7 @@
         },
         {
             "chapter": 132,
+            "summary": "Davids zorgvuldigheid belangende het brengen der ark binnen Jeruzalem, mitsgaders zijn gebed daarover gedaan, met verhaal van den eed en beloften die God David en zijner kerk gedaan heeft, aangaande het eeuwig koninkrijk van Christus.",
             "verses": [
                 {
                     "verse": 1,
@@ -35971,6 +36104,7 @@
         },
         {
             "chapter": 133,
+            "summary": "David roemt zeer hoog de broederlijke gemeenschap der gelovigen.",
             "verses": [
                 {
                     "verse": 1,
@@ -36059,6 +36193,7 @@
         },
         {
             "chapter": 134,
+            "summary": "De psalmist vermaant de priesters en Levieten God te loven, en voor de gemeente te bidden.",
             "verses": [
                 {
                     "verse": 1,
@@ -36127,6 +36262,7 @@
         },
         {
             "chapter": 135,
+            "summary": "De dienaren des HEEREN worden vermaand God te loven voor zijne goedertierenheid die hij Israël bewezen heeft, alsook ten aanzien zijner almachtigheid, met een tegenstelling van de ijdelheid der afgoden, en dergenen die ze maken, en op dezelve vertrouwen.",
             "verses": [
                 {
                     "verse": 1,
@@ -36438,6 +36574,7 @@
         },
         {
             "chapter": 136,
+            "summary": "De psalmist vermaant alle gelovigen tot lof en dankzegging Gods vanwege zijne goedertierenheid, macht, en wijsheid, blijkende aan de schepping der wereld, en verlossing Israëls uit Egypte, en veel andere weldaden.",
             "verses": [
                 {
                     "verse": 1,
@@ -36790,6 +36927,7 @@
         },
         {
             "chapter": 137,
+            "summary": "Een bedroefde klacht der Joden in Babel, over het schampen en spotten hunner vijanden, die van hen vrolijke liedekens eisten: hunne bestendige hoop tot God, mitsgaders een vloek over Edom en Babel.",
             "verses": [
                 {
                     "verse": 1,
@@ -37019,6 +37157,7 @@
         },
         {
             "chapter": 138,
+            "summary": "David looft God vanwege zijne goedigheid en waarheid aan hem bewezen, profeterende dat de koningen der aarde den HEERE zullen loven: met belijdenis der vrucht zijns vertrouwens op God.",
             "verses": [
                 {
                     "verse": 1,
@@ -37172,6 +37311,7 @@
         },
         {
             "chapter": 139,
+            "summary": "David roemt en prijst Gods alwetende, en overaltegenwoordige voorzienigheid, en die voorzorg over hem eer hij iets was: Vorder verklaart hij, dat hij met de bozen en goddelozen geen gemeenschap hebben wil: Eindelijk betuigt hij zijne oprechtigheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -37546,6 +37686,7 @@
         },
         {
             "chapter": 140,
+            "summary": "David bidt om verlossing van de kwade mensen, met een vast vertrouwen op den HEERE: Biddende ook om het verderf der lasteraars, met vast vertrouwen op Gods rechtvaardigheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -37779,6 +37920,7 @@
         },
         {
             "chapter": 141,
+            "summary": "David begeert van God te mogen verhoord en getroost worden, met behoudenis ener goede consciëntie, verklarende dat hem de straffingen der vromen aangenaam zijn, en biddende met een vast vertrouwen, om wraak over zijne wrede vijanden.",
             "verses": [
                 {
                     "verse": 1,
@@ -38009,6 +38151,7 @@
         },
         {
             "chapter": 142,
+            "summary": "David zijnde voor Saul gevlucht, en zich in een spelonk verborgen hebbende, als zijn geest in hem overstelpt was, zo riep hij den HEERE om hulp aan.",
             "verses": [
                 {
                     "verse": 1,
@@ -38165,6 +38308,7 @@
         },
         {
             "chapter": 143,
+            "summary": "David van zijne vijanden zwaarlijk vervolgd en beangstigd zijnde, bidt zeer ijveriglijk om haastige verlossing, en om onderrichting in de wegen des HEEREN, en om het verderf zijner vijanden.",
             "verses": [
                 {
                     "verse": 1,
@@ -38442,6 +38586,7 @@
         },
         {
             "chapter": 144,
+            "summary": "David dankt God voor den zegen hem in den krijg, en regering des volks verleend: Belijdende tegelijk zijne, en aller mensen nietigheid: hij bidt dat hem God krachtelijk verlosse uit zijne grote benauwdheden, mits belovende den HEERE te zullen loven voor zijne zegeningen.",
             "verses": [
                 {
                     "verse": 1,
@@ -38741,6 +38886,7 @@
         },
         {
             "chapter": 145,
+            "summary": "David roemt God ten aanzien zijner grootheid, mogendheid, heerlijkheid, en vreselijke daden: alsook zijner goedheid, gerechtigheid, en barmhartigheid, ook zijns eeuwigen koninkrijks, en zijner goedgunstigheid en zorg over allen, maar inzonderheid over degenen die hem vrezen, en aanroepen.",
             "verses": [
                 {
                     "verse": 1,
@@ -39028,6 +39174,7 @@
         },
         {
             "chapter": 146,
+            "summary": "De psalmist verwekt zichzelven tot lof des HEEREN: Met vermaning van zich op mensen niet te verlaten, maar op God, ten aanzien zijner almachtigheid, trouw, hulp en troost, en altijddurende regering.",
             "verses": [
                 {
                     "verse": 1,
@@ -39180,6 +39327,7 @@
         },
         {
             "chapter": 147,
+            "summary": "De profeet vermaant het volk om Gods naam groot te maken vanwege zijne zorg over zijne kerk, zijne wijsheid, macht, genade, en regering over alles, tot zijns naams lof, en der gelovigen zaligheid.",
             "verses": [
                 {
                     "verse": 1,
@@ -39514,6 +39662,7 @@
         },
         {
             "chapter": 148,
+            "summary": "De profeet vermaant alle creaturen, zo hemelse, als aardse, maar inzonderheid den mens, om God te loven vanwege zijne heerlijkheid en macht, doch allermeest om zijne goedgunstigheid over zijne gemeente.",
             "verses": [
                 {
                     "verse": 1,
@@ -39710,6 +39859,7 @@
         },
         {
             "chapter": 149,
+            "summary": "Een vermaning tot dankzegging vanwege zijne goedgunstigheid tot zijne gemeente, en hare overwinning, die zij door zijne kracht en genade verworven heeft.",
             "verses": [
                 {
                     "verse": 1,
@@ -39874,6 +40024,7 @@
         },
         {
             "chapter": 150,
+            "summary": "Een vermaning om Gods heiligheid, macht, en goedertierenheid te loven met allerlei muziekinstrumenten, en ook met de stem.",
             "verses": [
                 {
                     "verse": 1,
