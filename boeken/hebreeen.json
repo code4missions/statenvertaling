@@ -5184,14 +5184,19 @@
                     "text": "Door het geloof zijn zij de Rode zee doorgegaan, als door het droge; hetwelk de Egyptenaars, ook verzoekende, zijn verdronken.",
                     "notes": [
                         {
+                            "marker": "z",
+                            "kind": "crossref",
+                            "text": "Exod. 14:22. Exodus 14:22: En de kinderen Israëls zijn ingegaan in het midden van de zee, op het droge; en de wateren waren hun een muur, aan hun rechterhand en aan hun linkerhand."
+                        },
+                        {
                             "marker": "72",
                             "kind": "explanatory",
                             "text": "72 zijn zij de Rode zee doorgegaan: Namelijk Mozes, Aäron en de andere Israëlieten. Want hoewel enigen onder hen geen waarachtig geloof hadden, gelijk de apostel hiervoor, Hebr. 3:18, getuigd heeft, nochtans zo zijn er ook vele ware gelovigen met hem geweest. Zie hiervoor Hebr. 3:16, op welke hier eigenlijk gezien wordt. Hebreeën 3:18: En welken heeft Hij gezworen, dat zij in Zijn rust niet zouden ingaan, anders dan dengenen, die ongehoorzaam geweest waren? Hebreeën 3:16: Want sommigen, als zij die gehoord hadden, hebben Hem verbitterd, doch niet allen, die uit Egypte door Mozes uitgegaan zijn."
                         },
                         {
-                            "marker": "z",
-                            "kind": "crossref",
-                            "text": "Exod. 14:22. Exodus 14:22: En de kinderen Israëls zijn ingegaan in het midden van de zee, op het droge; en de wateren waren hun een muur, aan hun rechterhand en aan hun linkerhand."
+                            "marker": "*",
+                            "kind": "other",
+                            "text": "Of, van welke de Egyptenaars proef genomen hebbende."
                         }
                     ]
                 },

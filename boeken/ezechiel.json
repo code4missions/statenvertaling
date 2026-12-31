@@ -2549,7 +2549,7 @@
                         {
                             "marker": "a",
                             "kind": "crossref",
-                            "text": "Ezech. 36:16. Ezechiël 36:16: Wijders geschiedde des HEEREN woord tot mij, zeggende:"
+                            "text": "Ezech. 36:1. Ezechiël 36:1: En gij, mensenkind! profeteer tot de bergen Israëls, en zeg: Gij bergen Israëls! hoort des HEEREN woord."
                         }
                     ]
                 },
@@ -8825,7 +8825,7 @@
                         {
                             "marker": "g",
                             "kind": "crossref",
-                            "text": "Jer. 4:12; Jer. 38:25. Jeremia 4:12: Er zal Mij een wind komen, die hun te sterk zal zijn. Nu zal Ik ook oordelen tegen hen uitspreken. Jeremia 38:25: En als de vorsten zullen horen, dat ik met u gesproken heb, en tot u komen, en tot u zeggen: Verklaar ons nu, wat hebt gij tot den koning gesproken? verheel het niet voor ons, zo zullen wij u niet doden; en wat heeft de koning tot u gesproken?"
+                            "text": "Jer. 4:12; Jer. 25:31. Jeremia 4:12: Er zal Mij een wind komen, die hun te sterk zal zijn. Nu zal Ik ook oordelen tegen hen uitspreken. Jeremia 25:31: Het geschal zal komen tot aan het einde der aarde; want de HEERE heeft een twist met de volken, Hij zal gericht houden met alle vlees; de goddelozen heeft Hij aan het zwaard overgegeven, spreekt de HEERE."
                         }
                     ]
                 },
@@ -9327,7 +9327,7 @@
                         {
                             "marker": "i",
                             "kind": "crossref",
-                            "text": "Deut. 14:16; 2 Kon. 14:6; 2 Kron. 25:4. Deuteronomium 14:16: En de steenuil, en de schuifuit, en de kauw, 2 Koningen 14:6: Doch de kinderen der doodslagers doodde hij niet; gelijk geschreven is in het wetboek van Mozes, waar de HEERE geboden heeft, zeggende: De vaders zullen voor de kinderen niet gedood worden, en de kinderen zullen voor de vaders niet gedood worden; maar een ieder zal om zijn zonde gedood worden. 2 Kronieken 25:4: Doch hun kinderen doodde hij niet, maar hij deed, gelijk in de wet, in het boek van Mozes, geschreven is, waar de HEERE geboden heeft, zeggende: De vaders zullen niet sterven om de kinderen, en de kinderen zullen niet sterven om de vaders; maar een ieder zal om zijn zonde sterven."
+                            "text": "Deut. 24:16; 2 Kon. 14:6; 2 Kron. 25:4. Deuteronomium 24:16: De vaders zullen niet gedood worden voor de kinderen, en de kinderen zullen niet gedood worden voor de vaders; een ieder zal om zijn zonde gedood worden. 2 Koningen 14:6: Doch de kinderen der doodslagers doodde hij niet; gelijk geschreven is in het wetboek van Mozes, waar de HEERE geboden heeft, zeggende: De vaders zullen voor de kinderen niet gedood worden, en de kinderen zullen voor de vaders niet gedood worden; maar een ieder zal om zijn zonde gedood worden. 2 Kronieken 25:4: Doch hun kinderen doodde hij niet, maar hij deed, gelijk in de wet, in het boek van Mozes, geschreven is, waar de HEERE geboden heeft, zeggende: De vaders zullen niet sterven om de kinderen, en de kinderen zullen niet sterven om de vaders; maar een ieder zal om zijn zonde sterven."
                         }
                     ]
                 },
@@ -11977,6 +11977,11 @@
                             "marker": "k",
                             "kind": "crossref",
                             "text": "Levit. 18:15. Leviticus 18:15: Gij zult de schaamte uwer schoondochter niet ontdekken; zij is uws zoons huisvrouw; gij zult haar schaamte niet ontdekken."
+                        },
+                        {
+                            "marker": "l",
+                            "kind": "crossref",
+                            "text": "Levit. 18:9. Leviticus 18:9: De schaamte uwer zuster, der dochter uws vaders, of der dochter uwer moeder, te huis geboren of buiten geboren, haar schaamte zult gij niet ontdekken."
                         }
                     ]
                 },
@@ -19522,7 +19527,7 @@
                         {
                             "marker": "e",
                             "kind": "crossref",
-                            "text": "Jer. 32:39; Ezech. 11:20. Jeremia 32:39: En Ik zal hun enerlei hart en enerlei weg geven, om Mij te vrezen al de dagen, hun ten goede, mitsgaders hun kinderen na hen. Ezechiël 11:20: Opdat zij wandelen in Mijn inzettingen, en Mijn rechten bewaren, en dezelve doen; en zij zullen Mij tot een volk zijn, en Ik zal hun tot een God zijn."
+                            "text": "Jer. 32:39; Ezech. 11:19. Jeremia 32:39: En Ik zal hun enerlei hart en enerlei weg geven, om Mij te vrezen al de dagen, hun ten goede, mitsgaders hun kinderen na hen. Ezechiël 11:19: En Ik zal hun enerlei hart geven, en zal een nieuwen geest in het binnenste van u geven; en Ik zal het stenen hart uit hun vlees wegnemen, en zal hun een vlesen hart geven;"
                         },
                         {
                             "marker": "f",
