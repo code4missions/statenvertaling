@@ -18,13 +18,13 @@ overgenomen:
 
 - **De verzen.** Elk vers van het Oude en het Nieuwe Testament is woord voor woord naast de
   eerste druk van 1637 gelegd. Waar de twee uiteenlopen in betekenis, heeft de grondtekst
-  beslist. Zo zijn 443 verzen hersteld naar wat de Statenvertalers schreven, de apocriefe
-  boeken en de Godsnaam inbegrepen. De herstelde plaatsen zijn daarna ook naast de verbeterde
-  druk van 1657 gelegd.
-- **De kanttekeningen.** De kanttekeningen zijn vergeleken met de druk van 1657. Ruim 1.800
-  kanttekeningen zijn hersteld waar een woord, een getal, een verwijzing of een grondwoord
-  afweek van de druk, en 263 kanttekeningen die in de gangbare tekst ontbraken, zijn naar die
-  druk aangevuld.
+  beslist. Daarna is de hele tekst, met de apocriefe boeken, ook naast de verbeterde druk van
+  1657 gelegd. Zo zijn nu ruim 1.300 verzen hersteld naar wat de Statenvertalers schreven.
+- **De kanttekeningen.** Alle kanttekeningen zijn meer dan eens naast de druk van 1657 gelegd.
+  Ruim 12.000 kanttekeningen zijn hersteld of aangevuld waar een woord, een getal, een
+  verwijzing of een grondwoord afweek van de druk of ontbrak. In een steekproef van 1.200
+  kanttekeningen hadden er daarna nog 8 een kleine afwijking (ook die zijn hersteld): foutloos
+  is de tekst dus niet.
 - **De inhoudsopgaven en boekinleidingen.** De inhoudsopgave boven elk hoofdstuk en de
   inleiding vóór elk boek zijn die van de Statenvertalers, naar de druk van 1657: hun woorden
   en zinsbouw, in de spelling van de gangbare tekst. Kennelijke zetfouten van de druk zijn
@@ -35,7 +35,7 @@ overgenomen:
   tekst, en hoort bij de apocriefe boeken te blijven voor wie ze overneemt.
 
 Het herstel staat in de bewoording en de spelling van de gangbare tekst zelf. Niet alles is
-nagelopen: hoofdletters en leestekens zijn alleen hersteld waar zij de betekenis raken. Hoe de toetsing is gedaan, en wat wij
+nagelopen: leestekens volgen de gangbare tekst, behalve waar zij de zin verstoren. Hoe de toetsing is gedaan, en wat wij
 niet hebben gedaan, staat op
 [De Statenvertaling en haar uitgaven](https://openvertaling.nl/views/statenvertaling/statenvertaling.view.html).
 
