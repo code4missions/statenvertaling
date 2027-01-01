@@ -22,9 +22,9 @@ overgenomen:
   1657 gelegd. Zo zijn nu ruim 1.300 verzen hersteld naar wat de Statenvertalers schreven.
 - **De kanttekeningen.** Alle kanttekeningen zijn meer dan eens naast de druk van 1657 gelegd.
   Ruim 12.000 kanttekeningen zijn hersteld of aangevuld waar een woord, een getal, een
-  verwijzing of een grondwoord afweek van de druk of ontbrak. In een steekproef van 1.200
-  kanttekeningen hadden er daarna nog 8 een kleine afwijking (ook die zijn hersteld): foutloos
-  is de tekst dus niet.
+  verwijzing of een grondwoord afweek van de druk of ontbrak. In een steekproef van 3.000
+  kanttekeningen hadden er daarna nog 21 een kleine afwijking (ook die zijn hersteld). Eén lezing
+  ziet niet alles: reken op een tot twee op de honderd. Foutloos is de tekst dus niet.
 - **De inhoudsopgaven en boekinleidingen.** De inhoudsopgave boven elk hoofdstuk en de
   inleiding vóór elk boek zijn die van de Statenvertalers, naar de druk van 1657: hun woorden
   en zinsbouw, in de spelling van de gangbare tekst. Kennelijke zetfouten van de druk zijn
