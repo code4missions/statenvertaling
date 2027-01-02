@@ -2,6 +2,7 @@
     "book": {
         "slug": "titus",
         "name": "Titus",
+        "fullTitle": "De zendbrief des apostels Paulus aan Titus",
         "testament": "NT",
         "order": 56
     },

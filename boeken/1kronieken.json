@@ -2,6 +2,7 @@
     "book": {
         "slug": "1kronieken",
         "name": "1 Kronieken",
+        "fullTitle": "Het eerste boek der Kronieken",
         "testament": "OT",
         "order": 13
     },

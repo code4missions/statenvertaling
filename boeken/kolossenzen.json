@@ -2,6 +2,7 @@
     "book": {
         "slug": "kolossenzen",
         "name": "Kolossenzen",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Kolossensen",
         "testament": "NT",
         "order": 51
     },

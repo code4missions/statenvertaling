@@ -2,6 +2,7 @@
     "book": {
         "slug": "obadja",
         "name": "Obadja",
+        "fullTitle": "De profeet Obadja",
         "testament": "OT",
         "order": 31
     },

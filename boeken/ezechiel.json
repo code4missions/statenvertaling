@@ -2,6 +2,7 @@
     "book": {
         "slug": "ezechiel",
         "name": "Ezechiël",
+        "fullTitle": "De profeet Ezechiël",
         "testament": "OT",
         "order": 26
     },

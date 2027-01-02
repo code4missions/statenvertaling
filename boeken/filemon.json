@@ -2,6 +2,7 @@
     "book": {
         "slug": "filemon",
         "name": "Filemon",
+        "fullTitle": "De zendbrief des apostels Paulus aan Filemon",
         "testament": "NT",
         "order": 57
     },

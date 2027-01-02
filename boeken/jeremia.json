@@ -2,6 +2,7 @@
     "book": {
         "slug": "jeremia",
         "name": "Jeremia",
+        "fullTitle": "De profeet Jeremia",
         "testament": "OT",
         "order": 24
     },

@@ -2,6 +2,7 @@
     "book": {
         "slug": "3johannes",
         "name": "3 Johannes",
+        "fullTitle": "De derde zendbrief des apostels Johannes",
         "testament": "NT",
         "order": 64
     },

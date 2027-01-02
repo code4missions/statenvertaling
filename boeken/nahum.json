@@ -2,6 +2,7 @@
     "book": {
         "slug": "nahum",
         "name": "Nahum",
+        "fullTitle": "De profeet Nahum",
         "testament": "OT",
         "order": 34
     },

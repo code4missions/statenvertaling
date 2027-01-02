@@ -2,6 +2,7 @@
     {
         "slug": "genesis",
         "name": "Genesis",
+        "fullTitle": "Het eerste boek van Mozes, genaamd Genesis",
         "testament": "OT",
         "order": 1,
         "chapters": 50,
@@ -11,6 +12,7 @@
     {
         "slug": "exodus",
         "name": "Exodus",
+        "fullTitle": "Het tweede boek van Mozes, genaamd Exodus",
         "testament": "OT",
         "order": 2,
         "chapters": 40,
@@ -20,6 +22,7 @@
     {
         "slug": "leviticus",
         "name": "Leviticus",
+        "fullTitle": "Het derde boek van Mozes, genaamd Leviticus",
         "testament": "OT",
         "order": 3,
         "chapters": 27,
@@ -29,6 +32,7 @@
     {
         "slug": "numeri",
         "name": "Numeri",
+        "fullTitle": "Het vierde boek van Mozes, genaamd Numeri",
         "testament": "OT",
         "order": 4,
         "chapters": 36,
@@ -38,6 +42,7 @@
     {
         "slug": "deuteronomium",
         "name": "Deuteronomium",
+        "fullTitle": "Het vijfde boek van Mozes, genaamd Deuteronomium",
         "testament": "OT",
         "order": 5,
         "chapters": 34,
@@ -47,6 +52,7 @@
     {
         "slug": "jozua",
         "name": "Jozua",
+        "fullTitle": "Het boek Jozua",
         "testament": "OT",
         "order": 6,
         "chapters": 24,
@@ -56,6 +62,7 @@
     {
         "slug": "richteren",
         "name": "Richteren",
+        "fullTitle": "Het boek der Richteren, genaamd Judicum",
         "testament": "OT",
         "order": 7,
         "chapters": 21,
@@ -65,6 +72,7 @@
     {
         "slug": "ruth",
         "name": "Ruth",
+        "fullTitle": "Het boek Ruth",
         "testament": "OT",
         "order": 8,
         "chapters": 4,
@@ -74,6 +82,7 @@
     {
         "slug": "1samuel",
         "name": "1 Samuel",
+        "fullTitle": "Het eerste boek van Samuël",
         "testament": "OT",
         "order": 9,
         "chapters": 31,
@@ -83,6 +92,7 @@
     {
         "slug": "2samuel",
         "name": "2 Samuel",
+        "fullTitle": "Het tweede boek van Samuël",
         "testament": "OT",
         "order": 10,
         "chapters": 24,
@@ -92,6 +102,7 @@
     {
         "slug": "1koningen",
         "name": "1 Koningen",
+        "fullTitle": "Het eerste boek der Koningen",
         "testament": "OT",
         "order": 11,
         "chapters": 22,
@@ -101,6 +112,7 @@
     {
         "slug": "2koningen",
         "name": "2 Koningen",
+        "fullTitle": "Het tweede boek der Koningen",
         "testament": "OT",
         "order": 12,
         "chapters": 25,
@@ -110,6 +122,7 @@
     {
         "slug": "1kronieken",
         "name": "1 Kronieken",
+        "fullTitle": "Het eerste boek der Kronieken",
         "testament": "OT",
         "order": 13,
         "chapters": 29,
@@ -119,6 +132,7 @@
     {
         "slug": "2kronieken",
         "name": "2 Kronieken",
+        "fullTitle": "Het tweede boek der Kronieken",
         "testament": "OT",
         "order": 14,
         "chapters": 36,
@@ -128,6 +142,7 @@
     {
         "slug": "ezra",
         "name": "Ezra",
+        "fullTitle": "Het boek Ezra",
         "testament": "OT",
         "order": 15,
         "chapters": 10,
@@ -137,6 +152,7 @@
     {
         "slug": "nehemia",
         "name": "Nehemia",
+        "fullTitle": "Het boek Nehemia",
         "testament": "OT",
         "order": 16,
         "chapters": 13,
@@ -146,6 +162,7 @@
     {
         "slug": "esther",
         "name": "Esther",
+        "fullTitle": "Het boek Esther",
         "testament": "OT",
         "order": 17,
         "chapters": 10,
@@ -155,6 +172,7 @@
     {
         "slug": "job",
         "name": "Job",
+        "fullTitle": "Het boek Job",
         "testament": "OT",
         "order": 18,
         "chapters": 42,
@@ -164,6 +182,7 @@
     {
         "slug": "psalmen",
         "name": "Psalmen",
+        "fullTitle": "Het boek der Psalmen",
         "testament": "OT",
         "order": 19,
         "chapters": 150,
@@ -173,6 +192,7 @@
     {
         "slug": "spreuken",
         "name": "Spreuken",
+        "fullTitle": "Proverbia, Spreuken van Salomo",
         "testament": "OT",
         "order": 20,
         "chapters": 31,
@@ -182,6 +202,7 @@
     {
         "slug": "prediker",
         "name": "Prediker",
+        "fullTitle": "Het boek Ecclesiastes, of Prediker, in het Hebreeuws genaamd Koheleth",
         "testament": "OT",
         "order": 21,
         "chapters": 12,
@@ -191,6 +212,7 @@
     {
         "slug": "hooglied",
         "name": "Hooglied",
+        "fullTitle": "Het Hooglied van Salomo",
         "testament": "OT",
         "order": 22,
         "chapters": 8,
@@ -200,6 +222,7 @@
     {
         "slug": "jesaja",
         "name": "Jesaja",
+        "fullTitle": "De profeet Jesaja",
         "testament": "OT",
         "order": 23,
         "chapters": 66,
@@ -209,6 +232,7 @@
     {
         "slug": "jeremia",
         "name": "Jeremia",
+        "fullTitle": "De profeet Jeremia",
         "testament": "OT",
         "order": 24,
         "chapters": 52,
@@ -218,6 +242,7 @@
     {
         "slug": "klaagliederen",
         "name": "Klaagliederen",
+        "fullTitle": "De Klaagliederen van Jeremia",
         "testament": "OT",
         "order": 25,
         "chapters": 5,
@@ -227,6 +252,7 @@
     {
         "slug": "ezechiel",
         "name": "Ezechiël",
+        "fullTitle": "De profeet Ezechiël",
         "testament": "OT",
         "order": 26,
         "chapters": 48,
@@ -236,6 +262,7 @@
     {
         "slug": "daniel",
         "name": "Daniël",
+        "fullTitle": "De profeet Daniël",
         "testament": "OT",
         "order": 27,
         "chapters": 12,
@@ -245,6 +272,7 @@
     {
         "slug": "hosea",
         "name": "Hosea",
+        "fullTitle": "De profeet Hosea",
         "testament": "OT",
         "order": 28,
         "chapters": 14,
@@ -254,6 +282,7 @@
     {
         "slug": "joel",
         "name": "Joël",
+        "fullTitle": "De profeet Joël",
         "testament": "OT",
         "order": 29,
         "chapters": 3,
@@ -263,6 +292,7 @@
     {
         "slug": "amos",
         "name": "Amos",
+        "fullTitle": "De profeet Amos",
         "testament": "OT",
         "order": 30,
         "chapters": 9,
@@ -272,6 +302,7 @@
     {
         "slug": "obadja",
         "name": "Obadja",
+        "fullTitle": "De profeet Obadja",
         "testament": "OT",
         "order": 31,
         "chapters": 1,
@@ -281,6 +312,7 @@
     {
         "slug": "jona",
         "name": "Jona",
+        "fullTitle": "De profeet Jona",
         "testament": "OT",
         "order": 32,
         "chapters": 4,
@@ -290,6 +322,7 @@
     {
         "slug": "micha",
         "name": "Micha",
+        "fullTitle": "De profeet Micha",
         "testament": "OT",
         "order": 33,
         "chapters": 7,
@@ -299,6 +332,7 @@
     {
         "slug": "nahum",
         "name": "Nahum",
+        "fullTitle": "De profeet Nahum",
         "testament": "OT",
         "order": 34,
         "chapters": 3,
@@ -308,6 +342,7 @@
     {
         "slug": "habakuk",
         "name": "Habakuk",
+        "fullTitle": "De profeet Habakuk",
         "testament": "OT",
         "order": 35,
         "chapters": 3,
@@ -317,6 +352,7 @@
     {
         "slug": "zefanja",
         "name": "Zefanja",
+        "fullTitle": "De profeet Zefanja",
         "testament": "OT",
         "order": 36,
         "chapters": 3,
@@ -326,6 +362,7 @@
     {
         "slug": "haggai",
         "name": "Haggaï",
+        "fullTitle": "De profeet Haggaï",
         "testament": "OT",
         "order": 37,
         "chapters": 2,
@@ -335,6 +372,7 @@
     {
         "slug": "zacharia",
         "name": "Zacharia",
+        "fullTitle": "De profeet Zacharia",
         "testament": "OT",
         "order": 38,
         "chapters": 14,
@@ -344,6 +382,7 @@
     {
         "slug": "maleachi",
         "name": "Maleachi",
+        "fullTitle": "De profeet Maleachi",
         "testament": "OT",
         "order": 39,
         "chapters": 4,
@@ -353,6 +392,7 @@
     {
         "slug": "mattheus",
         "name": "Mattheüs",
+        "fullTitle": "Het heilig Evangelium, naar [de beschrijving van] Mattheüs",
         "testament": "NT",
         "order": 40,
         "chapters": 28,
@@ -362,6 +402,7 @@
     {
         "slug": "markus",
         "name": "Markus",
+        "fullTitle": "Het heilig Evangelium, naar [de beschrijving van] Markus",
         "testament": "NT",
         "order": 41,
         "chapters": 16,
@@ -371,6 +412,7 @@
     {
         "slug": "lukas",
         "name": "Lukas",
+        "fullTitle": "Het heilig Evangelium, naar [de beschrijving van] Lukas",
         "testament": "NT",
         "order": 42,
         "chapters": 24,
@@ -380,6 +422,7 @@
     {
         "slug": "johannes",
         "name": "Johannes",
+        "fullTitle": "Het heilig Evangelium, naar [de beschrijving van] Johannes",
         "testament": "NT",
         "order": 43,
         "chapters": 21,
@@ -389,6 +432,7 @@
     {
         "slug": "handelingen",
         "name": "Handelingen",
+        "fullTitle": "De Handelingen der heilige apostelen, beschreven door Lukas",
         "testament": "NT",
         "order": 44,
         "chapters": 28,
@@ -398,6 +442,7 @@
     {
         "slug": "romeinen",
         "name": "Romeinen",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Romeinen",
         "testament": "NT",
         "order": 45,
         "chapters": 16,
@@ -407,6 +452,7 @@
     {
         "slug": "1korinthiers",
         "name": "1 Korintiërs",
+        "fullTitle": "De eerste zendbrief des apostels Paulus aan die van Korinthe",
         "testament": "NT",
         "order": 46,
         "chapters": 16,
@@ -416,6 +462,7 @@
     {
         "slug": "2korinthiers",
         "name": "2 Korintiërs",
+        "fullTitle": "De tweede zendbrief des apostels Paulus aan die van Korinthe",
         "testament": "NT",
         "order": 47,
         "chapters": 13,
@@ -425,6 +472,7 @@
     {
         "slug": "galaten",
         "name": "Galaten",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Galaten",
         "testament": "NT",
         "order": 48,
         "chapters": 6,
@@ -434,6 +482,7 @@
     {
         "slug": "efeziers",
         "name": "Efeziërs",
+        "fullTitle": "De zendbrief des apostels Paulus aan die van Efeze",
         "testament": "NT",
         "order": 49,
         "chapters": 6,
@@ -443,6 +492,7 @@
     {
         "slug": "filippenzen",
         "name": "Filippenzen",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Filippensen",
         "testament": "NT",
         "order": 50,
         "chapters": 4,
@@ -452,6 +502,7 @@
     {
         "slug": "kolossenzen",
         "name": "Kolossenzen",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Kolossensen",
         "testament": "NT",
         "order": 51,
         "chapters": 4,
@@ -461,6 +512,7 @@
     {
         "slug": "1tessalonicensen",
         "name": "1 Thessalonicenzen",
+        "fullTitle": "De eerste zendbrief des apostels Paulus aan de Thessalonicensen",
         "testament": "NT",
         "order": 52,
         "chapters": 5,
@@ -470,6 +522,7 @@
     {
         "slug": "2tessalonicensen",
         "name": "2 Thessalonicenzen",
+        "fullTitle": "De tweede zendbrief des apostels Paulus aan de Thessalonicensen",
         "testament": "NT",
         "order": 53,
         "chapters": 3,
@@ -479,6 +532,7 @@
     {
         "slug": "1timotheus",
         "name": "1 Timotheüs",
+        "fullTitle": "De eerste zendbrief des apostels Paulus aan Timotheüs",
         "testament": "NT",
         "order": 54,
         "chapters": 6,
@@ -488,6 +542,7 @@
     {
         "slug": "2timotheus",
         "name": "2 Timotheüs",
+        "fullTitle": "De tweede zendbrief des apostels Paulus aan Timotheüs",
         "testament": "NT",
         "order": 55,
         "chapters": 4,
@@ -497,6 +552,7 @@
     {
         "slug": "titus",
         "name": "Titus",
+        "fullTitle": "De zendbrief des apostels Paulus aan Titus",
         "testament": "NT",
         "order": 56,
         "chapters": 3,
@@ -506,6 +562,7 @@
     {
         "slug": "filemon",
         "name": "Filemon",
+        "fullTitle": "De zendbrief des apostels Paulus aan Filemon",
         "testament": "NT",
         "order": 57,
         "chapters": 1,
@@ -515,6 +572,7 @@
     {
         "slug": "hebreeen",
         "name": "Hebreeën",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Hebreeën",
         "testament": "NT",
         "order": 58,
         "chapters": 13,
@@ -524,6 +582,7 @@
     {
         "slug": "jakobus",
         "name": "Jakobus",
+        "fullTitle": "De algemene zendbrief des apostels Jakobus",
         "testament": "NT",
         "order": 59,
         "chapters": 5,
@@ -533,6 +592,7 @@
     {
         "slug": "1petrus",
         "name": "1 Petrus",
+        "fullTitle": "De eerste algemene zendbrief des apostels Petrus",
         "testament": "NT",
         "order": 60,
         "chapters": 5,
@@ -542,6 +602,7 @@
     {
         "slug": "2petrus",
         "name": "2 Petrus",
+        "fullTitle": "De tweede algemene zendbrief des apostels Petrus",
         "testament": "NT",
         "order": 61,
         "chapters": 3,
@@ -551,6 +612,7 @@
     {
         "slug": "1johannes",
         "name": "1 Johannes",
+        "fullTitle": "De eerste algemene zendbrief des apostels Johannes",
         "testament": "NT",
         "order": 62,
         "chapters": 5,
@@ -560,6 +622,7 @@
     {
         "slug": "2johannes",
         "name": "2 Johannes",
+        "fullTitle": "De tweede zendbrief des apostels Johannes",
         "testament": "NT",
         "order": 63,
         "chapters": 1,
@@ -569,6 +632,7 @@
     {
         "slug": "3johannes",
         "name": "3 Johannes",
+        "fullTitle": "De derde zendbrief des apostels Johannes",
         "testament": "NT",
         "order": 64,
         "chapters": 1,
@@ -578,6 +642,7 @@
     {
         "slug": "judas",
         "name": "Judas",
+        "fullTitle": "De algemene zendbrief des apostels Judas",
         "testament": "NT",
         "order": 65,
         "chapters": 1,
@@ -587,6 +652,7 @@
     {
         "slug": "openbaring",
         "name": "Openbaring",
+        "fullTitle": "Apocalypsis, of de Openbaring van Johannes, den theoloog",
         "testament": "NT",
         "order": 66,
         "chapters": 22,
@@ -596,6 +662,7 @@
     {
         "slug": "3ezra",
         "name": "3 Ezra",
+        "fullTitle": "Het derde boek van Ezra",
         "testament": "AP",
         "order": 67,
         "chapters": 9,
@@ -605,6 +672,7 @@
     {
         "slug": "4ezra",
         "name": "4 Ezra",
+        "fullTitle": "Het vierde boek van Ezra",
         "testament": "AP",
         "order": 68,
         "chapters": 16,
@@ -614,6 +682,7 @@
     {
         "slug": "tobit",
         "name": "Tobit",
+        "fullTitle": "Het boek Tobit, anders genaamd Tobias",
         "testament": "AP",
         "order": 69,
         "chapters": 14,
@@ -623,6 +692,7 @@
     {
         "slug": "judith",
         "name": "Judith",
+        "fullTitle": "Het boek Judith",
         "testament": "AP",
         "order": 70,
         "chapters": 16,
@@ -632,6 +702,7 @@
     {
         "slug": "boekderwijsheid",
         "name": "Boek der Wijsheid",
+        "fullTitle": "Het boek der Wijsheid",
         "testament": "AP",
         "order": 71,
         "chapters": 19,
@@ -641,6 +712,7 @@
     {
         "slug": "jezussirach",
         "name": "Jezus Sirach",
+        "fullTitle": "Het boek Ecclesiasticus, anders genaamd Jezus Sirach, of de Wijsheid van Jezus, den zoon van Sirach",
         "testament": "AP",
         "order": 72,
         "chapters": 51,
@@ -650,6 +722,7 @@
     {
         "slug": "baruch",
         "name": "Baruch",
+        "fullTitle": "Het boek Baruch",
         "testament": "AP",
         "order": 73,
         "chapters": 6,
@@ -659,6 +732,7 @@
     {
         "slug": "estherapocrief",
         "name": "Esther (apocrief)",
+        "fullTitle": "Aanhangsel aan het boek Esther",
         "testament": "AP",
         "order": 74,
         "chapters": 7,
@@ -668,6 +742,7 @@
     {
         "slug": "gebedvanazaria",
         "name": "Gebed van Azaria",
+        "fullTitle": "Het eerste aanhangsel aan Daniël, namelijk het gebed van Azaria, hetwelk aan het derde hoofdstuk van Daniël na het 23ste vers wordt gehecht",
         "testament": "AP",
         "order": 75,
         "chapters": 1,
@@ -677,6 +752,7 @@
     {
         "slug": "gezangindevuuroven",
         "name": "Gezang in de vuuroven",
+        "fullTitle": "Het tweede aanhangsel aan Daniël, namelijk het gezang der drie mannen in het vuur, hetwelk na het gebed van Azaria volgt",
         "testament": "AP",
         "order": 76,
         "chapters": 1,
@@ -686,6 +762,7 @@
     {
         "slug": "susanna",
         "name": "Susanna",
+        "fullTitle": "Het derde aanhangsel aan Daniël, namelijk de historie van Susanna, welke gesteld wordt als het dertiende hoofdstuk van Daniël",
         "testament": "AP",
         "order": 77,
         "chapters": 1,
@@ -695,6 +772,7 @@
     {
         "slug": "belenddedraak",
         "name": "Bel en de draak",
+        "fullTitle": "Het vierde aanhangsel aan Daniël, namelijk de historie van den Bel en den draak te Babel, welke gezet wordt als het veertiende hoofdstuk van Daniël",
         "testament": "AP",
         "order": 78,
         "chapters": 1,
@@ -704,6 +782,7 @@
     {
         "slug": "gebedvanmanasse",
         "name": "Gebed van Manasse",
+        "fullTitle": "Het gebed van Manasse",
         "testament": "AP",
         "order": 79,
         "chapters": 1,
@@ -713,6 +792,7 @@
     {
         "slug": "1makkabeeen",
         "name": "1 Makkabeeën",
+        "fullTitle": "Het eerste boek der Makkabeeën",
         "testament": "AP",
         "order": 80,
         "chapters": 16,
@@ -722,6 +802,7 @@
     {
         "slug": "2makkabeeen",
         "name": "2 Makkabeeën",
+        "fullTitle": "Het tweede boek der Makkabeeën",
         "testament": "AP",
         "order": 81,
         "chapters": 15,
@@ -731,6 +812,7 @@
     {
         "slug": "3makkabeeen",
         "name": "3 Makkabeeën",
+        "fullTitle": "Het derde boek der Makkabeeën",
         "testament": "AP",
         "order": 82,
         "chapters": 7,

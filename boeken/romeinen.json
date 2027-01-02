@@ -2,6 +2,7 @@
     "book": {
         "slug": "romeinen",
         "name": "Romeinen",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Romeinen",
         "testament": "NT",
         "order": 45
     },

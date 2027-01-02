@@ -2,6 +2,7 @@
     "book": {
         "slug": "genesis",
         "name": "Genesis",
+        "fullTitle": "Het eerste boek van Mozes, genaamd Genesis",
         "testament": "OT",
         "order": 1
     },

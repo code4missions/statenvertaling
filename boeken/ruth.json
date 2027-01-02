@@ -2,6 +2,7 @@
     "book": {
         "slug": "ruth",
         "name": "Ruth",
+        "fullTitle": "Het boek Ruth",
         "testament": "OT",
         "order": 8
     },

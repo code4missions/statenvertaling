@@ -2,6 +2,7 @@
     "book": {
         "slug": "deuteronomium",
         "name": "Deuteronomium",
+        "fullTitle": "Het vijfde boek van Mozes, genaamd Deuteronomium",
         "testament": "OT",
         "order": 5
     },

@@ -2,6 +2,7 @@
     "book": {
         "slug": "job",
         "name": "Job",
+        "fullTitle": "Het boek Job",
         "testament": "OT",
         "order": 18
     },

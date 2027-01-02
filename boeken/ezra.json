@@ -2,6 +2,7 @@
     "book": {
         "slug": "ezra",
         "name": "Ezra",
+        "fullTitle": "Het boek Ezra",
         "testament": "OT",
         "order": 15
     },

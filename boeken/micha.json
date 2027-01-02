@@ -2,6 +2,7 @@
     "book": {
         "slug": "micha",
         "name": "Micha",
+        "fullTitle": "De profeet Micha",
         "testament": "OT",
         "order": 33
     },

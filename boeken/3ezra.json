@@ -2,6 +2,7 @@
     "book": {
         "slug": "3ezra",
         "name": "3 Ezra",
+        "fullTitle": "Het derde boek van Ezra",
         "testament": "AP",
         "order": 67
     },

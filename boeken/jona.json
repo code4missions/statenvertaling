@@ -2,6 +2,7 @@
     "book": {
         "slug": "jona",
         "name": "Jona",
+        "fullTitle": "De profeet Jona",
         "testament": "OT",
         "order": 32
     },

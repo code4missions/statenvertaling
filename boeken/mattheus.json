@@ -2,6 +2,7 @@
     "book": {
         "slug": "mattheus",
         "name": "Mattheüs",
+        "fullTitle": "Het heilig Evangelium, naar [de beschrijving van] Mattheüs",
         "testament": "NT",
         "order": 40
     },

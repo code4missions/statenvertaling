@@ -2,6 +2,7 @@
     "book": {
         "slug": "judas",
         "name": "Judas",
+        "fullTitle": "De algemene zendbrief des apostels Judas",
         "testament": "NT",
         "order": 65
     },

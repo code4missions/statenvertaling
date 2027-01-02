@@ -2,6 +2,7 @@
     "book": {
         "slug": "johannes",
         "name": "Johannes",
+        "fullTitle": "Het heilig Evangelium, naar [de beschrijving van] Johannes",
         "testament": "NT",
         "order": 43
     },

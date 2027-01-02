@@ -2,6 +2,7 @@
     "book": {
         "slug": "exodus",
         "name": "Exodus",
+        "fullTitle": "Het tweede boek van Mozes, genaamd Exodus",
         "testament": "OT",
         "order": 2
     },

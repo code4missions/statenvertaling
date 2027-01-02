@@ -2,6 +2,7 @@
     "book": {
         "slug": "tobit",
         "name": "Tobit",
+        "fullTitle": "Het boek Tobit, anders genaamd Tobias",
         "testament": "AP",
         "order": 69
     },

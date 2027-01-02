@@ -2,6 +2,7 @@
     "book": {
         "slug": "amos",
         "name": "Amos",
+        "fullTitle": "De profeet Amos",
         "testament": "OT",
         "order": 30
     },

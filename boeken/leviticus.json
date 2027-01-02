@@ -2,6 +2,7 @@
     "book": {
         "slug": "leviticus",
         "name": "Leviticus",
+        "fullTitle": "Het derde boek van Mozes, genaamd Leviticus",
         "testament": "OT",
         "order": 3
     },

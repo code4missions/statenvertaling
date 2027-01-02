@@ -2,6 +2,7 @@
     "book": {
         "slug": "jakobus",
         "name": "Jakobus",
+        "fullTitle": "De algemene zendbrief des apostels Jakobus",
         "testament": "NT",
         "order": 59
     },

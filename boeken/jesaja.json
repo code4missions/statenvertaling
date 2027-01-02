@@ -2,6 +2,7 @@
     "book": {
         "slug": "jesaja",
         "name": "Jesaja",
+        "fullTitle": "De profeet Jesaja",
         "testament": "OT",
         "order": 23
     },

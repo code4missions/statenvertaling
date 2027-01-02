@@ -2,6 +2,7 @@
     "book": {
         "slug": "galaten",
         "name": "Galaten",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Galaten",
         "testament": "NT",
         "order": 48
     },

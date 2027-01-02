@@ -2,6 +2,7 @@
     "book": {
         "slug": "2koningen",
         "name": "2 Koningen",
+        "fullTitle": "Het tweede boek der Koningen",
         "testament": "OT",
         "order": 12
     },

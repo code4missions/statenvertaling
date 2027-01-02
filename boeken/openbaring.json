@@ -2,6 +2,7 @@
     "book": {
         "slug": "openbaring",
         "name": "Openbaring",
+        "fullTitle": "Apocalypsis, of de Openbaring van Johannes, den theoloog",
         "testament": "NT",
         "order": 66
     },

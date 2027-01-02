@@ -2,6 +2,7 @@
     "book": {
         "slug": "psalmen",
         "name": "Psalmen",
+        "fullTitle": "Het boek der Psalmen",
         "testament": "OT",
         "order": 19
     },

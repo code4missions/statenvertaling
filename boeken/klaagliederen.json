@@ -2,6 +2,7 @@
     "book": {
         "slug": "klaagliederen",
         "name": "Klaagliederen",
+        "fullTitle": "De Klaagliederen van Jeremia",
         "testament": "OT",
         "order": 25
     },

@@ -2,6 +2,7 @@
     "book": {
         "slug": "boekderwijsheid",
         "name": "Boek der Wijsheid",
+        "fullTitle": "Het boek der Wijsheid",
         "testament": "AP",
         "order": 71
     },

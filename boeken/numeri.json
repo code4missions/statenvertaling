@@ -2,6 +2,7 @@
     "book": {
         "slug": "numeri",
         "name": "Numeri",
+        "fullTitle": "Het vierde boek van Mozes, genaamd Numeri",
         "testament": "OT",
         "order": 4
     },

@@ -2,6 +2,7 @@
     "book": {
         "slug": "handelingen",
         "name": "Handelingen",
+        "fullTitle": "De Handelingen der heilige apostelen, beschreven door Lukas",
         "testament": "NT",
         "order": 44
     },

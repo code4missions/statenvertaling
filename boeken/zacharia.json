@@ -2,6 +2,7 @@
     "book": {
         "slug": "zacharia",
         "name": "Zacharia",
+        "fullTitle": "De profeet Zacharia",
         "testament": "OT",
         "order": 38
     },

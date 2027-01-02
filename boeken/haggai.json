@@ -2,6 +2,7 @@
     "book": {
         "slug": "haggai",
         "name": "Haggaï",
+        "fullTitle": "De profeet Haggaï",
         "testament": "OT",
         "order": 37
     },

@@ -2,6 +2,7 @@
     "book": {
         "slug": "richteren",
         "name": "Richteren",
+        "fullTitle": "Het boek der Richteren, genaamd Judicum",
         "testament": "OT",
         "order": 7
     },

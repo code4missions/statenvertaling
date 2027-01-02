@@ -2,6 +2,7 @@
     "book": {
         "slug": "prediker",
         "name": "Prediker",
+        "fullTitle": "Het boek Ecclesiastes, of Prediker, in het Hebreeuws genaamd Koheleth",
         "testament": "OT",
         "order": 21
     },

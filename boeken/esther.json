@@ -2,6 +2,7 @@
     "book": {
         "slug": "esther",
         "name": "Esther",
+        "fullTitle": "Het boek Esther",
         "testament": "OT",
         "order": 17
     },

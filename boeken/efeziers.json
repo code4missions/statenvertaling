@@ -2,6 +2,7 @@
     "book": {
         "slug": "efeziers",
         "name": "Efeziërs",
+        "fullTitle": "De zendbrief des apostels Paulus aan die van Efeze",
         "testament": "NT",
         "order": 49
     },

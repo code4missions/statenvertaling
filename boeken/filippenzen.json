@@ -2,6 +2,7 @@
     "book": {
         "slug": "filippenzen",
         "name": "Filippenzen",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Filippensen",
         "testament": "NT",
         "order": 50
     },

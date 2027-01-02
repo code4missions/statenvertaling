@@ -2,6 +2,7 @@
     "book": {
         "slug": "2samuel",
         "name": "2 Samuel",
+        "fullTitle": "Het tweede boek van Samuël",
         "testament": "OT",
         "order": 10
     },

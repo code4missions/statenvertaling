@@ -2,6 +2,7 @@
     "book": {
         "slug": "jozua",
         "name": "Jozua",
+        "fullTitle": "Het boek Jozua",
         "testament": "OT",
         "order": 6
     },

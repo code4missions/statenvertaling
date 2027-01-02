@@ -2,6 +2,7 @@
     "book": {
         "slug": "joel",
         "name": "Joël",
+        "fullTitle": "De profeet Joël",
         "testament": "OT",
         "order": 29
     },

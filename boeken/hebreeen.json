@@ -2,6 +2,7 @@
     "book": {
         "slug": "hebreeen",
         "name": "Hebreeën",
+        "fullTitle": "De zendbrief des apostels Paulus aan de Hebreeën",
         "testament": "NT",
         "order": 58
     },

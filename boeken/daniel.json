@@ -2,6 +2,7 @@
     "book": {
         "slug": "daniel",
         "name": "Daniël",
+        "fullTitle": "De profeet Daniël",
         "testament": "OT",
         "order": 27
     },

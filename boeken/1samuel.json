@@ -2,6 +2,7 @@
     "book": {
         "slug": "1samuel",
         "name": "1 Samuel",
+        "fullTitle": "Het eerste boek van Samuël",
         "testament": "OT",
         "order": 9
     },

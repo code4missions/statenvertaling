@@ -2,6 +2,7 @@
     "book": {
         "slug": "nehemia",
         "name": "Nehemia",
+        "fullTitle": "Het boek Nehemia",
         "testament": "OT",
         "order": 16
     },

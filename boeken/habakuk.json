@@ -2,6 +2,7 @@
     "book": {
         "slug": "habakuk",
         "name": "Habakuk",
+        "fullTitle": "De profeet Habakuk",
         "testament": "OT",
         "order": 35
     },

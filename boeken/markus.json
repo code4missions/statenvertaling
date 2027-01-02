@@ -2,6 +2,7 @@
     "book": {
         "slug": "markus",
         "name": "Markus",
+        "fullTitle": "Het heilig Evangelium, naar [de beschrijving van] Markus",
         "testament": "NT",
         "order": 41
     },

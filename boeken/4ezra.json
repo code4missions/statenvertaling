@@ -2,6 +2,7 @@
     "book": {
         "slug": "4ezra",
         "name": "4 Ezra",
+        "fullTitle": "Het vierde boek van Ezra",
         "testament": "AP",
         "order": 68
     },

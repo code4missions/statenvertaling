@@ -2,6 +2,7 @@
     "book": {
         "slug": "baruch",
         "name": "Baruch",
+        "fullTitle": "Het boek Baruch",
         "testament": "AP",
         "order": 73
     },
@@ -739,6 +740,7 @@
         },
         {
             "chapter": 6,
+            "superscription": "De brief van Jeremia. Een uitschrift of kopie des briefs, dien Jeremia gezonden heeft tot degenen, die van den koning der Babyloniërs gevankelijk weggevoerd zouden worden naar Babylonië, om hun te verkondigen, gelijk hem van God was bevolen.",
             "summary": "1 Dat de Israëlieten naar Babylon gevankelijk zijn weggevoerd om hunner zonden wil. 2 Doch dat zij daarna wederom zullen verlost worden. 3 De afgodendienst der Babyloniërs, en de nietigheid hunner afgoden wordt in het brede beschreven. 63 en de Israëlieten vermaand hen voor geen goden te houden, noch te dienen.",
             "verses": [
                 {

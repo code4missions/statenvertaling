@@ -72,7 +72,7 @@ verzen en kanttekeningen. Het versienummer gaat omhoog als de tekst wijzigt.
 
 ```json
 {
-    "book": { "slug": "johannes", "name": "Johannes", "testament": "NT", "order": 59 },
+    "book": { "slug": "johannes", "name": "Johannes", "fullTitle": "Het heilig Evangelium, naar [de beschrijving van] Johannes", "testament": "NT", "order": 59 },
     "intro": "Dit Evangelie is mede van denzelfden inhoud met de voorgaande: …",
     "chapters": [
         {
@@ -93,6 +93,11 @@ verzen en kanttekeningen. Het versienummer gaat omhoog als de tekst wijzigt.
 }
 ```
 
+- `fullTitle` is de volledige titel van het boek naar de druk van 1657, in de spelling van de
+  gangbare tekst. Kanttekeningen bij de titel staan bij het eerste vers en beginnen met "Bij den
+  titel, …"; hun `marker` is `*`, `†` of `‡`.
+- `superscription` is het opschrift boven het hoofdstuk. Het komt alleen voor bij Baruch 6 (de brief
+  van Jeremia); bij de andere hoofdstukken ontbreekt het veld.
 - `intro` is de boekinleiding van de Statenvertalers; de alinea's zijn gescheiden door een lege
   regel. `null` bij de apocriefe boeken, die in de druk geen eigen inleiding hebben.
 - `summary` is de inhoudsopgave boven het hoofdstuk; de getallen erin verwijzen naar de verzen.

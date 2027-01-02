@@ -2,6 +2,7 @@
     "book": {
         "slug": "spreuken",
         "name": "Spreuken",
+        "fullTitle": "Proverbia, Spreuken van Salomo",
         "testament": "OT",
         "order": 20
     },

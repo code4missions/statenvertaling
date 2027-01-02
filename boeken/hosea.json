@@ -2,6 +2,7 @@
     "book": {
         "slug": "hosea",
         "name": "Hosea",
+        "fullTitle": "De profeet Hosea",
         "testament": "OT",
         "order": 28
     },

@@ -2,6 +2,7 @@
     "book": {
         "slug": "judith",
         "name": "Judith",
+        "fullTitle": "Het boek Judith",
         "testament": "AP",
         "order": 70
     },
